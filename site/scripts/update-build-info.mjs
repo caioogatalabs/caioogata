@@ -9,9 +9,14 @@ const root = join(__dirname, '..')
 // Total commits on the current branch. Deliberately the same basis the V1 site
 // used (v1 has 91 commits and shipped as 1.1.91), so the V1 and V2 stamps sit
 // on one scale and can be compared against whatever is live.
+//
+// `--pending` is how the pre-commit hook calls it: the commit being made does
+// not exist yet, so HEAD is still its parent and the count has to include it.
+// Without it every commit shipped the previous commit's number.
+const pending = process.argv.includes('--pending') ? 1 : 0
 let count = 1
 try {
-  count = parseInt(execSync('git rev-list --count HEAD', { encoding: 'utf8' }).trim(), 10) || 1
+  count = (parseInt(execSync('git rev-list --count HEAD', { encoding: 'utf8' }).trim(), 10) || 0) + pending || 1
 } catch {
   // not in a git repo or git unavailable — keep the fallback
 }

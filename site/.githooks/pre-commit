@@ -2,5 +2,5 @@
 # Regenerate the build stamp shown in the site's welcome bar.
 # Git runs hooks from the repo root, so anchor to site/ explicitly.
 cd "$(git rev-parse --show-toplevel)/site" || exit 0
-node scripts/update-build-info.mjs
+node scripts/update-build-info.mjs --pending
 git add src/lib/build-info.ts
