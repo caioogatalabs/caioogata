@@ -6,6 +6,7 @@ import { useScrollExitProgress, slice } from '@/hooks/useScrollExitProgress'
 import { Grid, GridItem } from '@/components/layout/Grid'
 import { AskAiBar } from '@/components/sections/v2/AskAiBar'
 import { useLanguage } from '@/components/providers/LanguageProvider'
+import { LABEL } from '@/components/ui/label'
 import type { DistortedImageCanvasProps } from '@/components/three/DistortedImageCanvas'
 
 /**
@@ -405,7 +406,7 @@ export function IntroSection() {
           mobileSpan={2}
           tabletSpan={2}
           span={2}
-          className="order-1 font-mono text-[12px] font-semibold leading-[1.2] tracking-[1.2px] text-text-secondary opacity-50 md:order-none"
+          className={`order-1 ${LABEL} md:order-none`}
         >
           {ui.intro.askAi}
         </GridItem>
@@ -423,7 +424,7 @@ export function IntroSection() {
           mobileSpan={2}
           tabletSpan={3}
           span={8}
-          className="order-2 font-mono text-[12px] font-semibold leading-[1.2] tracking-[1.2px] text-text-secondary opacity-50 text-right md:order-none"
+          className={`order-2 ${LABEL} text-right md:order-none`}
         >
           {ui.intro.scrollDown}
         </GridItem>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { getLenis } from '@/components/layout/SmoothScroll'
 import { LanguageSwitch } from '@/components/layout/LanguageSwitch'
+import { LABEL_TYPE } from '@/components/ui/label'
 import { useLanguage } from '@/components/providers/LanguageProvider'
 
 interface MobileMenuProps {
@@ -97,7 +98,7 @@ export function MobileMenu({ menu, pathname, clock }: MobileMenuProps) {
         </ul>
       </nav>
 
-      <div className="flex flex-col gap-4 font-mono text-[12px] font-semibold leading-[1.2] tracking-[1.2px] text-text-secondary">
+      <div className={`flex flex-col gap-4 ${LABEL_TYPE}`}>
         <div>
           <p className="opacity-50">{t.location}</p>
           <p className="opacity-50">{clock}</p>

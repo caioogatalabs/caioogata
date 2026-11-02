@@ -9,6 +9,17 @@ import { useLanguage } from '@/components/providers/LanguageProvider'
 import { stripLocale } from '@/lib/i18n'
 import { COMMIT_COUNT } from '@/lib/build-info'
 import { CopyEmail } from '@/components/ui/CopyEmail'
+import { LABEL_TYPE } from '@/components/ui/label'
+
+/**
+ * The bar's dimmed strength. Its type is the project tag's (`LABEL_TYPE`), but
+ * the tag is secondary text at 50% and the bar is white differenced against
+ * the page (`-contrast-blend`), which at 50% comes out a mid gray on any
+ * ground — brighter than the tag, and it read as heavier. White at 25% over
+ * the dark page lands on the tag's gray (measured on screen: 71 against the
+ * tag's 73, out of 255).
+ */
+const DIM = 'opacity-25'
 
 /**
  * The labels the header carries. `contact` targets the footer, which is
@@ -37,7 +48,7 @@ function Availability({ className = '' }: { className?: string }) {
       copyLabel={ui.footer.copyEmail}
       copiedLabel={ui.footer.emailCopied}
       className={className}
-      labelClassName="opacity-50 transition-opacity duration-300 hover:opacity-100"
+      labelClassName={`${DIM} transition-opacity duration-300 hover:opacity-100`}
     >
       {ui.header.available}
     </CopyEmail>
@@ -220,7 +231,7 @@ export function HeaderBar() {
     <Grid
       ref={ref}
       role="banner"
-      className={`-contrast-blend pointer-events-none sticky top-0 z-50 pt-8 md:pt-10 lg:pt-12 font-mono text-[12px] font-semibold leading-[1.2] tracking-[1.2px] text-text-secondary transition-[transform,opacity] duration-300 ${
+      className={`-contrast-blend pointer-events-none sticky top-0 z-50 pt-8 md:pt-10 lg:pt-12 ${LABEL_TYPE} transition-[transform,opacity] duration-300 ${
         yielded ? '-translate-y-full opacity-0' : ''
       }`}
     >
@@ -237,29 +248,29 @@ export function HeaderBar() {
       <GridItem mobileSpan={4} tabletSpan={8} className="lg:hidden">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="opacity-50">{t.welcome}</p>
+            <p className={DIM}>{t.welcome}</p>
             <Availability className="mt-1" />
           </div>
           <MobileMenu menu={menu} pathname={pathname} clock={<LocalClock />} />
         </div>
       </GridItem>
 
-      <GridItem mobileSpan={4} tabletSpan={3} span={3} className="hidden opacity-50 lg:block">
+      <GridItem mobileSpan={4} tabletSpan={3} span={3} className={`hidden ${DIM} lg:block`}>
         {t.welcome}
       </GridItem>
 
-      <GridItem mobileSpan={2} tabletSpan={1} span={1} className="hidden opacity-50 whitespace-nowrap lg:block">
+      <GridItem mobileSpan={2} tabletSpan={1} span={1} className={`hidden ${DIM} whitespace-nowrap lg:block`}>
         V2.0.{COMMIT_COUNT}
       </GridItem>
 
       {/* Location, clock, and the language switch under them — the switch
           carries its own opacity so the active language can read at full. */}
       <GridItem mobileSpan={2} tabletSpan={2} span={2} className="hidden lg:block">
-        <p className="opacity-50">{t.location}</p>
-        <p className="opacity-50">
+        <p className={DIM}>{t.location}</p>
+        <p className={DIM}>
           <LocalClock />
         </p>
-        <LanguageSwitch className="mt-1" />
+        <LanguageSwitch className="mt-1" dim={DIM} />
       </GridItem>
 
       {/* Column 7 — the menu, per the design */}
@@ -284,7 +295,7 @@ export function HeaderBar() {
         </nav>
       </GridItem>
 
-      <GridItem mobileSpan={2} tabletSpan={1} span={1} className="hidden opacity-50 lg:block">
+      <GridItem mobileSpan={2} tabletSpan={1} span={1} className={`hidden ${DIM} lg:block`}>
         <p>{t.worldwide}</p>
         <p>{t.freelancer}</p>
       </GridItem>
