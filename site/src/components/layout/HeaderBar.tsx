@@ -101,10 +101,15 @@ function usePublishMetrics(stickyTop: boolean) {
   return ref
 }
 
+/** Pixels of travel in one direction before the bar reacts — trackpads jitter. */
+const SCROLL_INTENT = 8
+
 /**
- * True once the body of an open project — everything after the hero — has
- * climbed to the top of the viewport, the moment the header steps aside. The
- * case then reads with only the navigation strip pinned at the bottom.
+ * True while the header is stepped aside on an open project. It steps aside
+ * once the body of the case — everything after the hero — has climbed to the
+ * top of the viewport, so the case reads with only the navigation strip pinned
+ * at the bottom. Inside the body it comes back the moment the reader scrolls
+ * up, and leaves again as they scroll on down.
  *
  * The header watches the page rather than the page telling the header: the
  * rule ("the site bar yields here") belongs to the bar. It used to watch the
@@ -121,10 +126,27 @@ function useYieldToProjectBody(active: boolean) {
     }
 
     let ticking = false
+    let lastY = -1
     const check = () => {
       ticking = false
       const body = document.querySelector('[data-project-body]')
-      if (body) setYielded(body.getBoundingClientRect().top <= 1)
+      if (!body) return
+      // Clamped, so the rubber band past either end of the page on iOS does
+      // not read as a change of direction.
+      const max = document.documentElement.scrollHeight - window.innerHeight
+      const y = Math.min(Math.max(window.scrollY, 0), max)
+      const inBody = body.getBoundingClientRect().top <= 1
+      if (!inBody) {
+        setYielded(false)
+        lastY = y
+      } else if (lastY < 0) {
+        // First reading, already inside the case (a restored scroll).
+        setYielded(true)
+        lastY = y
+      } else if (Math.abs(y - lastY) >= SCROLL_INTENT) {
+        setYielded(y > lastY)
+        lastY = y
+      }
     }
     const onScroll = () => {
       if (!ticking) {
@@ -182,7 +204,8 @@ export function HeaderBar() {
   const isOpenProject = /^\/projects\/[^/]+$/.test(stripLocale(pathname))
 
   // On an open project the bar holds the top until the case body reaches it,
-  // then steps aside; the project navigation is pinned to the bottom there.
+  // then steps aside and returns whenever the reader scrolls back up; the
+  // project navigation is pinned to the bottom there.
   // Elsewhere the strip pins below the bar instead, which is what
   // `--sticky-top` carries.
   const ref = usePublishMetrics(!isOpenProject)
