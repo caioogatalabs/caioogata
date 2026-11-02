@@ -27,6 +27,11 @@ interface MobileMenuProps {
  * it — an opaque full-screen surface would be differenced along with the type.
  * Out in the body the panel no longer inherits the bar's mono type either, so
  * it states the type it needs itself.
+ *
+ * Being an opaque layer above the bar, the panel also covers the bar's button,
+ * so it carries a close button of its own, set on the exact spot of the bar's
+ * (20px down, the gutter less the 12px of hit-area overhang in from the right).
+ * Without it a phone had no way out of the panel but picking a link.
  */
 export function MobileMenu({ menu, pathname, clock }: MobileMenuProps) {
   const [open, setOpen] = useState(false)
@@ -73,8 +78,18 @@ export function MobileMenu({ menu, pathname, clock }: MobileMenuProps) {
       aria-label={t.menu}
       tabIndex={-1}
       hidden={!open}
-      className="pointer-events-auto fixed inset-0 z-50 flex flex-col justify-between bg-bg px-5 pb-10 pt-8 outline-none"
+      className="pointer-events-auto fixed inset-0 z-50 flex flex-col justify-between bg-bg px-5 pb-10 pt-8 outline-none md:px-8"
     >
+      <button
+        type="button"
+        onClick={close}
+        aria-label={t.closeMenu}
+        className="absolute right-2 top-5 flex h-11 w-11 items-center justify-center text-text-primary md:right-5"
+      >
+        <span aria-hidden className="absolute block h-px w-5 rotate-45 bg-current" />
+        <span aria-hidden className="absolute block h-px w-5 -rotate-45 bg-current" />
+      </button>
+
       <nav aria-label={t.sections} className="mt-16">
         <ul
           className="flex flex-col gap-4 text-[28px] leading-[1.2] tracking-[1.2px] text-text-primary"
