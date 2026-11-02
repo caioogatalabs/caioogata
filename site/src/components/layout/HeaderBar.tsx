@@ -231,7 +231,7 @@ export function HeaderBar() {
     <Grid
       ref={ref}
       role="banner"
-      className={`-contrast-blend pointer-events-none sticky top-0 z-50 pt-8 md:pt-10 lg:pt-12 ${LABEL_TYPE} transition-[transform,opacity] duration-300 ${
+      className={`-contrast-blend pointer-events-none sticky top-0 z-50 pt-8 ${LABEL_TYPE} transition-[transform,opacity] duration-300 ${
         yielded ? '-translate-y-full opacity-0' : ''
       }`}
     >

@@ -70,7 +70,7 @@ const BLINK_EVERY_MS = 12000
  * up it breathes with viewport height, topping out at the Figma's 64px —
  * `--hero-gap` is set on the frame below. A fixed 64px rhythm cannot yield, so
  * on a short viewport it ate the whole budget and left the photo at a few
- * pixels. The header's `pt-12` and the labels' `bottom-12` deliberately do NOT
+ * pixels. The header's `pt-8` and the labels' `bottom-8` deliberately do NOT
  * breathe: that margin is the frame.
  */
 const BLOCK_GAP = 'mt-8 md:mt-12 lg:mt-[var(--hero-gap)]'
@@ -115,7 +115,7 @@ function exitClosing(p: number): React.CSSProperties {
  *
  * From `lg` up the height is exact (`h-[100svh]`), not a minimum: the frame IS
  * the viewport, and the header and the footer labels are pinned to opposite
- * edges of it on the same 48px margin — `pt-12` on `HeaderBar`, `bottom-12` on
+ * edges of it on the same 32px margin — `pt-8` on `HeaderBar`, `bottom-8` on
  * the labels row.
  *
  * An exact frame means the stack between them has a fixed budget, so it has to
@@ -211,7 +211,7 @@ export function IntroSection() {
 
   return (
     <div
-      className="pointer-events-none relative z-20 flex min-h-[calc(100svh-var(--header-h))] flex-col pb-8 md:pb-10 lg:sticky lg:top-[var(--header-h)] lg:h-[calc(100svh-var(--header-h))] lg:pb-12"
+      className="pointer-events-none relative z-20 flex min-h-[calc(100svh-var(--header-h))] flex-col pb-8 lg:sticky lg:top-[var(--header-h)] lg:h-[calc(100svh-var(--header-h))]"
       style={{ '--hero-gap': 'clamp(1.5rem, 7.2svh, 4rem)' } as React.CSSProperties}
     >
       {/* No mask on the container any more: one clip here would retire every
@@ -387,7 +387,7 @@ export function IntroSection() {
 
       {/* ── Footer labels — closes the first view ──
            Pinned to the bottom of the frame from `lg` up, on the header's own
-           margin: `bottom-12` mirrors `HeaderBar`'s `pt-12`, and the `Grid`
+           margin: `bottom-8` mirrors `HeaderBar`'s `pt-8`, and the `Grid`
            keeps the same `px-8` gutter and 12 columns, so the row lines up
            with the header above it. Below `lg` it stays in the flow and
            scrolls away with the rest of the hero.
@@ -396,7 +396,7 @@ export function IntroSection() {
       <Grid
         ref={labelsRef as React.RefObject<HTMLDivElement>}
         style={exitClosing(outLabels)}
-        className={`-entrance -fade -a-8 items-center ${BLOCK_GAP} lg:absolute lg:inset-x-0 lg:bottom-12 lg:mt-0`}
+        className={`-entrance -fade -a-8 items-center ${BLOCK_GAP} lg:absolute lg:inset-x-0 lg:bottom-8 lg:mt-0`}
       >
         {/* Below `md` the label and `scroll down` share the first line and the
             bar drops under them, so `order` pulls `scroll down` ahead of the
