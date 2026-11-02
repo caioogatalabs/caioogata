@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Grid, GridItem } from '@/components/layout/Grid'
 import { ProjectRow } from '@/components/sections/v2/ProjectRow'
 import { useLanguage } from '@/components/providers/LanguageProvider'
-import { LABEL } from '@/components/ui/label'
+import { LABEL_TYPE } from '@/components/ui/label'
 import type { ProjectItem } from '@/content/types'
 
 type Project = ProjectItem
@@ -160,9 +160,13 @@ export function ProjectsGrid() {
                 of running the full width of its field. */}
             <GridItem span={2} start={1}>
               <Reveal key={current.slug} token={current.slug} className="flex flex-col gap-2">
-                <span className={`-entrance -mask-down -a-0 ${LABEL}`}>
-                  {['prj', current.year].filter(Boolean).join('_')} //{' '}
-                  {String(activeIndex + 1).padStart(3, '0')}
+                {/* The 50% sits on the inner span: the entrance ends at full
+                    opacity and would override it on the same element. */}
+                <span className={`-entrance -mask-down -a-0 ${LABEL_TYPE}`}>
+                  <span className="opacity-50">
+                    {['prj', current.year].filter(Boolean).join('_')} //{' '}
+                    {String(activeIndex + 1).padStart(3, '0')}
+                  </span>
                 </span>
                 <h3 className="-entrance -mask-down -a-1 text-balance text-2xl font-semibold text-text-primary">
                   {current.title}

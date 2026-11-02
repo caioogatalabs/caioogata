@@ -4,7 +4,7 @@ import type { ProjectSection } from '@/content/types'
 import { Grid, GridItem } from '@/components/layout/Grid'
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 import { useInView } from '@/hooks/useInView'
-import { LABEL, LABEL_TYPE } from '@/components/ui/label'
+import { LABEL_TYPE } from '@/components/ui/label'
 
 interface ProjectGalleryFullDetailProps {
   section: ProjectSection
@@ -36,7 +36,10 @@ export function ProjectGalleryFullDetail({ section }: ProjectGalleryFullDetailPr
   const textBlock = (
     <GridItem span={2} start={11} tabletSpan={8} mobileSpan={4} className="flex flex-col gap-3">
       {section.heading && (
-        <h3 className={`${LABEL} -entrance -slide-up`}>{section.heading}</h3>
+        // The 50% on an inner span: the entrance ends at full opacity.
+        <h3 className={`${LABEL_TYPE} -entrance -slide-up`}>
+          <span className="opacity-50">{section.heading}</span>
+        </h3>
       )}
       {section.description && (
         <p className={`${LABEL_TYPE} -entrance -slide-up -a-1`}>{section.description}</p>

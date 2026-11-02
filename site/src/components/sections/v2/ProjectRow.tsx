@@ -2,7 +2,7 @@
 
 import { ProjectCover } from '@/components/sections/v2/ProjectCover'
 import { useInView } from '@/hooks/useInView'
-import { LABEL } from '@/components/ui/label'
+import { LABEL_TYPE } from '@/components/ui/label'
 import { useLanguage } from '@/components/providers/LanguageProvider'
 
 interface ProjectRowProps {
@@ -64,8 +64,12 @@ export function ProjectRow({
         ref={textRef as React.RefObject<HTMLDivElement>}
         className="flex flex-col gap-2 lg:sr-only"
       >
-        <span className={`-entrance -mask-down -a-0 ${LABEL}`}>
-          {['prj', year].filter(Boolean).join('_')} // {String(index).padStart(3, '0')}
+        {/* The 50% sits on the inner span: the entrance ends at full opacity
+            and would override it on the same element. */}
+        <span className={`-entrance -mask-down -a-0 ${LABEL_TYPE}`}>
+          <span className="opacity-50">
+            {['prj', year].filter(Boolean).join('_')} // {String(index).padStart(3, '0')}
+          </span>
         </span>
         <h3 className="-entrance -mask-down -a-1 text-balance text-2xl font-semibold text-text-primary">
           {title}
