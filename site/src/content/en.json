@@ -760,7 +760,7 @@
         "slug": "organne",
         "cover": "/projects/organne/cover.mp4",
         "year": "2026",
-        "description": "The website of Organne, a Brazilian brand of Vietnamese ceramic vases. It serves two people at once: the client choosing a piece for a home, and the architect or interior designer specifying one for a project. The Home builds desire slowly. The collection gets a specifier to the right piece fast.",
+        "description": "The website of Organne, a Brazilian brand of Vietnamese ceramic vases. It tells where the pieces come from and holds the whole collection: 151 pieces in seven lines, each with its photographs and technical sheet.",
         "summary": "One site for two audiences: the client who wants a piece and the specifier who has to find it.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -773,8 +773,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam, the process and the meaning of the pieces were nowhere. The seven lines were flat pages, and more than a hundred pieces had no search and no way to compare them. It failed both people the brand depends on: the client buying for a home, and the architect or interior designer who often makes the call.",
-            "solution": "The site is split by intention instead of averaged. The Home and the brand pages are the emotional zone: one idea per scroll, type in the lead, and reveals timed so the time spent is the point. The collection, the editorial, the professionals' page and contact are the functional zone, where friction is the enemy: filters, clear hierarchy and technical data. There, the motion gets out of the way."
+            "challenge": "Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam and the making of the pieces were nowhere. More than a hundred pieces had no search and no way to compare them. And the site had to serve two people who come for different things. The client buying for a home wants the story of a piece and has to want it before deciding. The architect or interior designer, who often makes the call, wants to find the right piece fast and compare sizes and finishes. The time one needs to want a piece is time the other doesn't have.",
+            "solution": "The site is split by what each visitor came to do, instead of meeting in the middle. The Home and the brand pages are the emotional zone, made for the client. It moves slowly, one idea per scroll, with type in the lead. The collection and the professionals' page are the functional zone, made for the specifier, and there the motion gets out of the way. Five filters combine, a technical list shows the dimensions and each piece opens with its technical sheet fixed beside the photographs. Every selection lives in the URL and can be sent as a link."
           },
           {
             "type": "gallery-stick",

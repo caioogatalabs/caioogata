@@ -760,7 +760,7 @@
         "slug": "organne",
         "cover": "/projects/organne/cover.mp4",
         "year": "2026",
-        "description": "O site da Organne, marca brasileira de vasos de cerâmica vietnamitas. Ele atende duas pessoas ao mesmo tempo: o cliente que escolhe uma peça para casa e o arquiteto ou designer de interiores que especifica uma para um projeto. A Home constrói o desejo devagar. O acervo leva o especificador rápido até a peça certa.",
+        "description": "O site da Organne, marca brasileira de vasos de cerâmica vietnamitas. Ele conta de onde vêm as peças e reúne o acervo inteiro: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
         "summary": "Um site para dois públicos: o cliente que deseja a peça e o especificador que precisa encontrá-la.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -773,8 +773,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã, o processo e o significado das peças não apareciam. As sete linhas eram páginas planas, e mais de cem peças não tinham busca nem comparação. Falhava com as duas pessoas de quem a marca depende: o cliente que compra para casa e o arquiteto ou designer de interiores que muitas vezes decide.",
-            "solution": "O site se divide por intenção, em vez de buscar uma média. A Home e as páginas da marca são a zona emocional: uma ideia por rolagem, a tipografia na frente e revelações no tempo certo, porque o tempo é o argumento. O acervo, o editorial, a página de profissionais e o contato são a zona funcional, onde a fricção é inimiga: filtros, hierarquia clara e dados técnicos. Ali, o movimento sai da frente."
+            "challenge": "O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã e o processo das peças não apareciam. Mais de cem peças não tinham busca nem comparação. E o site precisava servir duas pessoas que chegam atrás de coisas diferentes. O cliente que compra para casa quer a história da peça e precisa desejá-la antes de decidir. O arquiteto ou designer de interiores, que muitas vezes é quem decide, quer achar a peça certa rápido e comparar medidas e acabamentos. O tempo que um precisa para desejar é o tempo que o outro não tem.",
+            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente. Ela anda devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
           },
           {
             "type": "gallery-stick",
