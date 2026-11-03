@@ -1171,7 +1171,11 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A brand repositioning, told through the website. Fewer abstract promises, more drawings of how the product actually works."
+            "body": "A brand repositioning, told through the website. Fewer abstract promises, more drawings of how the product actually works.",
+            "image": {
+              "src": "/projects/azion-website/home-pt-hero.webp",
+              "title": "Home hero"
+            }
           },
           {
             "type": "challenge",
@@ -1181,14 +1185,6 @@
           {
             "type": "gallery-stick",
             "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  "/projects/azion-website/home-pt-hero.webp"
-                ]
-              },
               {
                 "spans": [
                   12
@@ -1317,6 +1313,24 @@
                   "title": "Webkit Component Library"
                 },
                 "description": "Webkit, the open-source library behind the website and the console. Tokens, components and documentation in one place."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/azion-website/hero-loop.mp4",
+                    "title": "Brand Evolution — Tagline, Colour and Type",
+                    "type": "video",
+                    "poster": "/projects/azion-website/hero-loop.webp"
+                  }
+                ]
               }
             ]
           },
