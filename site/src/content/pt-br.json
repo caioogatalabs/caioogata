@@ -568,7 +568,13 @@
         "sections": [
           {
             "type": "hero",
-            "body": "Uma página única que causa a primeira impressão que o trabalho da Lukso já causa: ousada, em movimento e contada como história."
+            "body": "Uma página única que causa a primeira impressão que o trabalho da Lukso já causa: ousada, em movimento e contada como história.",
+            "image": {
+              "src": "/projects/lukso/hero.mp4",
+              "title": "Hero into the reel",
+              "type": "video",
+              "poster": "/projects/lukso/hero.webp"
+            }
           },
           {
             "type": "challenge",
@@ -578,19 +584,6 @@
           {
             "type": "gallery-stick",
             "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/hero.mp4",
-                    "title": "Hero into the reel",
-                    "type": "video",
-                    "poster": "/projects/lukso/hero.webp"
-                  }
-                ]
-              },
               {
                 "spans": [
                   12
@@ -716,6 +709,24 @@
                   "poster": "/projects/lukso/projects-parallax.webp"
                 },
                 "description": "Treze páginas de case feitas a partir de um template. Elas passam em velocidades diferentes na rolagem, e o mesmo layout nunca parece repetido."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/identity.mp4",
+                    "title": "Tipografia e cor",
+                    "type": "video",
+                    "poster": "/projects/lukso/identity.webp"
+                  }
+                ]
               }
             ]
           },

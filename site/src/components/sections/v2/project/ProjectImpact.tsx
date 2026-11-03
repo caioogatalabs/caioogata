@@ -9,6 +9,8 @@ import { AnimatedDivider, RevealGroup } from '@/components/motion/SplitText'
 
 interface ProjectImpactProps {
   section: ProjectSection
+  /** Set inside the split template's case column, which supplies the grid. */
+  column?: boolean
 }
 
 /**
@@ -45,7 +47,7 @@ function StatBlock({ value, label }: { value: string; label: string }) {
   )
 }
 
-export function ProjectImpact({ section }: ProjectImpactProps) {
+export function ProjectImpact({ section, column = false }: ProjectImpactProps) {
   const sectionRef = useInView()
   const t = useLanguage().content.ui.project
   const stats = section.stats
@@ -53,6 +55,33 @@ export function ProjectImpact({ section }: ProjectImpactProps) {
   if (!stats || stats.length === 0) return null
 
   const columns = splitIntoColumns(stats)
+
+  const groups = columns.map((group, columnIdx) =>
+    group.length === 0 ? null : (
+      // One group per column: its rules draw together, the way an
+      // Education or Skills row does.
+      <RevealGroup key={columnIdx} className="flex flex-col">
+        {group.map((stat, i) => (
+          <StatBlock key={i} value={stat.value} label={stat.label} />
+        ))}
+      </RevealGroup>
+    )
+  )
+
+  // In the split template the left lane holds the case summary, so the label
+  // moves above the numbers. The case column is six columns wide from `lg`
+  // up — two blocks of three fit a 72px number and its caption there, which
+  // the four-column track below could not.
+  if (column) {
+    return (
+      <section ref={sectionRef as React.RefObject<HTMLElement>} className="flex flex-col gap-3">
+        <span className={`block ${LABEL_TYPE} -entrance -fade -a-0`}>
+          <span className="opacity-50">{t.results}</span>
+        </span>
+        <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-5">{groups}</div>
+      </section>
+    )
+  }
 
   return (
     <section
@@ -78,17 +107,7 @@ export function ProjectImpact({ section }: ProjectImpactProps) {
             keeps the split on the page's columns. */}
         <GridItem span={4} start={5} tabletSpan={8} mobileSpan={4}>
           <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-5 lg:grid-cols-1 min-[105rem]:grid-cols-2">
-            {columns.map((column, columnIdx) =>
-              column.length === 0 ? null : (
-                // One group per column: its rules draw together, the way an
-                // Education or Skills row does.
-                <RevealGroup key={columnIdx} className="flex flex-col">
-                  {column.map((stat, i) => (
-                    <StatBlock key={i} value={stat.value} label={stat.label} />
-                  ))}
-                </RevealGroup>
-              )
-            )}
+            {groups}
           </div>
         </GridItem>
       </Grid>

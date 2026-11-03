@@ -7,9 +7,14 @@ import { useScrollReveal } from '@/hooks/useScrollReveal'
 import { useScrollParallax } from '@/hooks/useScrollParallax'
 import VideoEmbed from '@/components/ui/VideoEmbed'
 import { LoopVideo } from '@/components/ui/LoopVideo'
+import { CASE_BEAT } from './column'
 
 interface ProjectGalleryFeatureListProps {
   section: ProjectSection
+  /** Set inside the split template's case column, which supplies the grid. */
+  column?: boolean
+  /** Column form only: hands each feature's media element to the case. */
+  registerMedia?: (index: number, el: HTMLDivElement | null) => void
 }
 
 function ParallaxRevealImage({ src, alt }: { src: string; alt: string }) {
@@ -84,10 +89,40 @@ function FeatureMedia({ image }: { image: ProjectImage }) {
   return <ParallaxRevealImage src={image.src} alt={image.title} />
 }
 
-export function ProjectGalleryFeatureList({ section }: ProjectGalleryFeatureListProps) {
+export function ProjectGalleryFeatureList({
+  section,
+  column = false,
+  registerMedia,
+}: ProjectGalleryFeatureListProps) {
   const features = section.features || []
 
   if (features.length === 0) return null
+
+  // In the split template each feature is the media across the case column,
+  // on the column's beat (`CASE_BEAT`) like every image in it. From `lg` up
+  // its text is told by the case's left lane while the media is beside it
+  // (`ProjectSplit` watches the media through `registerMedia`), so the copy
+  // here goes `sr-only` — still in the document, next to its own media for
+  // assistive tech, just not drawn twice. Below `lg` the lane is not pinned
+  // and the text stays under the media, the name and the description
+  // splitting a tablet's eight columns 4-4.
+  if (column) {
+    return (
+      <section className={`flex flex-col ${CASE_BEAT}`}>
+        {features.map((feature, index) => (
+          <div key={index} className="flex flex-col gap-4">
+            <div ref={el => registerMedia?.(index, el)}>
+              <FeatureMedia image={feature.image} />
+            </div>
+            <div className="flex flex-col gap-2 md:grid md:grid-cols-8 md:gap-5 lg:sr-only">
+              <p className={`${LABEL} md:col-span-4`}>{feature.name}</p>
+              <p className={`${LABEL_TYPE} md:col-span-4 md:col-start-5`}>{feature.description}</p>
+            </div>
+          </div>
+        ))}
+      </section>
+    )
+  }
 
   return (
     <section className="py-8">

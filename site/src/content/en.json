@@ -568,7 +568,13 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A single page that makes the first impression Lukso's work already makes: bold, moving, and told as a story."
+            "body": "A single page that makes the first impression Lukso's work already makes: bold, moving, and told as a story.",
+            "image": {
+              "src": "/projects/lukso/hero.mp4",
+              "title": "Hero into the reel",
+              "type": "video",
+              "poster": "/projects/lukso/hero.webp"
+            }
           },
           {
             "type": "challenge",
@@ -578,19 +584,6 @@
           {
             "type": "gallery-stick",
             "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/hero.mp4",
-                    "title": "Hero into the reel",
-                    "type": "video",
-                    "poster": "/projects/lukso/hero.webp"
-                  }
-                ]
-              },
               {
                 "spans": [
                   12
@@ -716,6 +709,24 @@
                   "poster": "/projects/lukso/projects-parallax.webp"
                 },
                 "description": "Thirteen case pages from one template. They pass at different speeds as you scroll, so the same layout never looks repeated."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/identity.mp4",
+                    "title": "Typography and color",
+                    "type": "video",
+                    "poster": "/projects/lukso/identity.webp"
+                  }
+                ]
               }
             ]
           },

@@ -13,8 +13,15 @@ import { ProjectGalleryFeatureList } from './ProjectGalleryFeatureList'
 import { ProjectGalleryFullDetail } from './ProjectGalleryFullDetail'
 import { ProjectGalleryFullBleed } from './ProjectGalleryFullBleed'
 import { ProjectGalleryStick } from './ProjectGalleryStick'
+import { ProjectSplit } from './ProjectSplit'
 import { PageNavigation } from '@/components/sections/v2/PageNavigation'
 
+/**
+ * Cases on the split template (`ProjectSplit`): the summary pinned on the left,
+ * the case down columns 6–11. A pilot — the rest stay on the
+ * template below until this one is approved for all of them.
+ */
+const SPLIT_TEMPLATE = new Set(['lukso'])
 
 interface ProjectPageShellProps {
   project: ProjectItem
@@ -92,6 +99,34 @@ export function ProjectPageShell({ project: projectFromRoute }: ProjectPageShell
   const restSections = sections.filter(s => s.type !== 'hero' && s.type !== 'info')
   const infoSection = sections.find(s => s.type === 'info')
 
+  const navigation = (
+    <PageNavigation
+      sticky="bottom"
+      grid
+      back={{ href: '/', label: content.ui.project.backHome }}
+      lateral={{
+        items: lateralItems,
+        currentIndex: projectIndex,
+        scope: content.ui.pageNav.scopeProjects,
+        label: content.ui.project.nextProject,
+      }}
+    />
+  )
+
+  // The whole split case is the body, so the strip is pinned from the first
+  // screen and the header steps aside as soon as the case reaches the top.
+  if (SPLIT_TEMPLATE.has(project.slug)) {
+    return (
+      <div className="min-h-screen bg-bg overflow-x-clip">
+        <div data-project-body>
+          <ProjectSplit project={project} projectIndex={projectIndex} />
+          {navigation}
+          {infoSection && <ProjectInfoBlock project={project} />}
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="min-h-screen bg-bg overflow-x-clip">
       {/* Hero zone — no background of its own: the page's `bg-bg` runs from the
@@ -126,17 +161,7 @@ export function ProjectPageShell({ project: projectFromRoute }: ProjectPageShell
           />
         ))}
 
-        <PageNavigation
-          sticky="bottom"
-          grid
-          back={{ href: '/', label: content.ui.project.backHome }}
-          lateral={{
-            items: lateralItems,
-            currentIndex: projectIndex,
-            scope: content.ui.pageNav.scopeProjects,
-            label: content.ui.project.nextProject,
-          }}
-        />
+        {navigation}
 
         {infoSection && (
           <SectionBlock

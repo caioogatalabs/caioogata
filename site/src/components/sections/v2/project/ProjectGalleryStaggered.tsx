@@ -147,7 +147,7 @@ function RevealFramed({ media, staggerIndex = 0 }: { media: ProjectImage; stagge
 }
 
 /** Renders the appropriate media element based on type */
-function StaggeredMedia({ item, staggerIndex = 0 }: { item: string | ProjectImage; staggerIndex?: number }) {
+export function StaggeredMedia({ item, staggerIndex = 0 }: { item: string | ProjectImage; staggerIndex?: number }) {
   // Plain string -> image path (backward compatible)
   if (typeof item === 'string') {
     return <RevealImage src={item} alt="" staggerIndex={staggerIndex} />

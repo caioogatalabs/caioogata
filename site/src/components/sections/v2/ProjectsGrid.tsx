@@ -5,6 +5,7 @@ import { Grid, GridItem } from '@/components/layout/Grid'
 import { ProjectRow } from '@/components/sections/v2/ProjectRow'
 import { useLanguage } from '@/components/providers/LanguageProvider'
 import { LABEL_TYPE } from '@/components/ui/label'
+import { Reveal } from '@/components/motion/Reveal'
 import type { ProjectItem } from '@/content/types'
 
 type Project = ProjectItem
@@ -25,44 +26,6 @@ function coverOf(project: Project): string | undefined {
 function summaryOf(project: Project): string {
   if (project.summary) return project.summary
   return project.description.split(/(?<=\.)\s/)[0] ?? project.description
-}
-
-/**
- * The copy of the active project, revealed on the site's own entrance system.
- *
- * `-inview` is what fires `-entrance`, and it only means anything if the
- * element was mounted without it first — so the class is withheld for two
- * frames after `token` changes: one for the browser to paint the hidden state,
- * one to flip it. Without the double frame the class is already there on the
- * first paint and the reveal is skipped.
- *
- * There is no exit. The outgoing text is unmounted by the `key` above and is
- * simply gone; it never travels with the image.
- */
-function Reveal({
-  token,
-  className = '',
-  children,
-}: {
-  token: string
-  className?: string
-  children: React.ReactNode
-}) {
-  const [shown, setShown] = useState(false)
-
-  useEffect(() => {
-    setShown(false)
-    let second = 0
-    const first = requestAnimationFrame(() => {
-      second = requestAnimationFrame(() => setShown(true))
-    })
-    return () => {
-      cancelAnimationFrame(first)
-      cancelAnimationFrame(second)
-    }
-  }, [token])
-
-  return <div className={`${className} ${shown ? '-inview' : ''}`.trim()}>{children}</div>
 }
 
 export function ProjectsGrid() {

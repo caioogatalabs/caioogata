@@ -33,7 +33,7 @@ function ClientNoiseGradient(props: NoiseGradientCanvasProps) {
 }
 
 /** Renders the appropriate media element for the hero: image, local video, video embed, or figma embed */
-function HeroMedia({ media }: { media: ProjectImage }) {
+export function HeroMedia({ media }: { media: ProjectImage }) {
   const [reduced, setReduced] = useState(false)
 
   useEffect(() => {
