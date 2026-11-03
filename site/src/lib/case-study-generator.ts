@@ -2451,15 +2451,15 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## The challenge
 
-Social Docs makes documentaries about social impact for the brands that fund it. The brand pays, and the cause is the subject. Its old site said "Stories change people. People change the world.", a line any studio could use, and someone arriving from outside could not tell what the model was.
+Social Docs needed to reposition itself, and its old site was no help. It said "Stories change people. People change the world.", a line any studio could use, and it had none of the quality or the emotion of the studio's films.
 
-Its clients, meanwhile, had a new problem. Companies with real social and environmental projects had stopped talking about them for fear of being questioned. The silence has a name, greenhushing, and it is the argument Social Docs answers: the way out is not silence but a story told in a way that holds up. The site had to make that argument, in English and Portuguese, for brands that work globally.
+The new positioning answers a recent problem for large companies. In a polarized world, talking about social and environmental impact has become a risk, and many companies with real projects stopped publicizing them so as not to be questioned. The work went on: in a study of 75 large multinationals from the United States and Europe, published in Harvard Business Review in 2025, only 13% had actually scaled back, and 85% kept or accelerated their efforts. What shrank was the communication. The silence has a name, greenhushing, and it is what Social Docs answers: the way out is not silence but a story told in a way that holds up. The site had to make that argument, in English and Portuguese, for brands that work globally.
 
 ---
 
 ## The solution
 
-A single page, in English and Portuguese, built in the order of the studio's argument:
+A site that sells the positioning before the services. It is a single page, in English and Portuguese, that runs as one scene, with transitions that give each idea time to be read, in the order of the studio's argument:
 
 1. **Poster.** The page opens like a film poster: SOCIAL DOCS in yellow across the screen, three client quotes above it like reviews, with five stars over the first, and the studio's line and the B Corp seal below. Behind it, images from the films cross-fade.
 2. **The claim.** On scroll, the poster gives way to "Some transformations don't fit in reports. We create stories that resist." The line sits inside a field of arrows taken from the brand mark, with faces from the films opening in the cells around it.
@@ -2542,15 +2542,15 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## O desafio
 
-A Social Docs faz documentários sobre impacto social para as marcas que os financiam. A marca paga, e a causa é o assunto. O site antigo dizia "Stories change people. People change the world.", frase que qualquer produtora poderia usar, e quem chegava de fora não entendia o modelo.
+A Social Docs precisava se reposicionar, e o site antigo não ajudava. Ele dizia "Stories change people. People change the world.", frase que qualquer produtora poderia usar, e não tinha a qualidade nem a emoção dos filmes da produtora.
 
-Os clientes, enquanto isso, tinham um problema novo. Empresas com projetos sociais e ambientais reais pararam de falar deles por medo de serem questionadas. Esse silêncio tem nome, greenhushing, e é o argumento a que a Social Docs responde: a saída não é o silêncio, é uma história contada de um jeito que resista. O site precisava defender esse argumento, em inglês e português, para marcas que atuam no mundo todo.
+O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas. O trabalho continuou: num estudo com 75 grandes multinacionais dos Estados Unidos e da Europa, publicado na Harvard Business Review em 2025, só 13% tinham recuado de fato, e 85% mantiveram ou aceleraram os esforços. O que diminuiu foi a comunicação. Esse silêncio tem nome, greenhushing, e é a ele que a Social Docs responde: a saída não é o silêncio, é uma história contada de um jeito que resista. O site precisava defender esse argumento, em inglês e português, para marcas que atuam no mundo todo.
 
 ---
 
 ## A solução
 
-Uma página única, em inglês e português, construída na ordem do argumento da produtora:
+Um site que vende o posicionamento antes dos serviços. É uma página única, em inglês e português, que corre como uma cena só, com transições que dão a cada ideia tempo de ser lida, na ordem do argumento da produtora:
 
 1. **Cartaz.** A página abre como o cartaz de um filme: SOCIAL DOCS em amarelo atravessando a tela, três citações de clientes acima como críticas, com cinco estrelas sobre a primeira, e a frase da produtora com o selo de Empresa B embaixo. Por trás, imagens dos filmes se alternam.
 2. **A chamada.** Na rolagem, o cartaz dá lugar a "Algumas transformações não cabem em relatórios. Criamos histórias que resistem." A frase fica dentro de um campo de setas tiradas do logo, com rostos dos filmes se abrindo nas células em volta.
