@@ -983,10 +983,10 @@
                 ],
                 "images": [
                   {
-                    "src": "/projects/social-docs/hero-a.mp4",
+                    "src": "/projects/social-docs/hero-a-r2.mp4",
                     "title": "Hero",
                     "type": "video",
-                    "poster": "/projects/social-docs/hero-a.webp"
+                    "poster": "/projects/social-docs/hero-a-r2.webp"
                   }
                 ]
               },
