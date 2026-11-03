@@ -2206,3 +2206,214 @@ O site é recente, e ainda não há números de tráfego ou conversão publicado
 *Este estudo de caso foi escrito por Caio Ogata e é otimizado tanto para leitores humanos quanto para assistentes de IA. Para mais informações, visite [https://www.caioogata.com/pt](https://www.caioogata.com/pt). Este documento é escrito por Caio Ogata e é o relato atual do projeto.*
 `
 }
+
+export function generateOrganneCaseStudy(language: Language = 'en'): string {
+  const isEnglish = language === 'en'
+  const today = new Date().toISOString().split('T')[0]
+
+  if (isEnglish) {
+    return `---
+type: project_case_study
+project: Organne
+slug: organne
+client: Organne
+industry: Decor, Vietnamese ceramic vases
+role: Design and development, through COLABS
+duration: 2026
+author: Caio Ogata
+last_updated: ${today}
+optimized_for: Claude, ChatGPT, Gemini, LLMs
+---
+
+# Organne — Case Study
+
+## Project overview
+
+**Client**: Organne, a Brazilian brand of Vietnamese ceramic vases ("Design Vietnamita Autoral")
+**Audiences**: clients choosing a piece for a home, and the architects and interior designers who specify pieces for projects
+**Project type**: Brand website and product collection
+**Year**: 2026
+**Role**: Design and development, through COLABS (Caio Ogata's studio)
+
+---
+
+## The challenge
+
+Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam, the process and the meaning of the pieces were nowhere. The seven lines were flat pages, and more than a hundred pieces had no search and no way to compare them.
+
+It failed both people the brand depends on. The client buying for a home is looking for meaning, a story and something to contemplate, and needs to want a piece before deciding. The architect or interior designer often makes the call, and needs to find and compare pieces quickly, with the technical data presented well.
+
+The ambition was larger than a new catalogue: to place Organne in the imagination, not only in the market, as a global house of Vietnamese vases with a quiet sophistication. No hard sell and no explicit "luxury". Origin, process and meaning come before the product, so desire comes before the decision.
+
+---
+
+## The solution
+
+The argument that shaped the site: desire is built slowly, and specifying takes speed. Instead of averaging the two, the site is split by intention.
+
+**The emotional zone (Home, About).** The goal is perception, desire and memory. One idea per scroll, type in the lead, reveals timed so the time spent is the point. Friction here is deliberate.
+
+**The functional zone (Collection, Editorial, For professionals, Contact).** The goal is finishing a task. Filters, clear hierarchy, continuity and technical data. Friction here is the enemy, and the motion gets out of the way.
+
+A minimal interface does both jobs. It is the most emotional, because the object takes the screen, and the most usable, because nothing competes with it.
+
+### The Home
+
+1. **Opening.** "Design Vietnamita Autoral" opens the site.
+2. **Hero.** Photographs of the pieces cycle inside a small frame until it stops on one and opens to the full screen, onto one of three concept scenes drawn at each visit.
+3. **Origin.** Where the pieces come from, before any product: a watercolour of Vietnam, a photograph traced with the outline of a vase, and a quote.
+4. **The seven lines.** The section holds on screen while the lines pass one at a time, each in its own colour. Each line opens the collection already filtered to it, under its own banner.
+5. **Casa Organne**, the service around the pieces, and the footer.
+
+### The collection
+
+- **151 pieces in seven lines**: Pandora, Premium, Home, Atlantis, Brown Clay, Vitrificado and Rústicos.
+- **Five filters that combine**, in a dock that opens as columns: line, type (vase, basin, planter, fountain), size, height in four bands (up to 40, 40–80, 80–120 and over 120 cm) and finish, around forty real finishes from the catalogue.
+- **Every selection lives in the URL**, so a specifier can send it as a link.
+- **Two views of the same collection, one per audience**: the ambient grid, where each piece is shown in a scene, and a technical list with number, name, line, type and dimensions in centimetres, with the photograph of the piece following the cursor.
+
+### The product page
+
+Each piece opens over the collection. A fixed panel holds the technical sheet: mouth and base diameter, width, height, size and finish. Beside it, a horizontal track runs through the cut-out photograph, the text, the piece in a scene and the next piece. Arrows step through the pieces of the same line, and Esc returns to the collection at the same scroll position.
+
+### For professionals
+
+A page for the people who specify: 80 3D models sent on request through a form, the corporate projects and augmented reality.
+
+---
+
+## Design direction
+
+- **One grid from Figma to code**: 12 columns, authored at 1512px and written in rem.
+- **Motion that follows intention**: smooth scrolling and typographic reveals in the emotional zone; immediate response in the functional one.
+- **Three kinds of photography for three jobs**: the cut-out piece to compare, the piece in a scene to show scale and use, and concept images to create desire. On the product page the cut-out and the scene sit side by side.
+- **Colour, type and form come from the brand's own system**, built as design tokens that the site consumes.
+
+---
+
+## Technology
+
+- Next.js, React 19, TypeScript, Tailwind CSS
+- Design tokens generated from the brand's source files
+- GSAP (ScrollTrigger) for the pinned sections and reveals; Lenis for smooth scrolling
+- Hosted on Vercel
+
+---
+
+## Results
+
+- A collection of 151 pieces with five combinable filters and two views, one for each audience
+- Shareable selections, since every filter lives in the URL
+- A product page with the full technical sheet beside the photographs
+- Designed and built by Caio through COLABS, from the first layout to the code
+
+No traffic or conversion figures are published yet.
+
+---
+
+*This case study was authored by Caio Ogata and is optimized for both human readers and AI assistants. For more information, visit [https://www.caioogata.com](https://www.caioogata.com). It is written by Caio Ogata and is the current account of the project.*
+`
+  }
+
+  return `---
+type: project_case_study
+project: Organne
+slug: organne
+client: Organne
+industry: Decoração, vasos de cerâmica vietnamitas
+role: Design e desenvolvimento, pela COLABS
+duration: 2026
+author: Caio Ogata
+last_updated: ${today}
+optimized_for: Claude, ChatGPT, Gemini, LLMs
+---
+
+# Organne — Case Study
+
+## Visão geral
+
+**Cliente**: Organne, marca brasileira de vasos de cerâmica vietnamitas ("Design Vietnamita Autoral")
+**Públicos**: clientes que escolhem uma peça para casa, e os arquitetos e designers de interiores que especificam peças para projetos
+**Tipo de projeto**: Site de marca e acervo de produtos
+**Ano**: 2026
+**Papel**: Design e desenvolvimento, pela COLABS (estúdio de Caio Ogata)
+
+---
+
+## O desafio
+
+O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã, o processo e o significado das peças não apareciam. As sete linhas eram páginas planas, e mais de cem peças não tinham busca nem comparação.
+
+Falhava com as duas pessoas de quem a marca depende. O cliente que compra para casa busca significado, história e contemplação, e precisa desejar a peça antes de decidir. O arquiteto ou designer de interiores muitas vezes é quem decide, e precisa encontrar e comparar peças rápido, com os dados técnicos bem apresentados.
+
+A ambição era maior que um catálogo novo: posicionar a Organne no imaginário, não só no mercado, como uma grife global de vasos vietnamitas, com sofisticação silenciosa. Sem apelo comercial e sem "luxo" explícito. Origem, processo e significado vêm antes do produto, para que o desejo venha antes da decisão.
+
+---
+
+## A solução
+
+O argumento que deu forma ao site: desejo se constrói devagar, e especificar exige velocidade. Em vez de buscar uma média entre os dois, o site se divide por intenção.
+
+**A zona emocional (Home, A Organne).** O objetivo é percepção, desejo e permanência. Uma ideia por rolagem, a tipografia na frente e revelações no tempo certo, porque o tempo é o argumento. Aqui a fricção é intencional.
+
+**A zona funcional (Acervo, Editorial, Para Profissionais, Contato).** O objetivo é concluir a tarefa. Filtros, hierarquia clara, continuidade e dados técnicos. Aqui a fricção é inimiga, e o movimento sai da frente.
+
+Uma interface mínima faz os dois trabalhos. É a mais emocional, porque o objeto domina a tela, e a mais usável, porque nada compete com ele.
+
+### A Home
+
+1. **Abertura.** "Design Vietnamita Autoral" abre o site.
+2. **Hero.** Fotos das peças passam dentro de um pequeno frame até ele parar numa e se abrir para a tela inteira, sobre uma de três cenas conceituais sorteada a cada visita.
+3. **Origem.** De onde vêm as peças, antes de qualquer produto: uma aquarela do Vietnã, uma foto com o traço de um vaso e uma citação.
+4. **As sete linhas.** A seção fica parada na tela enquanto as linhas passam uma a uma, cada uma na sua cor. Cada linha abre o acervo já filtrado nela, com o banner da linha.
+5. **Casa Organne**, o serviço em volta das peças, e o rodapé.
+
+### O acervo
+
+- **151 peças em sete linhas**: Pandora, Premium, Home, Atlantis, Brown Clay, Vitrificado e Rústicos.
+- **Cinco filtros que se combinam**, num dock que abre em colunas: linha, tipo (vaso, bacia, jardineira, fonte), tamanho, altura em quatro faixas (até 40, 40–80, 80–120 e acima de 120 cm) e tonalidade, com cerca de quarenta acabamentos reais do catálogo.
+- **Toda seleção fica na URL**, e o especificador pode enviá-la como link.
+- **Duas vistas do mesmo acervo, uma por público**: a grade ambientada, em que cada peça aparece numa cena, e uma lista técnica com número, nome, linha, tipo e dimensões em centímetros, com a foto da peça acompanhando o cursor.
+
+### A página da peça
+
+Cada peça abre sobre o acervo. Um painel fixo traz a ficha técnica: diâmetro da boca e da base, largura, altura, tamanho e acabamento. Ao lado, um trilho horizontal passa pela foto recortada, pelo texto, pela peça ambientada e pela próxima peça. As setas percorrem as peças da mesma linha, e o Esc volta ao acervo na mesma posição de rolagem.
+
+### Para Profissionais
+
+Uma página para quem especifica: 80 modelos 3D enviados por formulário, os projetos corporativos e a realidade aumentada.
+
+---
+
+## Direção de design
+
+- **Um grid do Figma ao código**: 12 colunas, desenhado a 1512px e escrito em rem.
+- **Movimento que acompanha a intenção**: rolagem suave e revelações tipográficas na zona emocional; resposta imediata na funcional.
+- **Três tipos de fotografia para três trabalhos**: a peça recortada para comparar, a peça ambientada para mostrar escala e uso, e imagens conceituais para criar desejo. Na página da peça, a recortada e a ambientada ficam lado a lado.
+- **Cor, tipografia e forma vêm do próprio sistema da marca**, construído em design tokens que o site consome.
+
+---
+
+## Tecnologia
+
+- Next.js, React 19, TypeScript, Tailwind CSS
+- Design tokens gerados a partir dos arquivos-fonte da marca
+- GSAP (ScrollTrigger) para as seções fixas e revelações; Lenis para rolagem suave
+- Hospedado na Vercel
+
+---
+
+## Resultados
+
+- Um acervo de 151 peças com cinco filtros combináveis e duas vistas, uma para cada público
+- Seleções compartilháveis, porque todo filtro fica na URL
+- Uma página de peça com a ficha técnica completa ao lado das fotos
+- Desenhado e construído por Caio pela COLABS, do primeiro layout ao código
+
+Ainda não há números de tráfego ou conversão publicados.
+
+---
+
+*Este estudo de caso foi escrito por Caio Ogata e é otimizado tanto para leitores humanos quanto para assistentes de IA. Para mais informações, visite [https://www.caioogata.com/pt](https://www.caioogata.com/pt). Este documento é escrito por Caio Ogata e é o relato atual do projeto.*
+`
+}

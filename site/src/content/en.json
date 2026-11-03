@@ -745,6 +745,198 @@
         ]
       },
       {
+        "title": "Organne",
+        "slug": "organne",
+        "cover": "/projects/organne/cover.mp4",
+        "year": "2026",
+        "description": "The website of Organne, a Brazilian brand of Vietnamese ceramic vases. It serves two people at once: the client choosing a piece for a home, and the architect or interior designer specifying one for a project. The Home builds desire slowly. The collection gets a specifier to the right piece fast.",
+        "summary": "One site for two audiences: the client who wants a piece and the specifier who has to find it.",
+        "role": "Design and development, through COLABS",
+        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
+        "impact": "A collection of 151 pieces in seven lines, with five filters that combine and two views: the ambient grid for the client and a technical list with dimensions for the specifier. Every selection lives in the URL, so it can be sent as a link. Each piece opens on a fixed technical sheet beside its photographs. Caio designed and built it through COLABS, from the first layout to the code.",
+        "caseStudyUrl": "/llms/projects/organne.txt",
+        "sections": [
+          {
+            "type": "hero",
+            "body": "A collection site where desire is built slowly and a specifier still finds the right piece fast."
+          },
+          {
+            "type": "challenge",
+            "challenge": "Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam, the process and the meaning of the pieces were nowhere. The seven lines were flat pages, and more than a hundred pieces had no search and no way to compare them. It failed both people the brand depends on: the client buying for a home, and the architect or interior designer who often makes the call.",
+            "solution": "The site is split by intention instead of averaged. The Home and the brand pages are the emotional zone: one idea per scroll, type in the lead, and reveals timed so the time spent is the point. The collection, the editorial, the professionals' page and contact are the functional zone, where friction is the enemy: filters, clear hierarchy and technical data. There, the motion gets out of the way."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/filtros.mp4",
+                    "title": "Filters",
+                    "type": "video",
+                    "poster": "/projects/organne/filtros.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/lista.mp4",
+                    "title": "Technical list",
+                    "type": "video",
+                    "poster": "/projects/organne/lista.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/produto.mp4",
+                    "title": "Product page",
+                    "type": "video",
+                    "poster": "/projects/organne/produto.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "151",
+                "label": "Pieces in seven lines"
+              },
+              {
+                "value": "5",
+                "label": "Filters that combine"
+              },
+              {
+                "value": "2",
+                "label": "Views of the collection, one per audience"
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "Desire is built slowly. Specifying takes speed."
+          },
+          {
+            "type": "gallery-staggered",
+            "rows": [
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-veu.webp",
+                    "title": "Veil"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-duna.webp",
+                    "title": "Dune"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-atelier.webp",
+                    "title": "Studio"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Opening",
+                "image": {
+                  "src": "/projects/organne/hero.mp4",
+                  "title": "Hero",
+                  "type": "video",
+                  "poster": "/projects/organne/hero.webp"
+                },
+                "description": "Photographs of the pieces cycle inside a small frame until it stops on one and opens to the full screen. Behind it is one of three concept scenes, drawn at each visit."
+              },
+              {
+                "name": "Origin",
+                "image": {
+                  "src": "/projects/organne/origem.mp4",
+                  "title": "Origin",
+                  "type": "video",
+                  "poster": "/projects/organne/origem.webp"
+                },
+                "description": "Where the pieces come from, before any product: a watercolour of Vietnam, a photograph traced with the outline of a vase, and a quote."
+              },
+              {
+                "name": "The seven lines",
+                "image": {
+                  "src": "/projects/organne/acervo-home.mp4",
+                  "title": "Collection on the Home",
+                  "type": "video",
+                  "poster": "/projects/organne/acervo-home.webp"
+                },
+                "description": "The section holds on screen while the seven lines pass one at a time, each in its own colour. Each line opens the collection already filtered to it, under its own banner."
+              },
+              {
+                "name": "For professionals",
+                "image": {
+                  "src": "/projects/organne/profissionais-abertura.webp",
+                  "title": "For professionals"
+                },
+                "description": "A page for the people who specify: 80 3D models sent on request through a form, the corporate projects and augmented reality."
+              }
+            ]
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/organne/opening.mp4",
+            "title": "Opening",
+            "type": "video",
+            "poster": "/projects/organne/opening.webp"
+          },
+          {
+            "src": "/projects/organne/linha-banner.webp",
+            "title": "Line page"
+          },
+          {
+            "src": "/projects/organne/produto-ficha.webp",
+            "title": "Product sheet"
+          },
+          {
+            "src": "/projects/organne/acervo-lista-filtro.webp",
+            "title": "Technical list, filtered"
+          }
+        ]
+      },
+      {
         "title": "Azion Website & Brand Expansion",
         "slug": "azion-website",
         "cover": "/projects/azion-website/hero-loop.mp4",

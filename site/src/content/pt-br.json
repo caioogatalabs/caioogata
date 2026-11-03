@@ -745,6 +745,198 @@
         ]
       },
       {
+        "title": "Organne",
+        "slug": "organne",
+        "cover": "/projects/organne/cover.mp4",
+        "year": "2026",
+        "description": "O site da Organne, marca brasileira de vasos de cerâmica vietnamitas. Ele atende duas pessoas ao mesmo tempo: o cliente que escolhe uma peça para casa e o arquiteto ou designer de interiores que especifica uma para um projeto. A Home constrói o desejo devagar. O acervo leva o especificador rápido até a peça certa.",
+        "summary": "Um site para dois públicos: o cliente que deseja a peça e o especificador que precisa encontrá-la.",
+        "role": "Design e desenvolvimento, pela COLABS",
+        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
+        "impact": "Um acervo de 151 peças em sete linhas, com cinco filtros que se combinam e duas vistas: a grade ambientada para o cliente e uma lista técnica com dimensões para o especificador. Toda seleção fica na URL e pode ser enviada como link. Cada peça abre numa ficha técnica fixa ao lado das fotos. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao código.",
+        "caseStudyUrl": "/llms/projects/organne.txt",
+        "sections": [
+          {
+            "type": "hero",
+            "body": "Um site de acervo onde o desejo se constrói devagar e o especificador ainda encontra a peça certa rápido."
+          },
+          {
+            "type": "challenge",
+            "challenge": "O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã, o processo e o significado das peças não apareciam. As sete linhas eram páginas planas, e mais de cem peças não tinham busca nem comparação. Falhava com as duas pessoas de quem a marca depende: o cliente que compra para casa e o arquiteto ou designer de interiores que muitas vezes decide.",
+            "solution": "O site se divide por intenção, em vez de buscar uma média. A Home e as páginas da marca são a zona emocional: uma ideia por rolagem, a tipografia na frente e revelações no tempo certo, porque o tempo é o argumento. O acervo, o editorial, a página de profissionais e o contato são a zona funcional, onde a fricção é inimiga: filtros, hierarquia clara e dados técnicos. Ali, o movimento sai da frente."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/filtros.mp4",
+                    "title": "Filtros",
+                    "type": "video",
+                    "poster": "/projects/organne/filtros.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/lista.mp4",
+                    "title": "Lista técnica",
+                    "type": "video",
+                    "poster": "/projects/organne/lista.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/produto.mp4",
+                    "title": "Página da peça",
+                    "type": "video",
+                    "poster": "/projects/organne/produto.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "151",
+                "label": "Peças em sete linhas"
+              },
+              {
+                "value": "5",
+                "label": "Filtros que se combinam"
+              },
+              {
+                "value": "2",
+                "label": "Vistas do acervo, uma por público"
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "Desejo se constrói devagar. Especificar exige velocidade."
+          },
+          {
+            "type": "gallery-staggered",
+            "rows": [
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-veu.webp",
+                    "title": "Véu"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-duna.webp",
+                    "title": "Duna"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/home-hero-atelier.webp",
+                    "title": "Ateliê"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Abertura",
+                "image": {
+                  "src": "/projects/organne/hero.mp4",
+                  "title": "Hero",
+                  "type": "video",
+                  "poster": "/projects/organne/hero.webp"
+                },
+                "description": "Fotos das peças passam dentro de um pequeno frame até ele parar numa e se abrir para a tela inteira. Atrás fica uma de três cenas conceituais, sorteada a cada visita."
+              },
+              {
+                "name": "Origem",
+                "image": {
+                  "src": "/projects/organne/origem.mp4",
+                  "title": "Origem",
+                  "type": "video",
+                  "poster": "/projects/organne/origem.webp"
+                },
+                "description": "De onde vêm as peças, antes de qualquer produto: uma aquarela do Vietnã, uma foto com o traço de um vaso e uma citação."
+              },
+              {
+                "name": "As sete linhas",
+                "image": {
+                  "src": "/projects/organne/acervo-home.mp4",
+                  "title": "Acervo na Home",
+                  "type": "video",
+                  "poster": "/projects/organne/acervo-home.webp"
+                },
+                "description": "A seção fica parada na tela enquanto as sete linhas passam uma a uma, cada uma na sua cor. Cada linha abre o acervo já filtrado nela, com o banner da linha."
+              },
+              {
+                "name": "Para profissionais",
+                "image": {
+                  "src": "/projects/organne/profissionais-abertura.webp",
+                  "title": "Para profissionais"
+                },
+                "description": "Uma página para quem especifica: 80 modelos 3D enviados por formulário, os projetos corporativos e a realidade aumentada."
+              }
+            ]
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/organne/opening.mp4",
+            "title": "Abertura",
+            "type": "video",
+            "poster": "/projects/organne/opening.webp"
+          },
+          {
+            "src": "/projects/organne/linha-banner.webp",
+            "title": "Página de linha"
+          },
+          {
+            "src": "/projects/organne/produto-ficha.webp",
+            "title": "Ficha da peça"
+          },
+          {
+            "src": "/projects/organne/acervo-lista-filtro.webp",
+            "title": "Lista técnica filtrada"
+          }
+        ]
+      },
+      {
         "title": "Azion Website & Expansão de Marca",
         "slug": "azion-website",
         "cover": "/projects/azion-website/hero-loop.mp4",
