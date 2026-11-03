@@ -1042,10 +1042,10 @@
               {
                 "name": "No celular",
                 "image": {
-                  "src": "/projects/social-docs/mobile.mp4",
+                  "src": "/projects/social-docs/mobile-r2.mp4",
                   "title": "Mobile",
                   "type": "video",
-                  "poster": "/projects/social-docs/mobile.webp"
+                  "poster": "/projects/social-docs/mobile-r2.webp"
                 },
                 "description": "No celular, o menu abre a partir da barra de baixo, ao alcance do polegar, e a lista de cases acompanha a rolagem com o nome ativo sobre a imagem, no meio da tela."
               }

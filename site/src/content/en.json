@@ -1042,10 +1042,10 @@
               {
                 "name": "On mobile",
                 "image": {
-                  "src": "/projects/social-docs/mobile.mp4",
+                  "src": "/projects/social-docs/mobile-r2.mp4",
                   "title": "Mobile",
                   "type": "video",
-                  "poster": "/projects/social-docs/mobile.webp"
+                  "poster": "/projects/social-docs/mobile-r2.webp"
                 },
                 "description": "On a phone, the menu opens from the bar at the bottom, within reach of the thumb, and the case list follows the scroll with the active name over the image, in the middle of the screen."
               }
