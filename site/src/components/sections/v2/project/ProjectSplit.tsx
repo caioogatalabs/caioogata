@@ -12,6 +12,7 @@ import { ProjectStatement } from './ProjectStatement'
 import { ProjectColumnGallery } from './ProjectColumnGallery'
 import { ProjectGalleryFeatureList } from './ProjectGalleryFeatureList'
 import { CASE_BEAT, CASE_INDENT } from './column'
+import { arrivingSlug, land } from '@/lib/cover-flight'
 
 interface ProjectSplitProps {
   project: ProjectItem
@@ -127,6 +128,10 @@ function useEntryLine(media: React.MutableRefObject<(HTMLElement | null)[]>, cou
  * The lead is the hero section's own `image` — the hero of the site that was
  * built, where there is one — and falls back to the project's first image,
  * which is what the old template's hero shows.
+ *
+ * Opened from the home list, the case arrives under its cover, flying in from
+ * the list (`lib/cover-flight`): the lead tells the flight where to land and
+ * skips its own entrance, since the cover is already standing on it.
  */
 function ProjectLead({ project, hero }: { project: ProjectItem; hero?: ProjectSection }) {
   // The observer on the wrapper and the entrance on the media inside it:
@@ -134,12 +139,18 @@ function ProjectLead({ project, hero }: { project: ProjectItem; hero?: ProjectSe
   // reports ratio 0 and never fires.
   const ref = useInView({ threshold: 0 })
   const media = hero?.image ?? project.images[0]
+  const [arriving] = useState(() => arrivingSlug() === project.slug)
+  const box = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (arriving) land(project.slug, box.current)
+  }, [arriving, project.slug])
 
   return (
     <div ref={ref as React.RefObject<HTMLDivElement>} className={`flex flex-col ${CASE_BEAT}`}>
       {media && (
         <div className="lg:flex lg:min-h-[calc(100svh-var(--header-h)-4rem-41px)] lg:flex-col lg:justify-end">
-          <div className="-entrance -mask-down">
+          <div ref={box} className={arriving ? undefined : '-entrance -mask-down'}>
             <HeroMedia media={media} />
           </div>
         </div>

@@ -310,6 +310,25 @@ html:not(.-ready) .-entrance {
   transform: translateY(0);
 }
 
+/* Cover flight (lib/cover-flight.ts) — the page under a cover flying from the
+   home list into its case. The list goes on the way out, its other covers
+   shrinking a little as they go; the case comes back once the cover has
+   landed. `.-hold` keeps entrances still while the flight sets them back. */
+#main-content {
+  transition: opacity 0.45s var(--ease-out);
+}
+html.-in-flight #main-content {
+  opacity: 0;
+  transition: opacity 0.35s var(--ease-in);
+}
+html.-in-flight [data-cover] {
+  transform: scale(0.94);
+  transition: transform 0.4s var(--ease-in);
+}
+.-hold .-entrance {
+  transition: none !important;
+}
+
 /* Stagger delays: 70ms per index + 150ms base offset */
 .-a-0  { transition-delay: 150ms; }
 .-a-1  { transition-delay: 220ms; }

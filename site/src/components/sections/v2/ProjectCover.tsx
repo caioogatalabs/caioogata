@@ -58,9 +58,12 @@ export function ProjectCover({
   }, [])
 
   return (
-    <div className="relative flex aspect-square w-full items-center md:aspect-[3/2] justify-center overflow-hidden bg-bg-surface-primary">
+    // `data-cover` and `data-cover-window` are what the cover flight
+    // (`lib/cover-flight`) finds: the window is the part that flies into the
+    // case, and the panel shrinks away with the rest of the list.
+    <div data-cover className="relative flex aspect-square w-full items-center md:aspect-[3/2] justify-center overflow-hidden bg-bg-surface-primary">
       {src && (
-        <div className="relative aspect-[16/10] w-[86%] overflow-hidden rounded-[3px] bg-bg-surface-secondary">
+        <div data-cover-window className="relative aspect-[16/10] w-[86%] overflow-hidden rounded-[3px] bg-bg-surface-secondary">
           {isVideo && !reduced ? (
             <>
               {/* The still goes through the image optimiser instead of riding

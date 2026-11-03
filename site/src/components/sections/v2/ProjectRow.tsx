@@ -1,9 +1,12 @@
 'use client'
 
+import { useRef } from 'react'
+import Link from 'next/link'
 import { ProjectCover } from '@/components/sections/v2/ProjectCover'
 import { useInView } from '@/hooks/useInView'
 import { LABEL_TYPE } from '@/components/ui/label'
 import { useLanguage } from '@/components/providers/LanguageProvider'
+import { takeOff } from '@/lib/cover-flight'
 
 interface ProjectRowProps {
   title: string
@@ -58,6 +61,27 @@ export function ProjectRow({
     rowRef?.(el)
   }
 
+  // Opening the case flies the cover into it (`lib/cover-flight`). The click
+  // is held while the list goes; the flight then clicks the link again, and
+  // that second click, let through, is the one Link navigates on. A click
+  // meant for a new tab or window is left to the browser.
+  const released = useRef(false)
+  const onCoverClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (released.current) {
+      released.current = false
+      return
+    }
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+    const link = e.currentTarget
+    const cover = link.querySelector<HTMLElement>('[data-cover-window]')
+    if (!cover) return
+    const flying = takeOff(slug, cover, () => {
+      released.current = true
+      link.click()
+    })
+    if (flying) e.preventDefault()
+  }
+
   return (
     <article className="flex flex-col gap-4">
       <div
@@ -81,13 +105,14 @@ export function ProjectRow({
           IntersectionObserver measures the target through that clip, so an
           observed element wearing it reports ratio 0 and never fires. */}
       <div ref={setImageRef}>
-        <a
+        <Link
           href={localize(`/projects/${slug}`)}
+          onClick={onCoverClick}
           className="-entrance -mask-down block w-full"
           aria-label={`View ${title} project`}
         >
           <ProjectCover src={cover} priority={index === 1} />
-        </a>
+        </Link>
       </div>
 
       <p className="-entrance -mask-down -a-1 text-balance text-[14px] leading-[1.5] text-text-secondary lg:sr-only">
