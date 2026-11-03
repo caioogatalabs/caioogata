@@ -42,9 +42,10 @@ const COL_START: Record<number, string> = {
   9: 'lg:col-start-9', 10: 'lg:col-start-10', 11: 'lg:col-start-11', 12: 'lg:col-start-12',
 }
 
-function RevealImage({ src, alt, staggerIndex = 0 }: { src: string; alt: string; staggerIndex?: number }) {
+function RevealImage({ src, alt, staggerIndex = 0, reveal = true }: { src: string; alt: string; staggerIndex?: number; reveal?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
+    enabled: reveal,
   })
   return (
     <div
@@ -62,9 +63,10 @@ function RevealImage({ src, alt, staggerIndex = 0 }: { src: string; alt: string;
   )
 }
 
-function RevealVideo({ media, staggerIndex = 0 }: { media: ProjectImage; staggerIndex?: number }) {
+function RevealVideo({ media, staggerIndex = 0, reveal = true }: { media: ProjectImage; staggerIndex?: number; reveal?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
+    enabled: reveal,
   })
   if (!media.platform || !media.videoId) return null
 
@@ -83,9 +85,10 @@ function RevealVideo({ media, staggerIndex = 0 }: { media: ProjectImage; stagger
   )
 }
 
-function RevealFigma({ media, staggerIndex = 0 }: { media: ProjectImage; staggerIndex?: number }) {
+function RevealFigma({ media, staggerIndex = 0, reveal = true }: { media: ProjectImage; staggerIndex?: number; reveal?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
+    enabled: reveal,
   })
   return (
     <div
@@ -106,9 +109,10 @@ function RevealFigma({ media, staggerIndex = 0 }: { media: ProjectImage; stagger
 }
 
 /** A local screen recording, looping muted like an image would sit. */
-function RevealLoopVideo({ media, staggerIndex = 0 }: { media: ProjectImage; staggerIndex?: number }) {
+function RevealLoopVideo({ media, staggerIndex = 0, reveal = true }: { media: ProjectImage; staggerIndex?: number; reveal?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
+    enabled: reveal,
   })
   return (
     <div
@@ -127,9 +131,10 @@ function RevealLoopVideo({ media, staggerIndex = 0 }: { media: ProjectImage; sta
  * bottom (PROJECTS-GUIDE.md, Composition Alignments). Shown whole, never
  * cropped — the frame follows the media's own height.
  */
-function RevealFramed({ media, staggerIndex = 0 }: { media: ProjectImage; staggerIndex?: number }) {
+function RevealFramed({ media, staggerIndex = 0, reveal = true }: { media: ProjectImage; staggerIndex?: number; reveal?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
+    enabled: reveal,
   })
   return (
     <div
@@ -146,31 +151,43 @@ function RevealFramed({ media, staggerIndex = 0 }: { media: ProjectImage; stagge
   )
 }
 
-/** Renders the appropriate media element based on type */
-export function StaggeredMedia({ item, staggerIndex = 0 }: { item: string | ProjectImage; staggerIndex?: number }) {
+/**
+ * Renders the appropriate media element based on type. `reveal: false` drops
+ * the scroll-linked clip, for the split case column, where images simply
+ * scroll in.
+ */
+export function StaggeredMedia({
+  item,
+  staggerIndex = 0,
+  reveal = true,
+}: {
+  item: string | ProjectImage
+  staggerIndex?: number
+  reveal?: boolean
+}) {
   // Plain string -> image path (backward compatible)
   if (typeof item === 'string') {
-    return <RevealImage src={item} alt="" staggerIndex={staggerIndex} />
+    return <RevealImage src={item} alt="" staggerIndex={staggerIndex} reveal={reveal} />
   }
 
   if (item.frame) {
-    return <RevealFramed media={item} staggerIndex={staggerIndex} />
+    return <RevealFramed media={item} staggerIndex={staggerIndex} reveal={reveal} />
   }
 
   if (item.type === 'video' && !item.platform && item.src) {
-    return <RevealLoopVideo media={item} staggerIndex={staggerIndex} />
+    return <RevealLoopVideo media={item} staggerIndex={staggerIndex} reveal={reveal} />
   }
 
   if (item.type === 'video' && item.videoId) {
-    return <RevealVideo media={item} staggerIndex={staggerIndex} />
+    return <RevealVideo media={item} staggerIndex={staggerIndex} reveal={reveal} />
   }
 
   if (item.type === 'figma' && item.figmaEmbedUrl) {
-    return <RevealFigma media={item} staggerIndex={staggerIndex} />
+    return <RevealFigma media={item} staggerIndex={staggerIndex} reveal={reveal} />
   }
 
   // Default: image object
-  return <RevealImage src={item.src} alt={item.title} staggerIndex={staggerIndex} />
+  return <RevealImage src={item.src} alt={item.title} staggerIndex={staggerIndex} reveal={reveal} />
 }
 
 export function ProjectGalleryStaggered({ section }: ProjectGalleryStaggeredProps) {

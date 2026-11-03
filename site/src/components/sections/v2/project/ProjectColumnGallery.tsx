@@ -15,9 +15,9 @@ interface ProjectColumnGalleryProps {
 }
 
 /**
- * The galleries of the split case template. Every item enters on its own as
- * it scrolls in — the scroll-linked reveal the staggered gallery uses — and
- * nothing pins.
+ * The galleries of the split case template. Every item simply scrolls in with
+ * the page — no scroll-linked reveal, the clip the staggered gallery opens its
+ * images with — and nothing pins.
  *
  * In pairs, an odd one out keeps its half and sits on the left; it is not
  * stretched to the full row to fill the space. Below `md` the pairs stack too,
@@ -43,7 +43,7 @@ export function ProjectColumnGallery({ section, layout }: ProjectColumnGalleryPr
       }`}
     >
       {items.map((item, i) => (
-        <StaggeredMedia key={i} item={item} staggerIndex={layout === 'pairs' ? i % 2 : 0} />
+        <StaggeredMedia key={i} item={item} reveal={false} />
       ))}
     </section>
   )

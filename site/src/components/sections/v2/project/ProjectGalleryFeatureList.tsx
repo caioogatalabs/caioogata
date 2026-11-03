@@ -54,9 +54,17 @@ function LocalVideo({ src, poster, title }: { src: string; poster?: string; titl
   )
 }
 
-function FeatureMedia({ image }: { image: ProjectImage }) {
+/**
+ * `still` is the split case column's form: the media as it is, scrolling in
+ * with the page — no scroll-linked reveal and no parallax drift.
+ */
+function FeatureMedia({ image, still = false }: { image: ProjectImage; still?: boolean }) {
   if (image.type === 'video' && !image.platform && image.src) {
-    return <LocalVideo src={image.src} poster={image.poster} title={image.title} />
+    return still ? (
+      <LoopVideo src={image.src} poster={image.poster} title={image.title} />
+    ) : (
+      <LocalVideo src={image.src} poster={image.poster} title={image.title} />
+    )
   }
 
   if (image.type === 'video' && image.videoId && image.platform) {
@@ -86,7 +94,11 @@ function FeatureMedia({ image }: { image: ProjectImage }) {
     )
   }
 
-  return <ParallaxRevealImage src={image.src} alt={image.title} />
+  return still ? (
+    <img src={image.src} alt={image.title} loading="lazy" className="w-full h-auto block" />
+  ) : (
+    <ParallaxRevealImage src={image.src} alt={image.title} />
+  )
 }
 
 export function ProjectGalleryFeatureList({
@@ -112,7 +124,7 @@ export function ProjectGalleryFeatureList({
         {features.map((feature, index) => (
           <div key={index} className="flex flex-col gap-4">
             <div ref={el => registerMedia?.(index, el)}>
-              <FeatureMedia image={feature.image} />
+              <FeatureMedia image={feature.image} still />
             </div>
             <div className="flex flex-col gap-2 md:grid md:grid-cols-8 md:gap-5 lg:sr-only">
               <p className={`${LABEL} md:col-span-4`}>{feature.name}</p>

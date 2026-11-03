@@ -7,13 +7,17 @@ import { useEffect, useRef, useState, useCallback } from 'react'
  * The reveal starts when the element's top edge is `startOffset` px
  * below the viewport bottom, and completes when it reaches `endFraction`
  * of the viewport height from the top.
+ *
+ * `enabled: false` leaves the element unclipped and listens to nothing — the
+ * split case template shows its images as they scroll in, with no reveal.
  */
 export function useScrollReveal({
   startFraction = 0.85,
   endFraction = 0.3,
+  enabled = true,
 } = {}) {
   const ref = useRef<HTMLElement>(null)
-  const [clipPath, setClipPath] = useState('inset(0 0 100% 0)')
+  const [clipPath, setClipPath] = useState(enabled ? 'inset(0 0 100% 0)' : 'none')
   const tickingRef = useRef(false)
 
   const update = useCallback(() => {
@@ -39,7 +43,7 @@ export function useScrollReveal({
 
   useEffect(() => {
     const el = ref.current
-    if (!el) return
+    if (!el || !enabled) return
 
     const prefersReduced = window.matchMedia(
       '(prefers-reduced-motion: reduce)'
@@ -65,7 +69,7 @@ export function useScrollReveal({
       window.removeEventListener('scroll', onScroll)
       window.removeEventListener('resize', onScroll)
     }
-  }, [update])
+  }, [update, enabled])
 
   return { ref, clipPath }
 }

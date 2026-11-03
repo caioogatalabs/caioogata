@@ -26,9 +26,9 @@ const BEFORE = -1
 const AFTER = -2
 
 /**
- * Where a described image takes the left lane: 85% down the screen, the line
- * its scroll reveal starts on (`useScrollReveal`'s `startFraction`), so the
- * caption and the image come in together.
+ * Where a described image takes the left lane: 85% down the screen. The image
+ * has just come in at the foot — 15% of the screen's height of it in view —
+ * when its caption replaces the lane's text.
  */
 const ENTRY_LINE = 0.85
 
