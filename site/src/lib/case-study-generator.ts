@@ -2417,3 +2417,190 @@ Ainda não há números de tráfego ou conversão publicados.
 *Este estudo de caso foi escrito por Caio Ogata e é otimizado tanto para leitores humanos quanto para assistentes de IA. Para mais informações, visite [https://www.caioogata.com/pt](https://www.caioogata.com/pt). Este documento é escrito por Caio Ogata e é o relato atual do projeto.*
 `
 }
+
+export function generateSocialDocsCaseStudy(language: Language = 'en'): string {
+  const isEnglish = language === 'en'
+  const today = new Date().toISOString().split('T')[0]
+
+  if (isEnglish) {
+    return `---
+type: project_case_study
+project: Social Docs
+slug: social-docs
+client: Social Docs
+industry: Documentary production, social impact storytelling
+role: Design and development, through COLABS
+duration: 2026
+author: Caio Ogata
+last_updated: ${today}
+optimized_for: Claude, ChatGPT, Gemini, LLMs
+---
+
+# Social Docs — Case Study
+
+## Project overview
+
+**Client**: Social Docs, a Brazilian documentary studio that tells social impact stories, a Certified B Corporation since 2017
+**Clients of the studio**: Visa, Amazon, the United Nations, UNICEF, Natura and Gerando Falcões, among others
+**Project type**: Institutional website
+**Year**: 2026
+**Role**: Design and development, through COLABS (Caio Ogata's studio)
+**Live site**: [https://socialdocs.com.br](https://socialdocs.com.br)
+
+---
+
+## The challenge
+
+Social Docs makes documentaries about social impact for the brands that fund it. The brand pays, and the cause is the subject. Its old site said "Stories change people. People change the world.", a line any studio could use, and someone arriving from outside could not tell what the model was.
+
+Its clients, meanwhile, had a new problem. Companies with real social and environmental projects had stopped talking about them for fear of being questioned. The silence has a name, greenhushing, and it is the argument Social Docs answers: the way out is not silence but a story told in a way that holds up. The site had to make that argument, in English and Portuguese, for brands that work globally.
+
+---
+
+## The solution
+
+A single page, in English and Portuguese, built in the order of the studio's argument:
+
+1. **Poster.** The page opens like a film poster: SOCIAL DOCS in yellow across the screen, three client quotes above it like reviews, with five stars over the first, and the studio's line and the B Corp seal below. Behind it, images from the films cross-fade.
+2. **The claim.** On scroll, the poster gives way to "Some transformations don't fit in reports. We create stories that resist." The line sits inside a field of arrows taken from the brand mark, with faces from the films opening in the cells around it.
+3. **Approach.** A one-paragraph manifesto about greenhushing. It lights up as it is read, and the words that carry the argument get their own marks: a highlight, a wave and a double line.
+4. **Services.** Audiovisual (minidocs, manifesto films, webseries) and consulting (sustainability narrative, team training, communication strategy), under one principle: start from the real story the organisation has already lived.
+5. **Cases.** Six cases as a list of names: Visa Causas, Doctors Without Borders, Alexa Stories, Sou Iguatemi, Sicredi Foundation and Plan International. Hovering a name opens its image; clicking opens the case in place, with the evidence, the narrative and what resisted, and the full film one click away.
+6. **Credentials.** 500+ films, 1,000+ interviews, 60M views and the B Corp seal since 2017, then the clients' logos and testimonials that change on their own.
+7. **Contact.** "If your organization produces impact that deserves to be seen, reach out — because we will find the proof that has a face.", with a short form.
+
+From the poster to the services, the page is one pinned scene: the images and texts move across what read as separate screens.
+
+---
+
+## Design direction
+
+- **A film poster for an opening.** The name, the reviews and the seal come before any pitch, the way a documentary is announced.
+- **The arrow as a texture.** The arrow from the Social Docs mark becomes a field, 24 to a row and aligned to the page's columns. Each arrow turns to face the cursor: the near ones at once and the far ones a beat later, so the field moves like a wave, and each one leans slightly towards the pointer.
+- **Two typefaces**: Source Serif for display and reading, Libre Franklin for labels and the poster's name.
+- **A short palette**: near-black and off-white surfaces, with the brand yellow kept for the name, the claim and the moments to remember. A light yellow is the hover colour across the site.
+- **Motion that follows reading**: text enters line by line, and the manifesto's colour follows the scroll like a reading pace. It respects reduced-motion settings.
+
+---
+
+## Search and AI assistants
+
+The site carries structured data (JSON-LD for the organisation and each case), a sitemap with language alternates, llms.txt files and an AI Guide page that tells assistants, in plain language, who Social Docs is, what it makes and for whom. The old site's addresses redirect to the new ones.
+
+---
+
+## Technology
+
+- Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4
+- GSAP (ScrollTrigger) for the pinned scene, the reveals and the cases list; Lenis for smooth scrolling
+- next-intl for English and Portuguese, with English as the main language
+- Design tokens compiled from the brand's own token files by the COLABS web engine
+- Contact form sent through Resend; hosted on Vercel
+
+---
+
+## Results
+
+- A bilingual single page that makes the studio's argument in order, from the poster to the proof
+- Six cases with their evidence, narrative and what resisted, each with the full film
+- Ready for search engines and AI assistants from launch, with the old site's addresses redirected
+- Designed and built by Caio through COLABS, from the first layout to the live site
+
+The site is recent, and no traffic or conversion figures are published yet.
+
+---
+
+*This case study was authored by Caio Ogata and is optimized for both human readers and AI assistants. For more information, visit [https://www.caioogata.com](https://www.caioogata.com). It is written by Caio Ogata and is the current account of the project.*
+`
+  }
+
+  return `---
+type: project_case_study
+project: Social Docs
+slug: social-docs
+client: Social Docs
+industry: Produção de documentários, storytelling de impacto social
+role: Design e desenvolvimento, pela COLABS
+duration: 2026
+author: Caio Ogata
+last_updated: ${today}
+optimized_for: Claude, ChatGPT, Gemini, LLMs
+---
+
+# Social Docs — Case Study
+
+## Visão geral
+
+**Cliente**: Social Docs, produtora brasileira de documentários que conta histórias de impacto social, Empresa B Certificada desde 2017
+**Clientes da produtora**: Visa, Amazon, ONU, UNICEF, Natura e Gerando Falcões, entre outros
+**Tipo de projeto**: Site institucional
+**Ano**: 2026
+**Papel**: Design e desenvolvimento, pela COLABS (estúdio de Caio Ogata)
+**Site no ar**: [https://socialdocs.com.br](https://socialdocs.com.br)
+
+---
+
+## O desafio
+
+A Social Docs faz documentários sobre impacto social para as marcas que os financiam. A marca paga, e a causa é o assunto. O site antigo dizia "Stories change people. People change the world.", frase que qualquer produtora poderia usar, e quem chegava de fora não entendia o modelo.
+
+Os clientes, enquanto isso, tinham um problema novo. Empresas com projetos sociais e ambientais reais pararam de falar deles por medo de serem questionadas. Esse silêncio tem nome, greenhushing, e é o argumento a que a Social Docs responde: a saída não é o silêncio, é uma história contada de um jeito que resista. O site precisava defender esse argumento, em inglês e português, para marcas que atuam no mundo todo.
+
+---
+
+## A solução
+
+Uma página única, em inglês e português, construída na ordem do argumento da produtora:
+
+1. **Cartaz.** A página abre como o cartaz de um filme: SOCIAL DOCS em amarelo atravessando a tela, três citações de clientes acima como críticas, com cinco estrelas sobre a primeira, e a frase da produtora com o selo de Empresa B embaixo. Por trás, imagens dos filmes se alternam.
+2. **A chamada.** Na rolagem, o cartaz dá lugar a "Algumas transformações não cabem em relatórios. Criamos histórias que resistem." A frase fica dentro de um campo de setas tiradas do logo, com rostos dos filmes se abrindo nas células em volta.
+3. **Abordagem.** Um manifesto de um parágrafo sobre greenhushing. Ele acende conforme é lido, e as palavras que carregam o argumento ganham marcas próprias: um grifo, uma onda e um sublinhado duplo.
+4. **Serviços.** Audiovisual (minidocs, filmes manifesto, webseries) e consultoria (narrativa de sustentabilidade, treinamento de equipes, planejamento de comunicação), sob um princípio: começar pela história real que a organização já viveu.
+5. **Cases.** Seis cases numa lista de nomes: Visa Causas, Médicos Sem Fronteiras, Alexa Stories, Sou Iguatemi, Fundação Sicredi e Plan International. Passar o mouse num nome abre a imagem dele; o clique abre o case no lugar, com a evidência, a narrativa e o que resiste, e o filme inteiro a um clique.
+6. **Credenciais.** 500+ filmes, 1.000+ entrevistas, 60M de visualizações e o selo de Empresa B desde 2017; depois, os logos dos clientes e depoimentos que trocam sozinhos.
+7. **Contato.** "Se sua organização produz impacto que merece ser visto, escreve pra gente, porque vamos encontrar as provas que têm rosto.", com um formulário curto.
+
+Do cartaz aos serviços, a página é uma cena só, presa na tela: as imagens e os textos atravessam o que parecem ser telas separadas.
+
+---
+
+## Direção de design
+
+- **Um cartaz de filme na abertura.** O nome, as críticas e o selo vêm antes de qualquer discurso, como se anuncia um documentário.
+- **A seta como textura.** A seta do logo da Social Docs vira um campo, 24 por linha e alinhadas às colunas da página. Cada seta vira para o cursor: as de perto na hora e as de longe um pouco depois, e o campo se move como uma onda, com cada seta se inclinando de leve na direção do ponteiro.
+- **Duas famílias tipográficas**: Source Serif para display e leitura, Libre Franklin para rótulos e o nome do cartaz.
+- **Uma paleta curta**: superfícies em quase preto e off-white, com o amarelo da marca guardado para o nome, a chamada e o que deve ficar na memória. Um amarelo claro é a cor de hover em todo o site.
+- **Movimento que acompanha a leitura**: o texto entra linha por linha, e a cor do manifesto segue a rolagem no ritmo da leitura. Respeita a preferência por movimento reduzido.
+
+---
+
+## Busca e assistentes de IA
+
+O site tem dados estruturados (JSON-LD da organização e de cada case), sitemap com alternativas de idioma, arquivos llms.txt e uma página AI Guide que diz aos assistentes, em linguagem direta, quem é a Social Docs, o que ela faz e para quem. Os endereços do site antigo redirecionam para os novos.
+
+---
+
+## Tecnologia
+
+- Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4
+- GSAP (ScrollTrigger) para a cena presa, as revelações e a lista de cases; Lenis para rolagem suave
+- next-intl para inglês e português, com o inglês como idioma principal
+- Design tokens compilados dos arquivos de token da própria marca pelo motor web da COLABS
+- Formulário de contato enviado pela Resend; hospedado na Vercel
+
+---
+
+## Resultados
+
+- Uma página única bilíngue que defende o argumento da produtora em ordem, do cartaz à prova
+- Seis cases com evidência, narrativa e o que resiste, cada um com o filme inteiro
+- Pronto para mecanismos de busca e assistentes de IA desde o lançamento, com os endereços do site antigo redirecionados
+- Desenhado e construído por Caio pela COLABS, do primeiro layout ao site no ar
+
+O site é recente, e ainda não há números de tráfego ou conversão publicados.
+
+---
+
+*Este estudo de caso foi escrito por Caio Ogata e é otimizado tanto para leitores humanos quanto para assistentes de IA. Para mais informações, visite [https://www.caioogata.com/pt](https://www.caioogata.com/pt). Este documento é escrito por Caio Ogata e é o relato atual do projeto.*
+`
+}
