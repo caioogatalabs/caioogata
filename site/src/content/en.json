@@ -1059,44 +1059,6 @@
             ]
           },
           {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/mobile-abertura.webp",
-                    "title": "Mobile: poster, claim and cases"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/mobile-leitura.webp",
-                    "title": "Mobile: manifesto, testimonial and numbers"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/mobile-navegacao.webp",
-                    "title": "Mobile: open case, menu and contact"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "type": "info"
           }
         ],
