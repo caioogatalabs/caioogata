@@ -972,36 +972,10 @@
                 ],
                 "images": [
                   {
-                    "src": "/projects/social-docs/hero.mp4",
-                    "title": "Poster into the claim",
-                    "type": "video",
-                    "poster": "/projects/social-docs/hero.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
                     "src": "/projects/social-docs/works.mp4",
                     "title": "Cases",
                     "type": "video",
                     "poster": "/projects/social-docs/works.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/case.mp4",
-                    "title": "Open case",
-                    "type": "video",
-                    "poster": "/projects/social-docs/case.webp"
                   }
                 ]
               }
@@ -1117,10 +1091,10 @@
         ],
         "images": [
           {
-            "src": "/projects/social-docs/opening.mp4",
+            "src": "/projects/social-docs/intro.mp4",
             "title": "Opening",
             "type": "video",
-            "poster": "/projects/social-docs/opening.webp"
+            "poster": "/projects/social-docs/intro.webp"
           },
           {
             "src": "/projects/social-docs/home-hero-cartaz.webp",
