@@ -983,6 +983,32 @@
                 ],
                 "images": [
                   {
+                    "src": "/projects/social-docs/hero-a.mp4",
+                    "title": "Hero",
+                    "type": "video",
+                    "poster": "/projects/social-docs/hero-a.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/mobile-r3.mp4",
+                    "title": "Mobile",
+                    "type": "video",
+                    "poster": "/projects/social-docs/mobile-r3.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
                     "src": "/projects/social-docs/works-r2.mp4",
                     "title": "Cases",
                     "type": "video",
@@ -999,16 +1025,6 @@
           {
             "type": "gallery-feature-list",
             "features": [
-              {
-                "name": "The arrows",
-                "image": {
-                  "src": "/projects/social-docs/texture.mp4",
-                  "title": "Arrows",
-                  "type": "video",
-                  "poster": "/projects/social-docs/texture.webp"
-                },
-                "description": "The arrow from the brand mark becomes a field, 24 to a row and aligned to the page's columns. Each arrow turns to face the cursor, the near ones at once and the far ones a beat later, so the field moves like a wave. Faces from the films open in the cells around the claim."
-              },
               {
                 "name": "The manifesto",
                 "image": {
@@ -1038,16 +1054,6 @@
                   "poster": "/projects/social-docs/credentials.webp"
                 },
                 "description": "500+ films, 1,000+ interviews, 60M views and a B Corp seal since 2017. The numbers give way to the clients, and the testimonials change on their own while a line under each one fills like a timer."
-              },
-              {
-                "name": "On mobile",
-                "image": {
-                  "src": "/projects/social-docs/mobile-r2.mp4",
-                  "title": "Mobile",
-                  "type": "video",
-                  "poster": "/projects/social-docs/mobile-r2.webp"
-                },
-                "description": "On a phone, the menu opens from the bar at the bottom, within reach of the thumb, and the case list follows the scroll with the active name over the image, in the middle of the screen."
               }
             ]
           },

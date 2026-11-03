@@ -983,6 +983,32 @@
                 ],
                 "images": [
                   {
+                    "src": "/projects/social-docs/hero-a.mp4",
+                    "title": "Hero",
+                    "type": "video",
+                    "poster": "/projects/social-docs/hero-a.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/mobile-r3.mp4",
+                    "title": "Mobile",
+                    "type": "video",
+                    "poster": "/projects/social-docs/mobile-r3.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
                     "src": "/projects/social-docs/works-r2.mp4",
                     "title": "Cases",
                     "type": "video",
@@ -999,16 +1025,6 @@
           {
             "type": "gallery-feature-list",
             "features": [
-              {
-                "name": "As setas",
-                "image": {
-                  "src": "/projects/social-docs/texture.mp4",
-                  "title": "Arrows",
-                  "type": "video",
-                  "poster": "/projects/social-docs/texture.webp"
-                },
-                "description": "A seta do logo vira um campo, 24 por linha e alinhadas às colunas da página. Cada seta vira para o cursor, as de perto na hora e as de longe um pouco depois, e o campo se move como uma onda. Rostos dos filmes se abrem nas células em volta da chamada."
-              },
               {
                 "name": "O manifesto",
                 "image": {
@@ -1038,16 +1054,6 @@
                   "poster": "/projects/social-docs/credentials.webp"
                 },
                 "description": "500+ filmes, 1.000+ entrevistas, 60M de visualizações e o selo de Empresa B desde 2017. Os números dão lugar aos clientes, e os depoimentos trocam sozinhos enquanto uma linha embaixo de cada um enche como um temporizador."
-              },
-              {
-                "name": "No celular",
-                "image": {
-                  "src": "/projects/social-docs/mobile-r2.mp4",
-                  "title": "Mobile",
-                  "type": "video",
-                  "poster": "/projects/social-docs/mobile-r2.webp"
-                },
-                "description": "No celular, o menu abre a partir da barra de baixo, ao alcance do polegar, e a lista de cases acompanha a rolagem com o nome ativo sobre a imagem, no meio da tela."
               }
             ]
           },
