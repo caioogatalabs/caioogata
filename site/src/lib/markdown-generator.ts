@@ -1,6 +1,7 @@
 import enContent from '@/content/en.json'
 import ptContent from '@/content/pt-br.json'
 import type { Content, Language, Job, SkillCategory, EducationItem, QuickFact, ProjectItem } from '@/content/types'
+import { published } from '@/content/drafts'
 
 const SITE = 'https://www.caioogata.com'
 /** The site in the document's language: Portuguese pages live under `/pt`. */
@@ -20,7 +21,7 @@ function caseStudyUrlFor(url: string, isEnglish: boolean) {
 const TITLE = 'Creative Designer'
 
 export function generateLLMSIndex(): string {
-  const content = enContent as Content
+  const content = published(enContent as Content)
   const today = new Date().toISOString().split('T')[0]
   const caseStudies = content.projects.items.filter(p => p.caseStudyUrl)
 
@@ -66,7 +67,7 @@ ${content.contact.links.map(l => `- [${l.label}](${l.url})`).join('\n')}
 }
 
 export function generateMarkdown(language: Language = 'en'): string {
-  const content = (language === 'en' ? enContent : ptContent) as Content
+  const content = published((language === 'en' ? enContent : ptContent) as Content)
   const today = new Date().toISOString().split('T')[0]
   const isEnglish = language === 'en'
 

@@ -2,6 +2,8 @@ import { MetadataRoute } from 'next'
 import content from '@/content/en.json'
 import { SITE_URL as SITE } from '@/lib/i18n'
 import { absoluteUrl, languageAlternates } from '@/lib/seo'
+import type { Content } from '@/content/types'
+import { published } from '@/content/drafts'
 
 /**
  * Every page a crawler should know about, in both languages, plus the
@@ -14,7 +16,7 @@ import { absoluteUrl, languageAlternates } from '@/lib/seo'
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   const today = new Date()
-  const projects = content.projects.items
+  const projects = published(content as unknown as Content).projects.items
 
   const paths: { path: string; priority: number }[] = [
     { path: '/', priority: 1.0 },

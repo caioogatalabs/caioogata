@@ -2,11 +2,12 @@ import type { Metadata } from 'next'
 import en from '@/content/en.json'
 import pt from '@/content/pt-br.json'
 import type { Content, Language } from '@/content/types'
+import { published } from '@/content/drafts'
 import { type Locale, SITE_URL, localePath, toLanguage } from '@/lib/i18n'
 
 /** Server-side content lookup by route segment. Never imported by client code. */
 export function contentFor(locale: Locale): Content {
-  return (locale === 'pt' ? pt : en) as unknown as Content
+  return published((locale === 'pt' ? pt : en) as unknown as Content)
 }
 
 /** Absolute URL of an unprefixed path in the given language. */
