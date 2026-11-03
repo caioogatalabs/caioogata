@@ -42,7 +42,11 @@ const COL_START: Record<number, string> = {
   9: 'lg:col-start-9', 10: 'lg:col-start-10', 11: 'lg:col-start-11', 12: 'lg:col-start-12',
 }
 
-function RevealImage({ src, alt, staggerIndex = 0, reveal = true }: { src: string; alt: string; staggerIndex?: number; reveal?: boolean }) {
+/**
+ * `whole` drops the gallery's 500px cap: the image keeps its own height at
+ * whatever width it is given, uncropped.
+ */
+function RevealImage({ src, alt, staggerIndex = 0, reveal = true, whole = false }: { src: string; alt: string; staggerIndex?: number; reveal?: boolean; whole?: boolean }) {
   const { ref, clipPath } = useScrollReveal({
     startFraction: 0.85 + staggerIndex * 0.03,
     enabled: reveal,
@@ -57,7 +61,7 @@ function RevealImage({ src, alt, staggerIndex = 0, reveal = true }: { src: strin
         src={src}
         alt={alt}
         loading="lazy"
-        className="w-full max-h-[500px] min-h-[200px] object-cover block"
+        className={whole ? 'w-full h-auto block' : 'w-full max-h-[500px] min-h-[200px] object-cover block'}
       />
     </div>
   )
@@ -152,22 +156,25 @@ function RevealFramed({ media, staggerIndex = 0, reveal = true }: { media: Proje
 }
 
 /**
- * Renders the appropriate media element based on type. `reveal: false` drops
- * the scroll-linked clip, for the split case column, where images simply
- * scroll in.
+ * Renders the appropriate media element based on type. `still` is the split
+ * case column's form: the media as it is, scrolling in with the page — no
+ * scroll-linked clip, and an image at its whole height rather than cropped to
+ * the gallery's cap.
  */
 export function StaggeredMedia({
   item,
   staggerIndex = 0,
-  reveal = true,
+  still = false,
 }: {
   item: string | ProjectImage
   staggerIndex?: number
-  reveal?: boolean
+  still?: boolean
 }) {
+  const reveal = !still
+
   // Plain string -> image path (backward compatible)
   if (typeof item === 'string') {
-    return <RevealImage src={item} alt="" staggerIndex={staggerIndex} reveal={reveal} />
+    return <RevealImage src={item} alt="" staggerIndex={staggerIndex} reveal={reveal} whole={still} />
   }
 
   if (item.frame) {
@@ -187,7 +194,7 @@ export function StaggeredMedia({
   }
 
   // Default: image object
-  return <RevealImage src={item.src} alt={item.title} staggerIndex={staggerIndex} reveal={reveal} />
+  return <RevealImage src={item.src} alt={item.title} staggerIndex={staggerIndex} reveal={reveal} whole={still} />
 }
 
 export function ProjectGalleryStaggered({ section }: ProjectGalleryStaggeredProps) {

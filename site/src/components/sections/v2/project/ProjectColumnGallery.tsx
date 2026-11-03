@@ -19,6 +19,11 @@ interface ProjectColumnGalleryProps {
  * the page — no scroll-linked reveal, the clip the staggered gallery opens its
  * images with — and nothing pins.
  *
+ * The column sets the width and the image its own height. The twelve-column
+ * gallery capped images at 500px and cropped the rest, which on a wide screen
+ * cut the top and foot off a 16:10 capture once the column ran past 800px; a
+ * taller capture — a whole section of a site — runs as tall as it is.
+ *
  * In pairs, an odd one out keeps its half and sits on the left; it is not
  * stretched to the full row to fill the space. Below `md` the pairs stack too,
  * where half of a phone's width would turn them into thumbnails.
@@ -43,7 +48,7 @@ export function ProjectColumnGallery({ section, layout }: ProjectColumnGalleryPr
       }`}
     >
       {items.map((item, i) => (
-        <StaggeredMedia key={i} item={item} reveal={false} />
+        <StaggeredMedia key={i} item={item} still />
       ))}
     </section>
   )
