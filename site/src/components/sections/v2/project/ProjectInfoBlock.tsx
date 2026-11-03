@@ -65,10 +65,12 @@ export function ProjectInfoBlock({ project }: ProjectInfoBlockProps) {
           <Value>{project.technologies || '\u2014'}</Value>
         </GridItem>
 
-        {/* Columns 8-9: Credits */}
-        <GridItem span={2} start={8} tabletSpan={4} mobileSpan={4} className="-entrance -fade -a-2">
-          <Label>{t.credits}</Label>
-          {project.credits && project.credits.length > 0 ? (
+        {/* Columns 8-9: Credits. A case with nobody to credit leaves the
+            columns empty rather than a label over a dash; Links keeps its
+            place at 10. */}
+        {project.credits && project.credits.length > 0 && (
+          <GridItem span={2} start={8} tabletSpan={4} mobileSpan={4} className="-entrance -fade -a-2">
+            <Label>{t.credits}</Label>
             <div className="space-y-1">
               {project.credits.map((credit, i) => (
                 <p
@@ -93,10 +95,8 @@ export function ProjectInfoBlock({ project }: ProjectInfoBlockProps) {
                 </p>
               ))}
             </div>
-          ) : (
-            <Value>{'\u2014'}</Value>
-          )}
-        </GridItem>
+          </GridItem>
+        )}
 
         {/* Columns 10-12: Links */}
         <GridItem span={3} start={10} tabletSpan={4} mobileSpan={4} className="-entrance -fade -a-3">

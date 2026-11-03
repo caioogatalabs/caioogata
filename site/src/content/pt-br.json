@@ -953,21 +953,21 @@
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
         "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social. Ela faz documentários para marcas e organizações como Visa, Amazon e UNICEF e é Empresa B Certificada desde 2017.",
-        "summary": "O site de uma produtora de documentários que abre como cartaz de filme e argumenta como documentário.",
+        "summary": "O site de uma produtora de histórias de impacto social, que defende a sua tese antes de vender.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
         "impact": "Uma página em inglês e português que corre como uma cena só, do cartaz aos serviços, e seis cases que abrem no lugar com a evidência, a narrativa e o que resiste, com o filme inteiro a um clique. Dados estruturados, arquivos llms.txt e uma página AI Guide dizem a buscadores e assistentes quem é a produtora. Caio desenhou e construiu o site pela COLABS, do primeiro layout ao site no ar.",
         "caseStudyUrl": "/llms/projects/social-docs.txt",
         "links": [
           {
-            "label": "Site no ar — socialdocs.com.br",
+            "label": "socialdocs.com.br",
             "url": "https://socialdocs.com.br"
           }
         ],
         "sections": [
           {
             "type": "hero",
-            "body": "O site de uma produtora de documentários que abre como cartaz de filme e argumenta como um dos seus filmes."
+            "body": "Um site que se posiciona antes de vender. A tese é da Social Docs: algumas transformações não cabem em relatórios."
           },
           {
             "type": "challenge",
@@ -996,22 +996,22 @@
             "type": "impact",
             "stats": [
               {
-                "value": "6",
-                "label": "Cases com evidência, narrativa e o que resiste"
+                "value": "100",
+                "label": "SEO no PageSpeed Insights do Google, no celular e no computador"
               },
               {
-                "value": "24",
-                "label": "Setas por linha, cada uma virando para o cursor"
+                "value": "100",
+                "label": "Acessibilidade, na mesma medição"
               },
               {
-                "value": "2",
-                "label": "Idiomas, com o inglês primeiro"
+                "value": "100",
+                "label": "Boas práticas, na mesma medição"
               }
             ]
           },
           {
             "type": "statement",
-            "body": "Ela abre como o cartaz de um filme: o nome, as críticas e o selo, antes de qualquer palavra de venda."
+            "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte sobre impacto social, com os filmes como prova."
           },
           {
             "type": "gallery-feature-list",

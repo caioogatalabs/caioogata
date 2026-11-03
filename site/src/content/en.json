@@ -953,21 +953,21 @@
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
         "description": "The new website of Social Docs, Brazil's first studio specializing in social impact stories. It makes documentaries for brands and organizations such as Visa, Amazon and UNICEF, and has been a Certified B Corporation since 2017.",
-        "summary": "A documentary studio's site that opens like a film poster and makes its case like a documentary.",
+        "summary": "The site of a social impact storytelling studio that argues its thesis before it sells.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
         "impact": "One page in English and Portuguese that runs as a single scene from the poster to the services, and six cases that open in place with their evidence, their narrative and what resisted, with the full film one click away. Structured data, llms.txt files and an AI Guide page tell search engines and assistants who the studio is. Caio designed and built it through COLABS, from the first layout to the live site.",
         "caseStudyUrl": "/llms/projects/social-docs.txt",
         "links": [
           {
-            "label": "Live site — socialdocs.com.br",
+            "label": "socialdocs.com.br",
             "url": "https://socialdocs.com.br"
           }
         ],
         "sections": [
           {
             "type": "hero",
-            "body": "A documentary studio's website that opens like a film poster and makes its case like one of its films."
+            "body": "A site that takes a position before it sells. The thesis is Social Docs' own: some transformations don't fit in reports."
           },
           {
             "type": "challenge",
@@ -996,22 +996,22 @@
             "type": "impact",
             "stats": [
               {
-                "value": "6",
-                "label": "Cases with evidence, narrative and what resisted"
+                "value": "100",
+                "label": "SEO on Google's PageSpeed Insights, on mobile and desktop"
               },
               {
-                "value": "24",
-                "label": "Arrows to a row, each turning to the cursor"
+                "value": "100",
+                "label": "Accessibility, in the same test"
               },
               {
-                "value": "2",
-                "label": "Languages, English first"
+                "value": "100",
+                "label": "Best practices, in the same test"
               }
             ]
           },
           {
             "type": "statement",
-            "body": "It opens like a film poster: the name, the reviews and the seal, before a single word of pitch."
+            "body": "Social Docs makes its living telling real stories. The site tells its own: a strong thesis on social impact, with the films as proof."
           },
           {
             "type": "gallery-feature-list",
