@@ -983,10 +983,10 @@
                 ],
                 "images": [
                   {
-                    "src": "/projects/social-docs/works.mp4",
+                    "src": "/projects/social-docs/works-r2.mp4",
                     "title": "Cases",
                     "type": "video",
-                    "poster": "/projects/social-docs/works.webp"
+                    "poster": "/projects/social-docs/works-r2.webp"
                   }
                 ]
               }
@@ -1029,20 +1029,20 @@
               {
                 "name": "The manifesto",
                 "image": {
-                  "src": "/projects/social-docs/manifesto.mp4",
+                  "src": "/projects/social-docs/manifesto-r2.mp4",
                   "title": "Manifesto",
                   "type": "video",
-                  "poster": "/projects/social-docs/manifesto.webp"
+                  "poster": "/projects/social-docs/manifesto-r2.webp"
                 },
                 "description": "The approach is one paragraph about greenhushing. It lights up as it is read, and the words that carry the argument get their own marks: a highlight, a wave and a double line."
               },
               {
                 "name": "Services",
                 "image": {
-                  "src": "/projects/social-docs/services.mp4",
+                  "src": "/projects/social-docs/services-r2.mp4",
                   "title": "Services",
                   "type": "video",
-                  "poster": "/projects/social-docs/services.webp"
+                  "poster": "/projects/social-docs/services-r2.webp"
                 },
                 "description": "Audiovisual and consulting rise over the manifesto, and one principle sits under both: start from the real story the organisation has already lived."
               },

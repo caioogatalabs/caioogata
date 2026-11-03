@@ -983,10 +983,10 @@
                 ],
                 "images": [
                   {
-                    "src": "/projects/social-docs/works.mp4",
+                    "src": "/projects/social-docs/works-r2.mp4",
                     "title": "Cases",
                     "type": "video",
-                    "poster": "/projects/social-docs/works.webp"
+                    "poster": "/projects/social-docs/works-r2.webp"
                   }
                 ]
               }
@@ -1029,20 +1029,20 @@
               {
                 "name": "O manifesto",
                 "image": {
-                  "src": "/projects/social-docs/manifesto.mp4",
+                  "src": "/projects/social-docs/manifesto-r2.mp4",
                   "title": "Manifesto",
                   "type": "video",
-                  "poster": "/projects/social-docs/manifesto.webp"
+                  "poster": "/projects/social-docs/manifesto-r2.webp"
                 },
                 "description": "A abordagem é um parágrafo sobre greenhushing. Ele acende conforme é lido, e as palavras que carregam o argumento ganham marcas próprias: um grifo, uma onda e um sublinhado duplo."
               },
               {
                 "name": "Serviços",
                 "image": {
-                  "src": "/projects/social-docs/services.mp4",
+                  "src": "/projects/social-docs/services-r2.mp4",
                   "title": "Services",
                   "type": "video",
-                  "poster": "/projects/social-docs/services.webp"
+                  "poster": "/projects/social-docs/services-r2.webp"
                 },
                 "description": "Audiovisual e consultoria sobem por cima do manifesto, e um princípio fica embaixo dos dois: começar pela história real que a organização já viveu."
               },
