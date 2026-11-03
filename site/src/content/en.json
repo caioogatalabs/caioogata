@@ -1038,6 +1038,16 @@
                   "poster": "/projects/social-docs/credentials.webp"
                 },
                 "description": "500+ films, 1,000+ interviews, 60M views and a B Corp seal since 2017. The numbers give way to the clients, and the testimonials change on their own while a line under each one fills like a timer."
+              },
+              {
+                "name": "On mobile",
+                "image": {
+                  "src": "/projects/social-docs/mobile.mp4",
+                  "title": "Mobile",
+                  "type": "video",
+                  "poster": "/projects/social-docs/mobile.webp"
+                },
+                "description": "On a phone, the menu opens from the bar at the bottom, within reach of the thumb, and the case list follows the scroll with the active name over the image, in the middle of the screen."
               }
             ]
           },

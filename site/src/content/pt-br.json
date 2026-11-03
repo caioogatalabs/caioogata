@@ -1038,6 +1038,16 @@
                   "poster": "/projects/social-docs/credentials.webp"
                 },
                 "description": "500+ filmes, 1.000+ entrevistas, 60M de visualizações e o selo de Empresa B desde 2017. Os números dão lugar aos clientes, e os depoimentos trocam sozinhos enquanto uma linha embaixo de cada um enche como um temporizador."
+              },
+              {
+                "name": "No celular",
+                "image": {
+                  "src": "/projects/social-docs/mobile.mp4",
+                  "title": "Mobile",
+                  "type": "video",
+                  "poster": "/projects/social-docs/mobile.webp"
+                },
+                "description": "No celular, o menu abre a partir da barra de baixo, ao alcance do polegar, e a lista de cases acompanha a rolagem com o nome ativo sobre a imagem, no meio da tela."
               }
             ]
           },
