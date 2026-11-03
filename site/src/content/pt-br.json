@@ -993,23 +993,6 @@
             ]
           },
           {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "100",
-                "label": "SEO no PageSpeed Insights do Google, no celular e no computador"
-              },
-              {
-                "value": "100",
-                "label": "Acessibilidade, na mesma medição"
-              },
-              {
-                "value": "100",
-                "label": "Boas práticas, na mesma medição"
-              }
-            ]
-          },
-          {
             "type": "statement",
             "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte, números, cases e depoimentos como prova."
           },

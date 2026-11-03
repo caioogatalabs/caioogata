@@ -2508,7 +2508,6 @@ The site carries structured data (JSON-LD for the organisation and each case), a
 - A bilingual single page that makes the studio's argument in order, from the poster to the proof
 - Six cases with their evidence, narrative and what resisted, each with the full film
 - Ready for search engines and AI assistants from launch, with the old site's addresses redirected
-- 100 for SEO, accessibility and best practices on Google's PageSpeed Insights, on mobile and desktop (3 November 2026)
 - Designed and built by Caio through COLABS, from the first layout to the live site
 
 The site is recent, and no traffic or conversion figures are published yet.
@@ -2600,7 +2599,6 @@ O site tem dados estruturados (JSON-LD da organização e de cada case), sitemap
 - Uma página única bilíngue que defende o argumento da produtora em ordem, do cartaz à prova
 - Seis cases com evidência, narrativa e o que resiste, cada um com o filme inteiro
 - Pronto para mecanismos de busca e assistentes de IA desde o lançamento, com os endereços do site antigo redirecionados
-- 100 em SEO, acessibilidade e boas práticas no PageSpeed Insights do Google, no celular e no computador (3 de novembro de 2026)
 - Desenhado e construído por Caio pela COLABS, do primeiro layout ao site no ar
 
 O site é recente, e ainda não há números de tráfego ou conversão publicados.

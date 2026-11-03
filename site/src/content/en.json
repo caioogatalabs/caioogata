@@ -993,23 +993,6 @@
             ]
           },
           {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "100",
-                "label": "SEO on Google's PageSpeed Insights, on mobile and desktop"
-              },
-              {
-                "value": "100",
-                "label": "Accessibility, in the same test"
-              },
-              {
-                "value": "100",
-                "label": "Best practices, in the same test"
-              }
-            ]
-          },
-          {
             "type": "statement",
             "body": "Social Docs makes its living telling real stories. The site tells its own: a strong thesis, numbers, cases and testimonials as proof."
           },
