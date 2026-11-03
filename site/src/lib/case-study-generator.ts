@@ -2229,7 +2229,7 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## Project overview
 
-**Client**: Organne, a Brazilian brand of Vietnamese ceramic vases ("Design Vietnamita Autoral")
+**Client**: Organne, a Brazilian house of handmade Vietnamese vases ("Design Vietnamita Autoral"). The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and treats its catalogue as a collection of works
 **Audiences**: clients choosing a piece for a home, and the architects and interior designers who specify pieces for projects
 **Project type**: Brand website and product collection
 **Year**: 2026
@@ -2239,9 +2239,11 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## The challenge
 
-Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam, the process and the meaning of the pieces were nowhere. The seven lines were flat pages, and more than a hundred pieces had no search and no way to compare them.
+An Organne vase has a high value and often a sentimental one: some clients treat theirs as part of the family's heritage. Each piece is made by hand in Vietnam by families of craftsmen, in a technique passed down through generations, and no two come out the same. Each mould is broken when the master who made it dies.
 
-It failed both people the brand depends on. The client buying for a home is looking for meaning, a story and something to contemplate, and needs to want a piece before deciding. The architect or interior designer often makes the call, and needs to find and compare pieces quickly, with the technical data presented well.
+For the client buying for a home, the site has to show where that value comes from: the origin, the process and the meaning, before the product. On the other side are the architects and interior designers, who often decide which piece goes into a project. They need a fast site that helps them choose, and compare sizes and finishes with the technical data presented well.
+
+The old site served neither. It read like a generic catalogue: the opening talked about refinement and elegance, which any brand can say, the seven lines were flat pages, and more than a hundred pieces had no search and no way to compare them.
 
 The ambition was larger than a new catalogue: to place Organne in the imagination, not only in the market, as a global house of Vietnamese vases with a quiet sophistication. No hard sell and no explicit "luxury". Origin, process and meaning come before the product, so desire comes before the decision.
 
@@ -2249,11 +2251,11 @@ The ambition was larger than a new catalogue: to place Organne in the imaginatio
 
 ## The solution
 
-The argument that shaped the site: desire is built slowly, and specifying takes speed. Instead of averaging the two, the site is split by intention.
+The site is split by what each visitor came to do, instead of meeting in the middle. The argument behind it: desire is built slowly, and specifying takes speed.
 
-**The emotional zone (Home, About).** The goal is perception, desire and memory. One idea per scroll, type in the lead, reveals timed so the time spent is the point. Friction here is deliberate.
+**The emotional zone (Home, About), made for the client.** The goal is perception, desire and memory. It tells the origin and the process slowly: one idea per scroll, type in the lead, reveals timed so the time spent is the point. Friction here is deliberate.
 
-**The functional zone (Collection, Editorial, For professionals, Contact).** The goal is finishing a task. Filters, clear hierarchy, continuity and technical data. Friction here is the enemy, and the motion gets out of the way.
+**The functional zone (Collection, Editorial, For professionals, Contact), made for the specifier.** The goal is finishing a task. Filters, clear hierarchy, continuity and technical data. Friction here is the enemy, and the motion gets out of the way.
 
 A minimal interface does both jobs. It is the most emotional, because the object takes the screen, and the most usable, because nothing competes with it.
 
@@ -2332,7 +2334,7 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## Visão geral
 
-**Cliente**: Organne, marca brasileira de vasos de cerâmica vietnamitas ("Design Vietnamita Autoral")
+**Cliente**: Organne, grife brasileira de vasos vietnamitas feitos à mão ("Design Vietnamita Autoral"). A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã e trata o catálogo como acervo
 **Públicos**: clientes que escolhem uma peça para casa, e os arquitetos e designers de interiores que especificam peças para projetos
 **Tipo de projeto**: Site de marca e acervo de produtos
 **Ano**: 2026
@@ -2342,9 +2344,11 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 ## O desafio
 
-O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã, o processo e o significado das peças não apareciam. As sete linhas eram páginas planas, e mais de cem peças não tinham busca nem comparação.
+Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações, e nunca sai igual a outra. Cada molde é quebrado quando o mestre que o fez morre.
 
-Falhava com as duas pessoas de quem a marca depende. O cliente que compra para casa busca significado, história e contemplação, e precisa desejar a peça antes de decidir. O arquiteto ou designer de interiores muitas vezes é quem decide, e precisa encontrar e comparar peças rápido, com os dados técnicos bem apresentados.
+Para o cliente que compra para casa, o site precisa mostrar de onde vem esse valor: a origem, o processo e o significado, antes do produto. Do outro lado estão os arquitetos e decoradores, que muitas vezes decidem qual peça entra no projeto. Eles precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos, com os dados técnicos bem apresentados.
+
+O site antigo não atendia nenhum dos dois. Parecia um catálogo genérico: a abertura falava de requinte e elegância, o que qualquer marca pode dizer, as sete linhas eram páginas planas, e mais de cem peças não tinham busca nem comparação.
 
 A ambição era maior que um catálogo novo: posicionar a Organne no imaginário, não só no mercado, como uma grife global de vasos vietnamitas, com sofisticação silenciosa. Sem apelo comercial e sem "luxo" explícito. Origem, processo e significado vêm antes do produto, para que o desejo venha antes da decisão.
 
@@ -2352,11 +2356,11 @@ A ambição era maior que um catálogo novo: posicionar a Organne no imaginário
 
 ## A solução
 
-O argumento que deu forma ao site: desejo se constrói devagar, e especificar exige velocidade. Em vez de buscar uma média entre os dois, o site se divide por intenção.
+O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. O argumento por trás: desejo se constrói devagar, e especificar exige velocidade.
 
-**A zona emocional (Home, A Organne).** O objetivo é percepção, desejo e permanência. Uma ideia por rolagem, a tipografia na frente e revelações no tempo certo, porque o tempo é o argumento. Aqui a fricção é intencional.
+**A zona emocional (Home, A Organne), feita para o cliente.** O objetivo é percepção, desejo e permanência. Ela conta a origem e o processo devagar: uma ideia por rolagem, a tipografia na frente e revelações no tempo certo, porque o tempo é o argumento. Aqui a fricção é intencional.
 
-**A zona funcional (Acervo, Editorial, Para Profissionais, Contato).** O objetivo é concluir a tarefa. Filtros, hierarquia clara, continuidade e dados técnicos. Aqui a fricção é inimiga, e o movimento sai da frente.
+**A zona funcional (Acervo, Editorial, Para Profissionais, Contato), feita para o especificador.** O objetivo é concluir a tarefa. Filtros, hierarquia clara, continuidade e dados técnicos. Aqui a fricção é inimiga, e o movimento sai da frente.
 
 Uma interface mínima faz os dois trabalhos. É a mais emocional, porque o objeto domina a tela, e a mais usável, porque nada compete com ele.
 
