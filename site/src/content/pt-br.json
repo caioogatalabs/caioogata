@@ -760,7 +760,7 @@
         "slug": "organne",
         "cover": "/projects/organne/cover.mp4",
         "year": "2026",
-        "description": "O site da Organne, marca brasileira de vasos de cerâmica vietnamitas. Ele conta de onde vêm as peças e reúne o acervo inteiro: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
+        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
         "summary": "Um site para dois públicos: o cliente que deseja a peça e o especificador que precisa encontrá-la.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -773,8 +773,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "O site antigo da Organne parecia um catálogo genérico. A abertura falava de requinte e elegância, o que qualquer marca pode dizer, e o Vietnã e o processo das peças não apareciam. Mais de cem peças não tinham busca nem comparação. E o site precisava servir duas pessoas que chegam atrás de coisas diferentes. O cliente que compra para casa quer a história da peça e precisa desejá-la antes de decidir. O arquiteto ou designer de interiores, que muitas vezes é quem decide, quer achar a peça certa rápido e comparar medidas e acabamentos. O tempo que um precisa para desejar é o tempo que o outro não tem.",
-            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente. Ela anda devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
+            "challenge": "Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações, e nunca sai igual a outra. Para o cliente final, o site precisa mostrar de onde vem esse valor. Do outro lado estão os arquitetos e decoradores, que muitas vezes decidem qual peça entra no projeto. Eles precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos. O site antigo, um catálogo comum, não atendia nenhum dos dois.",
+            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente: contam a origem e o processo devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
           },
           {
             "type": "gallery-stick",
@@ -952,7 +952,7 @@
         "slug": "social-docs",
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
-        "description": "O site da Social Docs, produtora brasileira de documentários e Empresa B Certificada, que conta histórias de impacto social para marcas como Visa, Amazon e UNICEF. Ele defende um argumento, num momento em que as empresas têm medo de falar do próprio impacto: uma história com prova resiste quando é questionada. A página abre como o cartaz de um filme e constrói esse argumento como um documentário.",
+        "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social. Ela faz documentários para marcas e organizações como Visa, Amazon e UNICEF e é Empresa B Certificada desde 2017.",
         "summary": "O site de uma produtora de documentários que abre como cartaz de filme e argumenta como documentário.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
@@ -971,8 +971,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Social Docs faz documentários sobre impacto social para as marcas que os financiam: a marca paga, e a causa é o assunto. O site antigo dizia \"Stories change people. People change the world.\", frase que qualquer produtora poderia usar, e quem chegava de fora não entendia o modelo. Os clientes, enquanto isso, tinham um problema novo. Empresas com projetos reais pararam de falar deles por medo de serem questionadas, e esse silêncio tem nome: greenhushing.",
-            "solution": "Uma página, em inglês e português, construída como o argumento da produtora. Ela abre como o cartaz de um filme, com críticas de clientes acima do nome. Depois vem a chamada: algumas transformações não cabem em relatórios. O manifesto dá nome ao greenhushing e acende conforme é lido, os dois serviços vêm em seguida, e seis cases trazem a prova: o que a marca fez, como a história foi contada e o que resiste. Números, clientes e depoimentos fecham a página."
+            "challenge": "A Social Docs precisava se reposicionar, e o site antigo não ajudava. Era genérico e não tinha a qualidade nem a emoção dos filmes da produtora. O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas. O trabalho continuou: num estudo com 75 multinacionais, publicado na Harvard Business Review em 2025, só 13% tinham recuado de fato. O que diminuiu foi a comunicação, e esse silêncio ganhou um nome, greenhushing.",
+            "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria ao greenhushing, falar de um jeito que resista, e a página dá tempo para ela ser lida. Tudo corre como uma cena só, com transições entre o cartaz, a chamada \"Algumas transformações não cabem em relatórios\" e o manifesto, que acende conforme é lido. Os serviços sobem por cima do manifesto, e a mensagem acompanha o visitante até os trabalhos: seis cases que abrem no lugar, com a evidência, a narrativa e o que resiste."
           },
           {
             "type": "gallery-stick",

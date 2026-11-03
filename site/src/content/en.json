@@ -760,7 +760,7 @@
         "slug": "organne",
         "cover": "/projects/organne/cover.mp4",
         "year": "2026",
-        "description": "The website of Organne, a Brazilian brand of Vietnamese ceramic vases. It tells where the pieces come from and holds the whole collection: 151 pieces in seven lines, each with its photographs and technical sheet.",
+        "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and the collection: 151 pieces in seven lines, each with photographs and a technical sheet.",
         "summary": "One site for two audiences: the client who wants a piece and the specifier who has to find it.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -773,8 +773,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Organne's old site read like a generic catalogue. The opening talked about refinement and elegance, which any brand can say, and Vietnam and the making of the pieces were nowhere. More than a hundred pieces had no search and no way to compare them. And the site had to serve two people who come for different things. The client buying for a home wants the story of a piece and has to want it before deciding. The architect or interior designer, who often makes the call, wants to find the right piece fast and compare sizes and finishes. The time one needs to want a piece is time the other doesn't have.",
-            "solution": "The site is split by what each visitor came to do, instead of meeting in the middle. The Home and the brand pages are the emotional zone, made for the client. It moves slowly, one idea per scroll, with type in the lead. The collection and the professionals' page are the functional zone, made for the specifier, and there the motion gets out of the way. Five filters combine, a technical list shows the dimensions and each piece opens with its technical sheet fixed beside the photographs. Every selection lives in the URL and can be sent as a link."
+            "challenge": "An Organne vase has a high value and often a sentimental one: some clients treat theirs as part of the family's heritage. Each piece is made by hand in Vietnam by families of craftsmen, in a technique passed down through generations, and no two come out the same. For the client, the site has to show where that value comes from. On the other side are the architects and interior designers, who often decide which piece goes into a project. They need a fast site that helps them choose and compare sizes and finishes. The old site, an ordinary catalogue, served neither.",
+            "solution": "The site is split by what each visitor came to do, instead of meeting in the middle. The Home and the brand pages are the emotional zone, made for the client: they tell the origin and the process slowly, one idea per scroll, with type in the lead. The collection and the professionals' page are the functional zone, made for the specifier, and there the motion gets out of the way. Five filters combine, a technical list shows the dimensions and each piece opens with its technical sheet fixed beside the photographs. Every selection lives in the URL and can be sent as a link."
           },
           {
             "type": "gallery-stick",
@@ -952,7 +952,7 @@
         "slug": "social-docs",
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
-        "description": "The website of Social Docs, a Brazilian documentary studio and Certified B Corporation that tells social impact stories for brands such as Visa, Amazon and UNICEF. It makes one argument, at a time when companies are afraid to talk about their impact: a story with proof holds up when it is questioned. The page opens like a film poster and makes that case like a documentary.",
+        "description": "The new website of Social Docs, Brazil's first studio specializing in social impact stories. It makes documentaries for brands and organizations such as Visa, Amazon and UNICEF, and has been a Certified B Corporation since 2017.",
         "summary": "A documentary studio's site that opens like a film poster and makes its case like a documentary.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
@@ -971,8 +971,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Social Docs makes documentaries about social impact for the brands that fund it: the brand pays, and the cause is the subject. Its old site said \"Stories change people. People change the world.\", which any studio could say, and someone arriving from outside could not tell what the model was. Its clients, meanwhile, had a new problem. Companies with real projects had stopped talking about them for fear of being questioned, and the silence has a name: greenhushing.",
-            "solution": "One page, in English and Portuguese, built as the studio's argument. It opens like a film poster, with reviews from clients above the name. Then the claim: some transformations don't fit in reports. The manifesto names greenhushing and lights up as it is read, the two services follow, and six cases bring the proof: what the brand did, how the story was told and what resisted. Numbers, clients and testimonials close it."
+            "challenge": "Social Docs needed to reposition itself, and its old site was no help. It was generic, with none of the quality or the emotion of the studio's films. The new positioning answers a recent problem for large companies. In a polarized world, talking about social and environmental impact has become a risk, and many companies with real projects stopped publicizing them so as not to be questioned. The work went on: in a study of 75 multinationals, published in Harvard Business Review in 2025, only 13% had actually scaled back. What shrank was the communication, and the silence got a name, greenhushing.",
+            "solution": "A site that sells the positioning before the services. Social Docs has its own answer to greenhushing, speaking in a way that holds up, and the page gives it time to be read. It runs as a single scene, with transitions between the poster, the claim \"Some transformations don't fit in reports\" and the manifesto, which lights up as it is read. The services rise over the manifesto, and the message stays with the visitor through to the work: six cases that open in place, with the evidence, the narrative and what resisted."
           },
           {
             "type": "gallery-stick",
