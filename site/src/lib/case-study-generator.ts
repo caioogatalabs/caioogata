@@ -2457,7 +2457,7 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 Social Docs needed to reposition itself, and its old site was no help. It said "Stories change people. People change the world.", a line any studio could use, and it had none of the quality or the emotion of the studio's films.
 
-The new positioning answers a recent problem for large companies. In a polarized world, talking about social and environmental impact has become a risk, and many companies with real projects stopped publicizing them so as not to be questioned. The work went on: in a study of 75 large multinationals from the United States and Europe, published in Harvard Business Review in 2025, only 13% had actually scaled back, and 85% kept or accelerated their efforts. What shrank was the communication. The silence has a name, greenhushing, and it is what Social Docs answers: the way out is not silence but a story told in a way that holds up. The site had to make that argument, in English and Portuguese, for brands that work globally.
+The new positioning answers a recent problem for large companies. In a polarized world, talking about social and environmental impact has become a risk, and many companies with real projects stopped publicizing them so as not to be questioned. The silence has a name, greenhushing, and it is what Social Docs answers: the way out is not silence but a story told in a way that holds up. The site had to make that argument, in English and Portuguese, for brands that work globally.
 
 ---
 
@@ -2548,7 +2548,7 @@ optimized_for: Claude, ChatGPT, Gemini, LLMs
 
 A Social Docs precisava se reposicionar, e o site antigo não ajudava. Ele dizia "Stories change people. People change the world.", frase que qualquer produtora poderia usar, e não tinha a qualidade nem a emoção dos filmes da produtora.
 
-O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas. O trabalho continuou: num estudo com 75 grandes multinacionais dos Estados Unidos e da Europa, publicado na Harvard Business Review em 2025, só 13% tinham recuado de fato, e 85% mantiveram ou aceleraram os esforços. O que diminuiu foi a comunicação. Esse silêncio tem nome, greenhushing, e é a ele que a Social Docs responde: a saída não é o silêncio, é uma história contada de um jeito que resista. O site precisava defender esse argumento, em inglês e português, para marcas que atuam no mundo todo.
+O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas. Esse silêncio tem nome, greenhushing, e é a ele que a Social Docs responde: a saída não é o silêncio, é uma história contada de um jeito que resista. O site precisava defender esse argumento, em inglês e português, para marcas que atuam no mundo todo.
 
 ---
 
