@@ -1141,8 +1141,10 @@
             "type": "hero",
             "body": "Um reposicionamento de marca contado pelo site. Menos promessa abstrata, mais desenho de como o produto funciona de verdade.",
             "image": {
-              "src": "/projects/azion-website/home-pt-hero.webp",
-              "title": "Hero da home"
+              "src": "/projects/azion-website/hero-loop.mp4",
+              "title": "Brand Evolution — Tagline, Colour and Type",
+              "type": "video",
+              "poster": "/projects/azion-website/hero-loop.webp"
             }
           },
           {
@@ -1293,10 +1295,8 @@
                 ],
                 "images": [
                   {
-                    "src": "/projects/azion-website/hero-loop.mp4",
-                    "title": "Brand Evolution — Tagline, Colour and Type",
-                    "type": "video",
-                    "poster": "/projects/azion-website/hero-loop.webp"
+                    "src": "/projects/azion-website/home-pt-hero.webp",
+                    "title": "Hero da home"
                   }
                 ]
               }

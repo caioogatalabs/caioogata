@@ -12,7 +12,7 @@ import { ProjectStatement } from './ProjectStatement'
 import { ProjectColumnGallery } from './ProjectColumnGallery'
 import { ProjectGalleryFeatureList } from './ProjectGalleryFeatureList'
 import { CASE_BEAT, CASE_INDENT } from './column'
-import { arrivingSlug, land } from '@/lib/cover-flight'
+import { arrivingLoop, arrivingSlug, land } from '@/lib/cover-flight'
 
 interface ProjectSplitProps {
   project: ProjectItem
@@ -131,7 +131,10 @@ function useEntryLine(media: React.MutableRefObject<(HTMLElement | null)[]>, cou
  *
  * Opened from the home list, the case arrives under its cover, flying in from
  * the list (`lib/cover-flight`): the lead tells the flight where to land and
- * skips its own entrance, since the cover is already standing on it.
+ * skips its own entrance, since the cover is already standing on it. When the
+ * lead is the cover's own loop, it renders no video of its own: the box is
+ * left empty at the loop's shape and the cover's loop moves into it, still
+ * playing.
  */
 function ProjectLead({ project, hero }: { project: ProjectItem; hero?: ProjectSection }) {
   // The observer on the wrapper and the entrance on the media inside it:
@@ -140,18 +143,23 @@ function ProjectLead({ project, hero }: { project: ProjectItem; hero?: ProjectSe
   const ref = useInView({ threshold: 0 })
   const media = hero?.image ?? project.images[0]
   const [arriving] = useState(() => arrivingSlug() === project.slug)
+  const [loop] = useState(() => (arriving && media?.type === 'video' ? arrivingLoop(media.src) : null))
   const box = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (arriving) land(project.slug, box.current)
-  }, [arriving, project.slug])
+    if (arriving) land(project.slug, box.current, loop && media ? { label: media.title } : undefined)
+  }, [arriving, loop, media, project.slug])
 
   return (
     <div ref={ref as React.RefObject<HTMLDivElement>} className={`flex flex-col ${CASE_BEAT}`}>
       {media && (
         <div className="lg:flex lg:min-h-[calc(100svh-var(--header-h)-4rem-41px)] lg:flex-col lg:justify-end">
-          <div ref={box} className={arriving ? undefined : '-entrance -mask-down'}>
-            <HeroMedia media={media} />
+          <div
+            ref={box}
+            className={arriving ? undefined : '-entrance -mask-down'}
+            style={loop ? { aspectRatio: loop } : undefined}
+          >
+            {!loop && <HeroMedia media={media} />}
           </div>
         </div>
       )}

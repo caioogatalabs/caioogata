@@ -17,8 +17,14 @@ import { getLenis } from '@/components/layout/SmoothScroll'
  * 2. `land`, called by the case's lead once it is mounted: when the lead knows
  *    its size the copy flies to its box, the case fades in under it and its
  *    entrances play from the start, and the copy dissolves into the lead —
- *    the same recording on some cases, a different still, loop or embed on
- *    others.
+ *    a different still, loop or embed. When the lead is the cover's own loop
+ *    there is nothing to dissolve into: the case takes the loop over, and it
+ *    plays on from the list without a cut.
+ *
+ * The loop that flies is the cover's own <video>, not a copy of it. A copy is
+ * a new element: it loads the file again and starts over from its still,
+ * which read as the cover reloading. Moved within one task, a playing video
+ * carries on.
  *
  * Under reduced motion there is no flight; the link changes the route as it
  * would anyway.
@@ -43,6 +49,9 @@ interface Flight {
   slug: string
   layer: HTMLDivElement
   cover: HTMLElement
+  /** The cover's loop, flying in the layer, and where it came from in the cover. */
+  loop: HTMLVideoElement | null
+  home: { parent: Node; next: Node | null } | null
   abandon: number
   landing: boolean
 }
@@ -52,6 +61,17 @@ let flight: Flight | null = null
 /** The case a cover is flying into, if any. The lead reads it to hold its own entrance. */
 export function arrivingSlug() {
   return flight?.slug ?? null
+}
+
+/**
+ * The aspect of the loop the cover is carrying, when that loop is `src` — the
+ * lead then takes it over instead of starting the file again. Null when the
+ * cover carries no loop, carries another file, or has no frame yet.
+ */
+export function arrivingLoop(src: string): number | null {
+  const loop = flight?.loop
+  if (!loop?.videoWidth || loop.currentSrc !== new URL(src, window.location.href).href) return null
+  return loop.videoWidth / loop.videoHeight
 }
 
 /**
@@ -80,26 +100,21 @@ export function takeOff(slug: string, cover: HTMLElement, go: () => void): boole
   })
 
   // The window as it is — its still and its loop — stretched to the layer,
-  // which is what changes size from here on.
+  // which is what changes size from here on. The loop in the copy gives its
+  // place to the cover's own, which keeps playing on the frame it was on.
   const copy = cover.cloneNode(true) as HTMLElement
   Object.assign(copy.style, { width: '100%', height: '100%', aspectRatio: 'auto', borderRadius: '0' })
+  const loop = cover.querySelector('video')
+  const home = loop && { parent: loop.parentNode!, next: loop.nextSibling }
+  if (loop) copy.querySelector('video')?.replaceWith(loop)
   layer.appendChild(copy)
   document.body.appendChild(layer)
-
-  // The loop carries on from the frame it was on.
-  const playing = cover.querySelector('video')
-  const loop = copy.querySelector('video')
-  if (playing && loop) {
-    loop.muted = true
-    loop.currentTime = playing.currentTime
-    void loop.play().catch(() => {})
-  }
 
   cover.style.visibility = 'hidden'
   document.documentElement.classList.add('-in-flight')
   getLenis()?.stop()
 
-  flight = { slug, layer, cover, abandon: window.setTimeout(clear, ABANDON_MS), landing: false }
+  flight = { slug, layer, cover, loop, home, abandon: window.setTimeout(clear, ABANDON_MS), landing: false }
 
   window.setTimeout(() => {
     // The case opens at its top. The list is out of sight by now, so the jump
@@ -115,19 +130,36 @@ export function takeOff(slug: string, cover: HTMLElement, go: () => void): boole
 /**
  * Brings the copy down on the case's lead. `target` is the lead media's box;
  * null when the case has none, and the copy simply gives way to the page.
+ * `keep` is passed when the box is empty and waiting for the cover's loop
+ * (`arrivingLoop`), with the label the loop takes in the case.
  */
-export function land(slug: string, target: HTMLElement | null) {
+export function land(slug: string, target: HTMLElement | null, keep?: { label: string }) {
   const f = flight
   if (!f || f.slug !== slug || f.landing) return
   f.landing = true
   window.clearTimeout(f.abandon)
 
-  const media = target?.querySelector<HTMLElement>('video, img, iframe') ?? null
+  const loop = keep && target ? f.loop : null
+  const media = loop ? null : (target?.querySelector<HTMLElement>('video, img, iframe') ?? null)
 
   const arrive = () => {
     const main = document.getElementById('main-content')
     document.documentElement.classList.remove('-in-flight')
     if (main) replayEntrances(main)
+
+    // The loop goes into the case once the case has faded in; moved before,
+    // it would fade with it. Until then the page holds still under the
+    // layer, so the two boxes stay on top of each other.
+    if (loop && target && keep) {
+      wait(PAGE_IN_MS).then(() => {
+        loop.className = 'block h-full w-full object-cover'
+        loop.setAttribute('aria-label', keep.label)
+        target.appendChild(loop)
+        clear()
+      })
+      return
+    }
+
     getLenis()?.start()
     // The copy stays until the case is fully back and the lead has a frame to
     // show, then dissolves into it.
@@ -163,6 +195,12 @@ function clear() {
   const f = flight
   if (!f) return
   window.clearTimeout(f.abandon)
+  // A loop still in the layer never reached the case. While the list is there
+  // — the route failed — it goes back to its cover; otherwise it leaves with
+  // the layer.
+  if (f.loop && f.home && f.layer.contains(f.loop) && f.home.parent.isConnected) {
+    f.home.parent.insertBefore(f.loop, f.home.next)
+  }
   f.layer.remove()
   f.cover.style.visibility = ''
   flight = null
