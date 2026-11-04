@@ -975,54 +975,6 @@
             "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria a esse silêncio: falar de um jeito que resista. A página corre como uma cena só, e as transições dão tempo de leitura a cada chamada que aparece. Os serviços sobem por cima do manifesto, e a mensagem acompanha o visitante até os trabalhos: seis cases que abrem no lugar, com a evidência, a narrativa e o que resiste."
           },
           {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/hero-a-r2.mp4",
-                    "title": "Hero",
-                    "type": "video",
-                    "poster": "/projects/social-docs/hero-a-r2.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/mobile-r4.mp4",
-                    "title": "Mobile",
-                    "type": "video",
-                    "poster": "/projects/social-docs/mobile-r4.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/works-r2.mp4",
-                    "title": "Cases",
-                    "type": "video",
-                    "poster": "/projects/social-docs/works-r2.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte, números, cases e depoimentos como prova."
-          },
-          {
             "type": "gallery-feature-list",
             "features": [
               {
@@ -1044,6 +996,61 @@
                   "poster": "/projects/social-docs/services-r2.webp"
                 },
                 "description": "Audiovisual e consultoria sobem por cima do manifesto, e um princípio fica embaixo dos dois: começar pela história real que a organização já viveu."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/works-r2.mp4",
+                    "title": "Cases",
+                    "type": "video",
+                    "poster": "/projects/social-docs/works-r2.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte, números, cases e depoimentos como prova."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/hero-a-r2.mp4",
+                    "title": "Hero",
+                    "type": "video",
+                    "poster": "/projects/social-docs/hero-a-r2.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Versão mobile",
+                "image": {
+                  "src": "/projects/social-docs/mobile-r4.mp4",
+                  "title": "Mobile",
+                  "type": "video",
+                  "poster": "/projects/social-docs/mobile-r4.webp"
+                },
+                "description": "O menu desce para a base da tela, ao alcance do polegar, e o site se navega com uma mão só. As transições e os efeitos são os mesmos do desktop, sem perder desempenho nem qualidade visual."
               },
               {
                 "name": "Credenciais",
