@@ -143,7 +143,9 @@ export function ProjectGalleryStick({ section }: ProjectGalleryStickProps) {
                   {media.type === 'video' && !(reduced && media.poster) ? (
                     <video
                       src={near ? media.src : undefined}
-                      poster={media.poster}
+                      // The frame, not the poster, sizes the slide, so the
+                      // still can wait for the same gate as the file.
+                      poster={near ? media.poster : undefined}
                       aria-label={media.title}
                       autoPlay
                       muted
