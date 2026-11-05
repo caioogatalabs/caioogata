@@ -62,6 +62,7 @@ Same voice everywhere. The register moves.
 | **COLab** (`branding/templates/commercial/`) | The company, in PT, first person plural. Sells products and delivery. More formal, more commercial. |
 | **CVs and cover letters** (`career/`) | Recruiter-facing, and that is fine — this is the one place the credential vocabulary belongs. First person. |
 | **Articles, reels, posts** (`content/`) | Loosest. Caio thinking out loud. First person, longer leash. |
+| **LinkedIn** (`content/linkedin/`) | First person, PT first and EN second. Freelance first: the post shows the quality of the work so it turns into a project; open to roles, never job-seeking in the post. Light, casual but professional, no swearing. The site's banned words apply here too. |
 
 Do not let the registers leak. The site drifting into CV vocabulary is exactly the problem
 this rewrite is fixing.

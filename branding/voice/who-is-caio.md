@@ -100,8 +100,8 @@ sections. This text stops at the point where a curious reader would go look.
 
 He started in advertising, as an art director. Agencies, campaigns, brands.
 
-Then a studio — Huia, in Porto Alegre. He joined in 2013 as production designer and
-creative coordinator, running art, motion and video squads. In 2015 he made partner and head
+Then a studio — Huia, in Porto Alegre. He joined in 2013 as creative manager,
+running art, motion and video squads. In 2015 he made partner and head
 of creative technology, and stayed until 2021 — eight years in total. The studio grew to
 around forty people and was acquired by Stefanini. He led creative direction on 40+ digital projects for
 Petrobras, O Boticário, Tramontina, Sicredi, Aché, and international work through Mondelez
@@ -122,7 +122,8 @@ cloud platform's management interface, open source, in production at Itaú, Maga
 and Netshoes. Vue 3, TypeScript, headless components. It cut new-screen implementation from
 days to hours. 6,000+ commits, 34+ contributors.
 
-Now he works for himself.
+Now he works for himself, since January 2026, through CO__Labs, his company and lab. Every project since then is a CO__Labs project. Lukso: concept, design and
+development of their site.
 
 ---
 
@@ -148,12 +149,25 @@ reader deciding whether to hire does not need his sports history in the first 25
 stays here because it is the strongest human material the brand owns, and it belongs
 somewhere on the site: a philosophy section, an interview, an about-the-process page.)*
 
+### Positions
+
+What he believes that part of the audience would dispute. Approved by Caio on 2026-10-19.
+The opinion posts start here.
+
+1. **Build a rough one early and look at it.** Nothing good arrives finished.
+2. **Interaction and motion are not decoration** added to a finished layout. Type, grid,
+   motion and interaction get decided together.
+3. **One person who connects the idea, the look and the code beats a chain of handoffs** —
+   when the handoffs run across a company whose flow is not integrated, or between people
+   working apart, outside each other's context.
+4. **A good site tells its story through what you see and feel,** not by explaining itself.
+
 ---
 
 ## Canonical facts
 
 Single source of truth. Fixes the drift between `site/src/content/en.json`,
-`career/cv/cv-base.md`, `career/linkedin-apply/profile.py` and
+`career/cv/cv-base.md`, `content/linkedin-apply/profile.py` and
 `branding/templates/commercial/institutional.json`, which currently disagree.
 
 | | |
@@ -170,11 +184,12 @@ Single source of truth. Fixes the drift between `site/src/content/en.json`,
 
 | Where | Role | When |
 |---|---|---|
+| CO__Labs (his company, his lab) | Creative Designer & Founder — concept, design and development of sites | 2026 – present |
 | Azion Technologies | Developer Experience Director | 2024 – 2025 |
 | Azion Technologies | Brand Experience Director | 2023 – 2024 |
 | Azion Technologies | Design Director | 2021 – 2023 |
 | Huia (acquired by Stefanini) | Partner, Head of Creative Technology | 2015 – 2021 |
-| Huia | Production Designer & Creative Coordinator | 2013 – 2015 |
+| Huia | Creative Manager | 2013 – 2015 |
 | W3haus | Art Director | 2012 |
 
 Earlier: Post Digital, Oz Propaganda, Dispert, Agência Ativa, Holos, PB.com. Full list in
@@ -191,23 +206,24 @@ Earlier: Post Digital, Oz Propaganda, Dispert, Agência Ativa, Holos, PB.com. Fu
 - Design org built from 0 to 14 people, across 5 disciplines
 - Huia: 8 years total (2013–2021), partner from 2015, ~40 people by acquisition
 - 40+ digital projects led at Huia
+- Huia: +30% project profitability with Design Sprint — Huia context only (Caio, 2026-10-19)
 - Console Kit: 6,000+ commits, 34+ contributors, 3 named enterprise users
 
 **Clients worth naming**
 
 Petrobras · O Boticário · Itaú · Magazine Luiza · iFood · Netshoes · Tramontina · Sicredi · Aché ·
-Mondelez (Lacta, Bis, Toblerone, Oreo) · LG
+Mondelez (Lacta, Bis, Toblerone, Oreo) · LG · Rocket.Chat (Huia work)
 
 ---
 
 ## Resolved — Caio, 2026-09-10
 
-**Huia dates.** 2013–2015 as Production Designer & Creative Coordinator, then 2015–2021 as
+**Huia dates.** 2013–2015 as Creative Manager (title corrected by Caio, 2026-10-19), then 2015–2021 as
 Partner and Head of Creative Technology. Eight years in total, partner for six. The
 "nine years, joined on day one" in `RECRUITER-FAQ.md` was wrong and is superseded.
 
 *Still to propagate:* `career/cv/cv-base.md` shows only 2015–2021, dropping the first two
-years. `career/linkedin-apply/profile.py` says 2012–2021. Both need fixing against the table
+years. `content/linkedin-apply/profile.py` says 2012–2021. Both need fixing against the table
 above when those files are next touched. (`site/src/content/en.json` had the coordinator role
 as 2013–2021; fixed in commit `0e1450e`.)
 
@@ -247,4 +263,4 @@ Assembled from material that already existed, scattered:
 - `.archive/legacy-docs/RECRUITER-FAQ.md` — Caio's own account, in PT. Richest source.
 - `.archive/legacy-docs/CONTENT.md` — V1 content spec, incl. the voice guide (§2)
 - `site/src/content/en.json` — live copy: `about.bio`, `philosophy.body`, `experience.jobs`
-- `career/cv/cv-base.md` · `career/linkedin-apply/profile.py`
+- `career/cv/cv-base.md` · `content/linkedin-apply/profile.py`
