@@ -13,6 +13,7 @@ interface ProjectItem {
   title: string           // Project name (EN/PT)
   slug: string            // URL-safe identifier, kept for URL compatibility
   description: string     // Strategic summary (2-3 sentences, value-focused)
+  summary?: string        // Home list line: what the brand is and how it positions itself, not the project's challenge
   role?: string           // Your role in the project
   technologies?: string   // Tools and methodologies
   impact?: string         // Measurable or qualitative results
@@ -563,12 +564,19 @@ The window is ~40–55% of a desktop screen, so body text in a full-page capture
 |---|---|
 | Ratio | **16:10, exact** — the window crops everything else |
 | Final still | `1920x1200` `.webp` (q90) |
-| Final video | `1920x1200` `.mp4` (H.264, CRF 18) + `.webm` (VP9, CRF 32), 60fps, no audio |
+| Master video | `1920x1200` `.mp4` (H.264, CRF 18) + `.webm` (VP9, CRF 32), 60fps, no audio — stays in `content/captures/` |
+| Published video | **`1680x1050`** `.mp4` only (H.264, x264 `veryslow`), 60fps, no audio; **`1440x900`** for a cover that is not also its case's lead. CRF per video, the highest whose VMAF against the master holds (see below) |
 | Capture viewport | **`1680x1050`** CSS px — 1440 breaks some sites' nav (Lukso's menu overlapped EN/PT), 1152 breaks layouts |
 | Capture density | 2x for stills (PNG `3360x2100`, kept as master) |
 | Raw captures | `../content/captures/{project}/` (outside `public/`; pick finals from there) |
 | Final location | `public/projects/{slug}/` |
 | Naming | kebab-case by page and section: `home-en-hero`, `web-apps-use-cases-1`, `menu` |
+
+### Why videos publish at 1680, not 1920
+
+Measured 2026-11-05: the case column peaks at 47.6% of the viewport — 822 CSS px at 1728, 1644 device px on a 2x screen — and the cover window at 707 CSS px (1414 @2x, table above). A browser capture is taken at 1680x1050 at 1x, so its 1920 master is an upscale that adds pixels and no detail. At 1680 the same CRF lands within 0.5 VMAF of the 1920 file and, for most clips, 15–38% lighter; long scrolling clips (Organne's collection, the photography board) gain little and only shrink with a CRF one step up. The pass over every case on that day took 41 MB of video to 33 MB. Only 2x screens wider than ~1760 CSS px (a 5K display) upscale a little more than before, and they upscaled the 1920 file too.
+
+Re-encode from the CRF 18 master, never from the published file, and pick the CRF by VMAF against the master scaled to 1680 (`content/captures/organne/board/publish.sh` is the worked example). Every poster still loads lazily; its ratio comes from `src/content/poster-ratios.json`, which `scripts/poster-ratios.mjs` rewrites before `dev` and `build`.
 
 ### Where the pixels come from
 
@@ -665,7 +673,7 @@ When adding a new project:
   - [ ] Re-apply cleanup after scrolling to new sections
 - [ ] Compose images using script (Center for pages, Top-left/Top-right for details)
 - [ ] Add composed images to `public/projects/{slug}/`
-- [ ] Capture the home cover per **Home Cover (ProjectCover)**: 16:10 at `1680x1050`, exported `1920x1200` (`scripts/capture/`)
+- [ ] Capture the home cover per **Home Cover (ProjectCover)**: 16:10 at `1680x1050`, master `1920x1200`, published `1680x1050` (`1440x900` if it is not the case's lead) (`scripts/capture/`)
 - [ ] Add case study link to `markdown-generator.ts`
 - [ ] Add EN route to `sitemap.ts`
 - [ ] Update `types.ts` only if new fields are needed

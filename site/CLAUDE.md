@@ -314,6 +314,19 @@ Two rules govern where the class can go:
 The blend needs the surface under it to be near one end of the range. Against the site's near-black it reads 16.8:1; against a mid grey it differences almost onto itself (1.5:1), which is one of the reasons the site-wide light skin came back out.
 <!-- GSD:architecture-end -->
 
+## Deploy
+
+No Git integration on Vercel (disconnected 2026-11-02): a commit or push never triggers a
+build. Deploy only when Caio asks, building locally and uploading the output, so Vercel's
+build CPU is never used. From the repo root (where `.vercel/` links project `caioogata`,
+Root Directory `site`):
+
+```bash
+vercel pull --yes --environment=production
+vercel build --prod
+vercel deploy --prebuilt --prod
+```
+
 ---
 
 ## On the GSD markers above
