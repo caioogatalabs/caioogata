@@ -758,7 +758,7 @@
       {
         "title": "Organne",
         "slug": "organne",
-        "cover": "/projects/organne/cover.mp4",
+        "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
         "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
         "summary": "Um site para dois públicos: o cliente que deseja a peça e o especificador que precisa encontrá-la.",
@@ -928,10 +928,10 @@
         ],
         "images": [
           {
-            "src": "/projects/organne/opening.mp4",
+            "src": "/projects/organne/intro-hero.mp4",
             "title": "Abertura",
             "type": "video",
-            "poster": "/projects/organne/opening.webp"
+            "poster": "/projects/organne/intro-hero.webp"
           },
           {
             "src": "/projects/organne/linha-banner.webp",

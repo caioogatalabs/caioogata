@@ -758,7 +758,7 @@
       {
         "title": "Organne",
         "slug": "organne",
-        "cover": "/projects/organne/cover.mp4",
+        "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
         "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and the collection: 151 pieces in seven lines, each with photographs and a technical sheet.",
         "summary": "One site for two audiences: the client who wants a piece and the specifier who has to find it.",
@@ -928,10 +928,10 @@
         ],
         "images": [
           {
-            "src": "/projects/organne/opening.mp4",
+            "src": "/projects/organne/intro-hero.mp4",
             "title": "Opening",
             "type": "video",
-            "poster": "/projects/organne/opening.webp"
+            "poster": "/projects/organne/intro-hero.webp"
           },
           {
             "src": "/projects/organne/linha-banner.webp",
