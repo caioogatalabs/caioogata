@@ -550,556 +550,6 @@
     },
     "items": [
       {
-        "title": "Lukso",
-        "slug": "lukso",
-        "cover": "/projects/lukso/cover.mp4",
-        "year": "2026",
-        "description": "O site de uma agência story-first que atende Disney, PepsiCo e Ambev. O trabalho da Lukso era ousado, colorido e cheio de movimento, e o site antigo não mostrava isso. O novo causa essa impressão logo na primeira rolagem.",
-        "role": "Design e desenvolvimento, pela COLABS",
-        "technologies": "Next.js, React, Three.js, React Three Fiber, GSAP, Lenis, Tailwind CSS, Vercel",
-        "impact": "Uma página única e bilíngue onde os visitantes ficam mais tempo, com doze ícones 3D sob medida e um template por trás de treze páginas de case. Dados estruturados e arquivos llms.txt ajudam buscadores e assistentes de IA a encontrar e descrever a agência. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao site no ar.",
-        "caseStudyUrl": "/llms/projects/lukso.txt",
-        "links": [
-          {
-            "label": "Live site — lukso.com.br",
-            "url": "https://lukso.com.br"
-          }
-        ],
-        "sections": [
-          {
-            "type": "hero",
-            "body": "Uma página única que causa a primeira impressão que o trabalho da Lukso já causa: ousada, em movimento e contada como história.",
-            "image": {
-              "src": "/projects/lukso/hero.mp4",
-              "title": "Hero into the reel",
-              "type": "video",
-              "poster": "/projects/lukso/hero.webp"
-            }
-          },
-          {
-            "type": "challenge",
-            "challenge": "A Lukso tem cases fortes, clientes grandes e um posicionamento claro: story first. O trabalho dela é ousado, animado e cheio de cor. O site não era, e o visitante precisava procurar para ver do que a agência é capaz.",
-            "solution": "Uma página que apresenta a agência em ordem. Abre com \"What's your story?\" e a promessa story-first. O reel vem logo em seguida, saltando para o meio da tela sobre um fundo em movimento. Depois, os quatro pilares e o trabalho dentro de cada um, seguidos de clientes, cases, time e um chamado para novos clientes."
-          },
-          {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/team-nav.mp4",
-                    "title": "Time",
-                    "type": "video",
-                    "poster": "/projects/lukso/team-nav.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/method-hover.mp4",
-                    "title": "Método",
-                    "type": "video",
-                    "poster": "/projects/lukso/method-hover.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "12",
-                "label": "Ícones 3D sob medida"
-              },
-              {
-                "value": "13",
-                "label": "Páginas de case de um só template"
-              },
-              {
-                "value": "2",
-                "label": "Idiomas, inglês e português"
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "Escuro por padrão, com o âmbar usado como pontuação, para que a cor mais forte da tela venha do próprio trabalho da Lukso."
-          },
-          {
-            "type": "gallery-staggered",
-            "rows": [
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/icon-magnifying.mp4",
-                    "title": "Lupa",
-                    "type": "video",
-                    "poster": "/projects/lukso/icon-magnifying.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/icon-play.mp4",
-                    "title": "Play",
-                    "type": "video",
-                    "poster": "/projects/lukso/icon-play.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/icon-star.mp4",
-                    "title": "Estrela",
-                    "type": "video",
-                    "poster": "/projects/lukso/icon-star.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "gallery-feature-list",
-            "features": [
-              {
-                "name": "Abertura",
-                "image": {
-                  "src": "/projects/lukso/opening.mp4",
-                  "title": "Loading and hero",
-                  "type": "video",
-                  "poster": "/projects/lukso/opening.webp"
-                },
-                "description": "Uma cortina amarela sobe e o título se monta em volta de três ícones 3D: uma lupa, um play e uma estrela."
-              },
-              {
-                "name": "Quatro pilares",
-                "image": {
-                  "src": "/projects/lukso/what-we-do.mp4",
-                  "title": "What we do",
-                  "type": "video",
-                  "poster": "/projects/lukso/what-we-do.webp"
-                },
-                "description": "Narrativa, Conteúdo, Cultura e Treinamento, cada um com os tipos de trabalho que a Lukso entrega dentro dele. A seção fica parada na tela enquanto cada ícone 3D se transforma no próximo."
-              },
-              {
-                "name": "Cases",
-                "image": {
-                  "src": "/projects/lukso/projects-parallax.mp4",
-                  "title": "Cases",
-                  "type": "video",
-                  "poster": "/projects/lukso/projects-parallax.webp"
-                },
-                "description": "Treze páginas de case feitas a partir de um template. Elas passam em velocidades diferentes na rolagem, e o mesmo layout nunca parece repetido."
-              }
-            ]
-          },
-          {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/lukso/identity.mp4",
-                    "title": "Tipografia e cor",
-                    "type": "video",
-                    "poster": "/projects/lukso/identity.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "info"
-          }
-        ],
-        "images": [
-          {
-            "src": "/projects/lukso/identity.mp4",
-            "title": "Tipografia e cor",
-            "type": "video",
-            "poster": "/projects/lukso/identity.webp"
-          },
-          {
-            "src": "/projects/lukso/home-05-clients.webp",
-            "title": "Clients"
-          },
-          {
-            "src": "/projects/lukso/home-08-testimonials.webp",
-            "title": "Testimonials"
-          },
-          {
-            "src": "/projects/lukso/home-09-footer.webp",
-            "title": "Contact"
-          }
-        ]
-      },
-      {
-        "title": "Organne",
-        "slug": "organne",
-        "cover": "/projects/organne/intro-hero.mp4",
-        "year": "2026",
-        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
-        "summary": "Um site para dois públicos: o cliente que deseja a peça e o especificador que precisa encontrá-la.",
-        "role": "Design e desenvolvimento, pela COLABS",
-        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
-        "impact": "Um acervo de 151 peças em sete linhas, com cinco filtros que se combinam e duas vistas: a grade ambientada para o cliente e uma lista técnica com dimensões para o especificador. Toda seleção fica na URL e pode ser enviada como link. Cada peça abre numa ficha técnica fixa ao lado das fotos. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao código.",
-        "caseStudyUrl": "/llms/projects/organne.txt",
-        "sections": [
-          {
-            "type": "hero",
-            "body": "Um site de acervo onde o desejo se constrói devagar e o especificador ainda encontra a peça certa rápido."
-          },
-          {
-            "type": "challenge",
-            "challenge": "Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações, e nunca sai igual a outra. Para o cliente final, o site precisa mostrar de onde vem esse valor. Do outro lado estão os arquitetos e decoradores, que muitas vezes decidem qual peça entra no projeto. Eles precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos. O site antigo, um catálogo comum, não atendia nenhum dos dois.",
-            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente: contam a origem e o processo devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
-          },
-          {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/filtros.mp4",
-                    "title": "Filtros",
-                    "type": "video",
-                    "poster": "/projects/organne/filtros.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/lista.mp4",
-                    "title": "Lista técnica",
-                    "type": "video",
-                    "poster": "/projects/organne/lista.webp"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/produto.mp4",
-                    "title": "Página da peça",
-                    "type": "video",
-                    "poster": "/projects/organne/produto.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "151",
-                "label": "Peças em sete linhas"
-              },
-              {
-                "value": "5",
-                "label": "Filtros que se combinam"
-              },
-              {
-                "value": "2",
-                "label": "Vistas do acervo, uma por público"
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "Desejo se constrói devagar. Especificar exige velocidade."
-          },
-          {
-            "type": "gallery-staggered",
-            "rows": [
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/home-hero-veu.webp",
-                    "title": "Véu"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/home-hero-duna.webp",
-                    "title": "Duna"
-                  }
-                ]
-              },
-              {
-                "spans": [
-                  4
-                ],
-                "images": [
-                  {
-                    "src": "/projects/organne/home-hero-atelier.webp",
-                    "title": "Ateliê"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "gallery-feature-list",
-            "features": [
-              {
-                "name": "Abertura",
-                "image": {
-                  "src": "/projects/organne/hero.mp4",
-                  "title": "Hero",
-                  "type": "video",
-                  "poster": "/projects/organne/hero.webp"
-                },
-                "description": "Fotos das peças passam dentro de um pequeno frame até ele parar numa e se abrir para a tela inteira. Atrás fica uma de três cenas conceituais, sorteada a cada visita."
-              },
-              {
-                "name": "Origem",
-                "image": {
-                  "src": "/projects/organne/origem.mp4",
-                  "title": "Origem",
-                  "type": "video",
-                  "poster": "/projects/organne/origem.webp"
-                },
-                "description": "De onde vêm as peças, antes de qualquer produto: uma aquarela do Vietnã, uma foto com o traço de um vaso e uma citação."
-              },
-              {
-                "name": "As sete linhas",
-                "image": {
-                  "src": "/projects/organne/acervo-home.mp4",
-                  "title": "Acervo na Home",
-                  "type": "video",
-                  "poster": "/projects/organne/acervo-home.webp"
-                },
-                "description": "A seção fica parada na tela enquanto as sete linhas passam uma a uma, cada uma na sua cor. Cada linha abre o acervo já filtrado nela, com o banner da linha."
-              },
-              {
-                "name": "Para profissionais",
-                "image": {
-                  "src": "/projects/organne/profissionais-abertura.webp",
-                  "title": "Para profissionais"
-                },
-                "description": "Uma página para quem especifica: 80 modelos 3D enviados por formulário, os projetos corporativos e a realidade aumentada."
-              }
-            ]
-          },
-          {
-            "type": "info"
-          }
-        ],
-        "images": [
-          {
-            "src": "/projects/organne/intro-hero.mp4",
-            "title": "Abertura",
-            "type": "video",
-            "poster": "/projects/organne/intro-hero.webp"
-          },
-          {
-            "src": "/projects/organne/linha-banner.webp",
-            "title": "Página de linha"
-          },
-          {
-            "src": "/projects/organne/produto-ficha.webp",
-            "title": "Ficha da peça"
-          },
-          {
-            "src": "/projects/organne/acervo-lista-filtro.webp",
-            "title": "Lista técnica filtrada"
-          }
-        ]
-      },
-      {
-        "title": "Social Docs",
-        "slug": "social-docs",
-        "cover": "/projects/social-docs/cover.mp4",
-        "year": "2026",
-        "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social. Ela faz documentários para marcas e organizações como Visa, Amazon e UNICEF e é Empresa B Certificada desde 2017.",
-        "summary": "O site de uma produtora de histórias de impacto social, que defende a sua tese antes de vender.",
-        "role": "Design e desenvolvimento, pela COLABS",
-        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
-        "impact": "Uma página em inglês e português que corre como uma cena só, do cartaz aos serviços, e seis cases que abrem no lugar com a evidência, a narrativa e o que resiste, com o filme inteiro a um clique. Dados estruturados, arquivos llms.txt e uma página AI Guide dizem a buscadores e assistentes quem é a produtora. Caio desenhou e construiu o site pela COLABS, do primeiro layout ao site no ar.",
-        "caseStudyUrl": "/llms/projects/social-docs.txt",
-        "links": [
-          {
-            "label": "socialdocs.com.br",
-            "url": "https://socialdocs.com.br"
-          }
-        ],
-        "sections": [
-          {
-            "type": "hero",
-            "body": "Um site que se posiciona antes de se vender."
-          },
-          {
-            "type": "challenge",
-            "challenge": "A Social Docs precisava se reposicionar, e o site antigo não ajudava. Era genérico e não tinha a qualidade nem a emoção dos filmes da produtora. O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas.",
-            "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria a esse silêncio: falar de um jeito que resista. A página corre como uma cena só, e as transições dão tempo de leitura a cada chamada que aparece. Os serviços sobem por cima do manifesto, e a mensagem acompanha o visitante até os trabalhos: seis cases que abrem no lugar, com a evidência, a narrativa e o que resiste."
-          },
-          {
-            "type": "gallery-feature-list",
-            "features": [
-              {
-                "name": "O manifesto",
-                "image": {
-                  "src": "/projects/social-docs/manifesto-r2.mp4",
-                  "title": "Manifesto",
-                  "type": "video",
-                  "poster": "/projects/social-docs/manifesto-r2.webp"
-                },
-                "description": "A abordagem é um parágrafo sobre greenhushing. Ele acende conforme é lido, e as palavras que carregam o argumento ganham marcas próprias: um grifo, uma onda e um sublinhado duplo."
-              },
-              {
-                "name": "Serviços",
-                "image": {
-                  "src": "/projects/social-docs/services-r2.mp4",
-                  "title": "Services",
-                  "type": "video",
-                  "poster": "/projects/social-docs/services-r2.webp"
-                },
-                "description": "Audiovisual e consultoria sobem por cima do manifesto, e um princípio fica embaixo dos dois: começar pela história real que a organização já viveu."
-              }
-            ]
-          },
-          {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/works-r2.mp4",
-                    "title": "Cases",
-                    "type": "video",
-                    "poster": "/projects/social-docs/works-r2.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte, números, cases e depoimentos como prova."
-          },
-          {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/social-docs/hero-a-r2.mp4",
-                    "title": "Hero",
-                    "type": "video",
-                    "poster": "/projects/social-docs/hero-a-r2.webp"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "gallery-feature-list",
-            "features": [
-              {
-                "name": "Versão mobile",
-                "image": {
-                  "src": "/projects/social-docs/mobile-r4.mp4",
-                  "title": "Mobile",
-                  "type": "video",
-                  "poster": "/projects/social-docs/mobile-r4.webp"
-                },
-                "description": "O menu desce para a base da tela, ao alcance do polegar, e o site se navega com uma mão só. As transições e os efeitos são os mesmos do desktop, sem perder desempenho nem qualidade visual."
-              },
-              {
-                "name": "Componentes",
-                "image": {
-                  "src": "/projects/social-docs/componentes.mp4",
-                  "title": "Components",
-                  "type": "video",
-                  "poster": "/projects/social-docs/componentes.webp"
-                },
-                "description": "O menu e o formulário de contato abrem a partir do próprio botão: o pill alarga, o painel desce e acende no amarelo claro, e o fundo desfoca. Nos botões, a cor preenche, a forma se expande com um leve bounce e a seta se abre."
-              },
-              {
-                "name": "Credenciais",
-                "image": {
-                  "src": "/projects/social-docs/credentials.mp4",
-                  "title": "Credentials",
-                  "type": "video",
-                  "poster": "/projects/social-docs/credentials.webp"
-                },
-                "description": "500+ filmes, 1.000+ entrevistas, 60M de visualizações e o selo de Empresa B desde 2017. Os números dão lugar aos clientes, e os depoimentos trocam sozinhos enquanto uma linha embaixo de cada um enche como um temporizador."
-              }
-            ]
-          },
-          {
-            "type": "info"
-          }
-        ],
-        "images": [
-          {
-            "src": "/projects/social-docs/intro.mp4",
-            "title": "Opening",
-            "type": "video",
-            "poster": "/projects/social-docs/intro.webp"
-          },
-          {
-            "src": "/projects/social-docs/home-hero-cartaz.webp",
-            "title": "Poster"
-          },
-          {
-            "src": "/projects/social-docs/home-menu.webp",
-            "title": "Menu"
-          },
-          {
-            "src": "/projects/social-docs/home-contato-form.webp",
-            "title": "Contact form"
-          }
-        ]
-      },
-      {
         "title": "Azion Website & Expansão de Marca",
         "slug": "azion-website",
         "cover": "/projects/azion-website/hero-loop.mp4",
@@ -1371,6 +821,326 @@
           {
             "src": "/projects/azion-website/webkit-colors-storybook.webp",
             "title": "Webkit Component Library — Storybook (Open Source)"
+          }
+        ]
+      },
+      {
+        "title": "Social Docs",
+        "slug": "social-docs",
+        "cover": "/projects/social-docs/cover.mp4",
+        "year": "2026",
+        "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social. Ela faz documentários para marcas e organizações como Visa, Amazon e UNICEF e é Empresa B Certificada desde 2017.",
+        "summary": "A primeira produtora do Brasil especializada em histórias de impacto social, com documentários para Visa, Amazon e UNICEF.",
+        "role": "Design e desenvolvimento, pela COLABS",
+        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
+        "impact": "Uma página em inglês e português que corre como uma cena só, do cartaz aos serviços, e seis cases que abrem no lugar com a evidência, a narrativa e o que resiste, com o filme inteiro a um clique. Dados estruturados, arquivos llms.txt e uma página AI Guide dizem a buscadores e assistentes quem é a produtora. Caio desenhou e construiu o site pela COLABS, do primeiro layout ao site no ar.",
+        "caseStudyUrl": "/llms/projects/social-docs.txt",
+        "links": [
+          {
+            "label": "socialdocs.com.br",
+            "url": "https://socialdocs.com.br"
+          }
+        ],
+        "sections": [
+          {
+            "type": "hero",
+            "body": "Um site que se posiciona antes de se vender."
+          },
+          {
+            "type": "challenge",
+            "challenge": "A Social Docs precisava se reposicionar, e o site antigo não ajudava. Era genérico e não tinha a qualidade nem a emoção dos filmes da produtora. O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas.",
+            "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria a esse silêncio: falar de um jeito que resista. A página corre como uma cena só, e as transições dão tempo de leitura a cada chamada que aparece. Os serviços sobem por cima do manifesto, e a mensagem acompanha o visitante até os trabalhos: seis cases que abrem no lugar, com a evidência, a narrativa e o que resiste."
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "O manifesto",
+                "image": {
+                  "src": "/projects/social-docs/manifesto-r2.mp4",
+                  "title": "Manifesto",
+                  "type": "video",
+                  "poster": "/projects/social-docs/manifesto-r2.webp"
+                },
+                "description": "A abordagem é um parágrafo sobre greenhushing. Ele acende conforme é lido, e as palavras que carregam o argumento ganham marcas próprias: um grifo, uma onda e um sublinhado duplo."
+              },
+              {
+                "name": "Serviços",
+                "image": {
+                  "src": "/projects/social-docs/services-r2.mp4",
+                  "title": "Services",
+                  "type": "video",
+                  "poster": "/projects/social-docs/services-r2.webp"
+                },
+                "description": "Audiovisual e consultoria sobem por cima do manifesto, e um princípio fica embaixo dos dois: começar pela história real que a organização já viveu."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/works-r2.mp4",
+                    "title": "Cases",
+                    "type": "video",
+                    "poster": "/projects/social-docs/works-r2.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "A Social Docs vive de contar histórias reais. O site conta a dela: uma tese forte, números, cases e depoimentos como prova."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/social-docs/hero-a-r2.mp4",
+                    "title": "Hero",
+                    "type": "video",
+                    "poster": "/projects/social-docs/hero-a-r2.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Versão mobile",
+                "image": {
+                  "src": "/projects/social-docs/mobile-r4.mp4",
+                  "title": "Mobile",
+                  "type": "video",
+                  "poster": "/projects/social-docs/mobile-r4.webp"
+                },
+                "description": "O menu desce para a base da tela, ao alcance do polegar, e o site se navega com uma mão só. As transições e os efeitos são os mesmos do desktop, sem perder desempenho nem qualidade visual."
+              },
+              {
+                "name": "Componentes",
+                "image": {
+                  "src": "/projects/social-docs/componentes.mp4",
+                  "title": "Components",
+                  "type": "video",
+                  "poster": "/projects/social-docs/componentes.webp"
+                },
+                "description": "O menu e o formulário de contato abrem a partir do próprio botão: o pill alarga, o painel desce e acende no amarelo claro, e o fundo desfoca. Nos botões, a cor preenche, a forma se expande com um leve bounce e a seta se abre."
+              },
+              {
+                "name": "Credenciais",
+                "image": {
+                  "src": "/projects/social-docs/credentials.mp4",
+                  "title": "Credentials",
+                  "type": "video",
+                  "poster": "/projects/social-docs/credentials.webp"
+                },
+                "description": "500+ filmes, 1.000+ entrevistas, 60M de visualizações e o selo de Empresa B desde 2017. Os números dão lugar aos clientes, e os depoimentos trocam sozinhos enquanto uma linha embaixo de cada um enche como um temporizador."
+              }
+            ]
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/social-docs/intro.mp4",
+            "title": "Opening",
+            "type": "video",
+            "poster": "/projects/social-docs/intro.webp"
+          },
+          {
+            "src": "/projects/social-docs/home-hero-cartaz.webp",
+            "title": "Poster"
+          },
+          {
+            "src": "/projects/social-docs/home-menu.webp",
+            "title": "Menu"
+          },
+          {
+            "src": "/projects/social-docs/home-contato-form.webp",
+            "title": "Contact form"
+          }
+        ]
+      },
+      {
+        "title": "Organne",
+        "slug": "organne",
+        "cover": "/projects/organne/intro-hero.mp4",
+        "year": "2026",
+        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
+        "summary": "Grife brasileira de vasos vietnamitas feitos à mão, guardiã de um saber passado entre gerações.",
+        "role": "Design e desenvolvimento, pela COLABS",
+        "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
+        "impact": "Um acervo de 151 peças em sete linhas, com cinco filtros que se combinam e duas vistas: a grade ambientada para o cliente e uma lista técnica com dimensões para o especificador. Toda seleção fica na URL e pode ser enviada como link. Cada peça abre numa ficha técnica fixa ao lado das fotos. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao código.",
+        "caseStudyUrl": "/llms/projects/organne.txt",
+        "sections": [
+          {
+            "type": "hero",
+            "body": "Um site de acervo onde o desejo se constrói devagar e o especificador ainda encontra a peça certa rápido."
+          },
+          {
+            "type": "challenge",
+            "challenge": "Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações, e nunca sai igual a outra. Para o cliente final, o site precisa mostrar de onde vem esse valor. Do outro lado estão os arquitetos e decoradores, que muitas vezes decidem qual peça entra no projeto. Eles precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos. O site antigo, um catálogo comum, não atendia nenhum dos dois.",
+            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente: contam a origem e o processo devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/board-tipografia.mp4",
+                    "title": "Tipografia",
+                    "type": "video",
+                    "poster": "/projects/organne/board-tipografia.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/board-cores.mp4",
+                    "title": "Cores",
+                    "type": "video",
+                    "poster": "/projects/organne/board-cores.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/board-fotografia.mp4",
+                    "title": "Fotografia",
+                    "type": "video",
+                    "poster": "/projects/organne/board-fotografia.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/aorganne-abertura.mp4",
+                    "title": "Página A Organne",
+                    "type": "video",
+                    "poster": "/projects/organne/aorganne-abertura.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/filtros-r2.mp4",
+                    "title": "Filtros",
+                    "type": "video",
+                    "poster": "/projects/organne/filtros-r2.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/lista-r2.mp4",
+                    "title": "Lista técnica",
+                    "type": "video",
+                    "poster": "/projects/organne/lista-r2.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/organne/produto-r3.mp4",
+                    "title": "Página da peça",
+                    "type": "video",
+                    "poster": "/projects/organne/produto-r3.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "151",
+                "label": "Peças em sete linhas"
+              },
+              {
+                "value": "5",
+                "label": "Filtros que se combinam"
+              },
+              {
+                "value": "2",
+                "label": "Vistas do acervo, uma por público"
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "Desejo se constrói devagar. Especificar exige velocidade."
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/organne/intro-hero.mp4",
+            "title": "Abertura",
+            "type": "video",
+            "poster": "/projects/organne/intro-hero.webp"
+          },
+          {
+            "src": "/projects/organne/linha-banner.webp",
+            "title": "Página de linha"
+          },
+          {
+            "src": "/projects/organne/produto-ficha.webp",
+            "title": "Ficha da peça"
+          },
+          {
+            "src": "/projects/organne/acervo-lista-filtro.webp",
+            "title": "Lista técnica filtrada"
           }
         ]
       },
@@ -1718,140 +1488,6 @@
           {
             "src": "/projects/azion-console-kit/invoice-details-expanded.webp",
             "title": "Invoice details"
-          }
-        ]
-      },
-      {
-        "title": "Azion Design System",
-        "slug": "azion-design-system",
-        "cover": "/projects/azion-design-system/cover.mp4",
-        "year": "2021-22",
-        "description": "O produto não tinha um conjunto de peças em comum. Cada time desenhava a mesma tela do seu jeito, e as regras viviam na cabeça de poucas pessoas. O sistema entrou uma tela por vez, para ninguém acordar com um produto de cara diferente.",
-        "summary": "Um design system para um produto que já estava em produção, implantado sem interromper o que funcionava.",
-        "role": "Design Director",
-        "technologies": "Figma, Design Tokens, Zeroheight, arquitetura de componentes, tipografia Roboto, sistema de cores semântico, iconografia, plugins de Figma",
-        "impact": "Mais de 40 componentes documentados sobre uma fundação só, feitos para os seis ou sete times de produto que os consumiam, com um time próprio de design e front-end cuidando do sistema e do handoff. Publicado abertamente no azion.design. Ele também respondeu uma pergunta maior: boa parte do que parecia dívida de design era arquitetura de front-end, e a evidência juntada tela a tela foi o que levou a empresa a reconstruir essa arquitetura.",
-        "caseStudyUrl": "/llms/projects/azion-design-system.txt",
-        "credits": [
-          {
-            "name": "Morgana Johann",
-            "role": "Design Manager",
-            "url": "https://www.linkedin.com/in/morgana-johann/"
-          },
-          {
-            "name": "Gabriel Lisboa",
-            "role": "Product Designer",
-            "url": "https://www.linkedin.com/in/gabriellisboadesign/"
-          },
-          {
-            "name": "Eduardo de Cesaro",
-            "role": "Product Designer",
-            "url": "https://www.linkedin.com/in/cesaroeduardo/"
-          },
-          {
-            "name": "João Narciso",
-            "role": "Product Designer",
-            "url": "https://www.linkedin.com/in/jotanarciso/"
-          },
-          {
-            "name": "Carolina Silveira",
-            "role": "Product Designer",
-            "url": "https://www.linkedin.com/in/carolina-dutra-silveira-561340187/"
-          },
-          {
-            "name": "Tamara Viegas",
-            "role": "Product Designer",
-            "url": "https://www.linkedin.com/in/tamara-viegas-design/"
-          },
-          {
-            "name": "Fagner Araujo",
-            "url": "https://www.linkedin.com/in/fagner-araujo/"
-          }
-        ],
-        "links": [
-          {
-            "label": "Documentação — azion.design",
-            "url": "https://www.azion.design/6c444676a/p/14c623-azion-design-system"
-          }
-        ],
-        "sections": [
-          {
-            "type": "hero",
-            "body": "O design system por trás do console que os clientes usam para rodar suas aplicações: o primeiro conjunto de componentes, padrões e regras que o produto teve."
-          },
-          {
-            "type": "challenge",
-            "challenge": "Não havia documentação para consultar. Um time copiava uma tela existente e adivinhava o resto, então o mesmo fluxo saía diferente em cada produto. As regras viviam com poucas pessoas: os designers passavam o tempo revisando e corrigindo fluxos em vez de desenhar, e um engenheiro de front-end não conseguia colocar uma interface em produção sem um deles ao lado.",
-            "solution": "Tokens, componentes, padrões e a documentação que diz como aplicar cada coisa, publicada no azion.design. A maior parte das telas era legada, dentro do monolito, então o sistema entrou junto com o roadmap: sempre que uma área de produto era aberta por causa de um cliente, aquelas telas eram refeitas sobre o sistema e puxadas para uma arquitetura modular. Um time próprio de design e front-end cuidava do sistema e do handoff para todos os times de produto."
-          },
-          {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "40+",
-                "label": "Componentes documentados"
-              },
-              {
-                "value": "6+",
-                "label": "Times de produto construindo com ele"
-              },
-              {
-                "value": "1",
-                "label": "Time cuidando do sistema e do handoff"
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "Nenhum cliente acordou com um produto de cara diferente. O sistema chegou um componente por vez, dentro de um trabalho que já ia acontecer de qualquer jeito."
-          },
-          {
-            "type": "gallery-feature-list",
-            "features": [
-              {
-                "name": "Global Tokens — Figma",
-                "image": {
-                  "src": "",
-                  "title": "Global Tokens — Figma",
-                  "type": "figma",
-                  "figmaEmbedUrl": "https://embed.figma.com/design/2TFLoJyClig14zTpnaXuxt/Global-Tokens--Copy-?node-id=0-1&embed-host=share"
-                },
-                "description": "As variáveis que sustentam o sistema, abertas no Figma. Cor, espaçamento e tipografia são definidos uma vez aqui e consumidos por todos os componentes."
-              },
-              {
-                "name": "RTM Components — handoff",
-                "image": {
-                  "src": "",
-                  "title": "RTM Components — Handoff",
-                  "type": "figma",
-                  "figmaEmbedUrl": "https://embed.figma.com/design/lCDgGUdLgjFq2odYz9GNc5/RTM-Components---Handoff--Copy-?node-id=10756-539481&embed-host=share"
-                },
-                "description": "A biblioteca como os engenheiros a recebem: variações, estados e as notas que dizem quando cada um se aplica."
-              }
-            ]
-          },
-          {
-            "type": "info"
-          }
-        ],
-        "images": [
-          {
-            "src": "/projects/azion-design-system/hero.mp4",
-            "title": "Handoff dos componentes: anatomia, tokens, estados e cor",
-            "type": "video",
-            "poster": "/projects/azion-design-system/hero.webp"
-          },
-          {
-            "src": "",
-            "title": "Global Tokens — Figma",
-            "type": "figma",
-            "figmaEmbedUrl": "https://embed.figma.com/design/2TFLoJyClig14zTpnaXuxt/Global-Tokens--Copy-?node-id=0-1&embed-host=share"
-          },
-          {
-            "src": "",
-            "title": "RTM Components — Handoff",
-            "type": "figma",
-            "figmaEmbedUrl": "https://embed.figma.com/design/lCDgGUdLgjFq2odYz9GNc5/RTM-Components---Handoff--Copy-?node-id=10756-539481&embed-host=share"
           }
         ]
       },
@@ -2206,6 +1842,347 @@
           {
             "src": "/projects/azion-brand-system/Azion-Careers.webp",
             "title": "Azion Careers"
+          }
+        ]
+      },
+      {
+        "title": "Lukso",
+        "slug": "lukso",
+        "cover": "/projects/lukso/cover.mp4",
+        "year": "2026",
+        "description": "O site de uma agência story-first que atende Disney, PepsiCo e Ambev. O trabalho da Lukso era ousado, colorido e cheio de movimento, e o site antigo não mostrava isso. O novo causa essa impressão logo na primeira rolagem.",
+        "summary": "Agência que coloca a história em primeiro lugar, com um trabalho ousado e colorido para Disney, PepsiCo e Ambev.",
+        "role": "Design e desenvolvimento, pela COLABS",
+        "technologies": "Next.js, React, Three.js, React Three Fiber, GSAP, Lenis, Tailwind CSS, Vercel",
+        "impact": "Uma página única e bilíngue onde os visitantes ficam mais tempo, com doze ícones 3D sob medida e um template por trás de treze páginas de case. Dados estruturados e arquivos llms.txt ajudam buscadores e assistentes de IA a encontrar e descrever a agência. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao site no ar.",
+        "caseStudyUrl": "/llms/projects/lukso.txt",
+        "links": [
+          {
+            "label": "Live site — lukso.com.br",
+            "url": "https://lukso.com.br"
+          }
+        ],
+        "sections": [
+          {
+            "type": "hero",
+            "body": "Uma página única que causa a primeira impressão que o trabalho da Lukso já causa: ousada, em movimento e contada como história.",
+            "image": {
+              "src": "/projects/lukso/hero.mp4",
+              "title": "Hero into the reel",
+              "type": "video",
+              "poster": "/projects/lukso/hero.webp"
+            }
+          },
+          {
+            "type": "challenge",
+            "challenge": "A Lukso tem cases fortes, clientes grandes e um posicionamento claro: story first. O trabalho dela é ousado, animado e cheio de cor. O site não era, e o visitante precisava procurar para ver do que a agência é capaz.",
+            "solution": "Uma página que apresenta a agência em ordem. Abre com \"What's your story?\" e a promessa story-first. O reel vem logo em seguida, saltando para o meio da tela sobre um fundo em movimento. Depois, os quatro pilares e o trabalho dentro de cada um, seguidos de clientes, cases, time e um chamado para novos clientes."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/team-nav.mp4",
+                    "title": "Time",
+                    "type": "video",
+                    "poster": "/projects/lukso/team-nav.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/method-hover.mp4",
+                    "title": "Método",
+                    "type": "video",
+                    "poster": "/projects/lukso/method-hover.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "12",
+                "label": "Ícones 3D sob medida"
+              },
+              {
+                "value": "13",
+                "label": "Páginas de case de um só template"
+              },
+              {
+                "value": "2",
+                "label": "Idiomas, inglês e português"
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "Escuro por padrão, com o âmbar usado como pontuação, para que a cor mais forte da tela venha do próprio trabalho da Lukso."
+          },
+          {
+            "type": "gallery-staggered",
+            "rows": [
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/icon-magnifying.mp4",
+                    "title": "Lupa",
+                    "type": "video",
+                    "poster": "/projects/lukso/icon-magnifying.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/icon-play.mp4",
+                    "title": "Play",
+                    "type": "video",
+                    "poster": "/projects/lukso/icon-play.webp"
+                  }
+                ]
+              },
+              {
+                "spans": [
+                  4
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/icon-star.mp4",
+                    "title": "Estrela",
+                    "type": "video",
+                    "poster": "/projects/lukso/icon-star.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Abertura",
+                "image": {
+                  "src": "/projects/lukso/opening.mp4",
+                  "title": "Loading and hero",
+                  "type": "video",
+                  "poster": "/projects/lukso/opening.webp"
+                },
+                "description": "Uma cortina amarela sobe e o título se monta em volta de três ícones 3D: uma lupa, um play e uma estrela."
+              },
+              {
+                "name": "Quatro pilares",
+                "image": {
+                  "src": "/projects/lukso/what-we-do.mp4",
+                  "title": "What we do",
+                  "type": "video",
+                  "poster": "/projects/lukso/what-we-do.webp"
+                },
+                "description": "Narrativa, Conteúdo, Cultura e Treinamento, cada um com os tipos de trabalho que a Lukso entrega dentro dele. A seção fica parada na tela enquanto cada ícone 3D se transforma no próximo."
+              },
+              {
+                "name": "Cases",
+                "image": {
+                  "src": "/projects/lukso/projects-parallax.mp4",
+                  "title": "Cases",
+                  "type": "video",
+                  "poster": "/projects/lukso/projects-parallax.webp"
+                },
+                "description": "Treze páginas de case feitas a partir de um template. Elas passam em velocidades diferentes na rolagem, e o mesmo layout nunca parece repetido."
+              }
+            ]
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/lukso/identity.mp4",
+                    "title": "Tipografia e cor",
+                    "type": "video",
+                    "poster": "/projects/lukso/identity.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/lukso/identity.mp4",
+            "title": "Tipografia e cor",
+            "type": "video",
+            "poster": "/projects/lukso/identity.webp"
+          },
+          {
+            "src": "/projects/lukso/home-05-clients.webp",
+            "title": "Clients"
+          },
+          {
+            "src": "/projects/lukso/home-08-testimonials.webp",
+            "title": "Testimonials"
+          },
+          {
+            "src": "/projects/lukso/home-09-footer.webp",
+            "title": "Contact"
+          }
+        ]
+      },
+      {
+        "title": "Azion Design System",
+        "slug": "azion-design-system",
+        "cover": "/projects/azion-design-system/cover.mp4",
+        "year": "2021-22",
+        "description": "O produto não tinha um conjunto de peças em comum. Cada time desenhava a mesma tela do seu jeito, e as regras viviam na cabeça de poucas pessoas. O sistema entrou uma tela por vez, para ninguém acordar com um produto de cara diferente.",
+        "summary": "Um design system para um produto que já estava em produção, implantado sem interromper o que funcionava.",
+        "role": "Design Director",
+        "technologies": "Figma, Design Tokens, Zeroheight, arquitetura de componentes, tipografia Roboto, sistema de cores semântico, iconografia, plugins de Figma",
+        "impact": "Mais de 40 componentes documentados sobre uma fundação só, feitos para os seis ou sete times de produto que os consumiam, com um time próprio de design e front-end cuidando do sistema e do handoff. Publicado abertamente no azion.design. Ele também respondeu uma pergunta maior: boa parte do que parecia dívida de design era arquitetura de front-end, e a evidência juntada tela a tela foi o que levou a empresa a reconstruir essa arquitetura.",
+        "caseStudyUrl": "/llms/projects/azion-design-system.txt",
+        "credits": [
+          {
+            "name": "Morgana Johann",
+            "role": "Design Manager",
+            "url": "https://www.linkedin.com/in/morgana-johann/"
+          },
+          {
+            "name": "Gabriel Lisboa",
+            "role": "Product Designer",
+            "url": "https://www.linkedin.com/in/gabriellisboadesign/"
+          },
+          {
+            "name": "Eduardo de Cesaro",
+            "role": "Product Designer",
+            "url": "https://www.linkedin.com/in/cesaroeduardo/"
+          },
+          {
+            "name": "João Narciso",
+            "role": "Product Designer",
+            "url": "https://www.linkedin.com/in/jotanarciso/"
+          },
+          {
+            "name": "Carolina Silveira",
+            "role": "Product Designer",
+            "url": "https://www.linkedin.com/in/carolina-dutra-silveira-561340187/"
+          },
+          {
+            "name": "Tamara Viegas",
+            "role": "Product Designer",
+            "url": "https://www.linkedin.com/in/tamara-viegas-design/"
+          },
+          {
+            "name": "Fagner Araujo",
+            "url": "https://www.linkedin.com/in/fagner-araujo/"
+          }
+        ],
+        "links": [
+          {
+            "label": "Documentação — azion.design",
+            "url": "https://www.azion.design/6c444676a/p/14c623-azion-design-system"
+          }
+        ],
+        "sections": [
+          {
+            "type": "hero",
+            "body": "O design system por trás do console que os clientes usam para rodar suas aplicações: o primeiro conjunto de componentes, padrões e regras que o produto teve."
+          },
+          {
+            "type": "challenge",
+            "challenge": "Não havia documentação para consultar. Um time copiava uma tela existente e adivinhava o resto, então o mesmo fluxo saía diferente em cada produto. As regras viviam com poucas pessoas: os designers passavam o tempo revisando e corrigindo fluxos em vez de desenhar, e um engenheiro de front-end não conseguia colocar uma interface em produção sem um deles ao lado.",
+            "solution": "Tokens, componentes, padrões e a documentação que diz como aplicar cada coisa, publicada no azion.design. A maior parte das telas era legada, dentro do monolito, então o sistema entrou junto com o roadmap: sempre que uma área de produto era aberta por causa de um cliente, aquelas telas eram refeitas sobre o sistema e puxadas para uma arquitetura modular. Um time próprio de design e front-end cuidava do sistema e do handoff para todos os times de produto."
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "40+",
+                "label": "Componentes documentados"
+              },
+              {
+                "value": "6+",
+                "label": "Times de produto construindo com ele"
+              },
+              {
+                "value": "1",
+                "label": "Time cuidando do sistema e do handoff"
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "Nenhum cliente acordou com um produto de cara diferente. O sistema chegou um componente por vez, dentro de um trabalho que já ia acontecer de qualquer jeito."
+          },
+          {
+            "type": "gallery-feature-list",
+            "features": [
+              {
+                "name": "Global Tokens — Figma",
+                "image": {
+                  "src": "",
+                  "title": "Global Tokens — Figma",
+                  "type": "figma",
+                  "figmaEmbedUrl": "https://embed.figma.com/design/2TFLoJyClig14zTpnaXuxt/Global-Tokens--Copy-?node-id=0-1&embed-host=share"
+                },
+                "description": "As variáveis que sustentam o sistema, abertas no Figma. Cor, espaçamento e tipografia são definidos uma vez aqui e consumidos por todos os componentes."
+              },
+              {
+                "name": "RTM Components — handoff",
+                "image": {
+                  "src": "",
+                  "title": "RTM Components — Handoff",
+                  "type": "figma",
+                  "figmaEmbedUrl": "https://embed.figma.com/design/lCDgGUdLgjFq2odYz9GNc5/RTM-Components---Handoff--Copy-?node-id=10756-539481&embed-host=share"
+                },
+                "description": "A biblioteca como os engenheiros a recebem: variações, estados e as notas que dizem quando cada um se aplica."
+              }
+            ]
+          },
+          {
+            "type": "info"
+          }
+        ],
+        "images": [
+          {
+            "src": "/projects/azion-design-system/hero.mp4",
+            "title": "Handoff dos componentes: anatomia, tokens, estados e cor",
+            "type": "video",
+            "poster": "/projects/azion-design-system/hero.webp"
+          },
+          {
+            "src": "",
+            "title": "Global Tokens — Figma",
+            "type": "figma",
+            "figmaEmbedUrl": "https://embed.figma.com/design/2TFLoJyClig14zTpnaXuxt/Global-Tokens--Copy-?node-id=0-1&embed-host=share"
+          },
+          {
+            "src": "",
+            "title": "RTM Components — Handoff",
+            "type": "figma",
+            "figmaEmbedUrl": "https://embed.figma.com/design/lCDgGUdLgjFq2odYz9GNc5/RTM-Components---Handoff--Copy-?node-id=10756-539481&embed-host=share"
           }
         ]
       },

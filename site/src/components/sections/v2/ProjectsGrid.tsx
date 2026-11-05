@@ -115,7 +115,7 @@ export function ProjectsGrid() {
           <Grid>
             {/* `text-balance` on both blocks: they are short enough for the
                 browser to even the lines, which is also what stops a title or a
-                summary from ending on a single word. Measured over the six
+                summary from ending on a single word. Measured over the eight
                 projects, no line is left with one word. Line breaking stays
                 with the browser — nothing here hard-wraps. */}
             {/* Two columns wide, not three: the block is held to columns 1-2,
@@ -139,10 +139,11 @@ export function ProjectsGrid() {
 
             {/* The mirror of the left block: two columns, 11-12, so the block
                 sets against the page edge. The text inside it is ranged left,
-                like the title on the other side. */}
+                like the title on the other side, at the 12px of the case's
+                running copy (`ProjectAside`). */}
             <GridItem span={2} start={11}>
               <Reveal key={current.slug} token={current.slug}>
-                <p className="-entrance -mask-down -a-1 text-balance text-[14px] leading-[1.5] text-text-secondary">
+                <p className="-entrance -mask-down -a-1 text-balance text-[12px] leading-[1.5] text-text-secondary">
                   {summaryOf(current)}
                 </p>
               </Reveal>

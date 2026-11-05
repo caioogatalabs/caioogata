@@ -2270,7 +2270,7 @@ A minimal interface does both jobs. It is the most emotional, because the object
 ### The collection
 
 - **151 pieces in seven lines**: Pandora, Premium, Home, Atlantis, Brown Clay, Vitrificado and Rústicos.
-- **Five filters that combine**, in a dock that opens as columns: line, type (vase, basin, planter, fountain), size, height in four bands (up to 40, 40–80, 80–120 and over 120 cm) and finish, around forty real finishes from the catalogue.
+- **Five filters that combine**, in a dock that opens as columns: line, type (vase, basin, planter, fountain), size, height in four bands (up to 40, 40–80, 80–120 and over 120 cm) and tone, eight groups by the colour seen in the photograph, over the catalogue's 33 real finishes.
 - **Every selection lives in the URL**, so a specifier can send it as a link.
 - **Two views of the same collection, one per audience**: the ambient grid, where each piece is shown in a scene, and a technical list with number, name, line, type and dimensions in centimetres, with the photograph of the piece following the cursor.
 
@@ -2375,7 +2375,7 @@ Uma interface mínima faz os dois trabalhos. É a mais emocional, porque o objet
 ### O acervo
 
 - **151 peças em sete linhas**: Pandora, Premium, Home, Atlantis, Brown Clay, Vitrificado e Rústicos.
-- **Cinco filtros que se combinam**, num dock que abre em colunas: linha, tipo (vaso, bacia, jardineira, fonte), tamanho, altura em quatro faixas (até 40, 40–80, 80–120 e acima de 120 cm) e tonalidade, com cerca de quarenta acabamentos reais do catálogo.
+- **Cinco filtros que se combinam**, num dock que abre em colunas: linha, tipo (vaso, bacia, jardineira, fonte), tamanho, altura em quatro faixas (até 40, 40–80, 80–120 e acima de 120 cm) e tonalidade, em oito grupos pela cor que se vê na foto, sobre os 33 acabamentos reais do catálogo.
 - **Toda seleção fica na URL**, e o especificador pode enviá-la como link.
 - **Duas vistas do mesmo acervo, uma por público**: a grade ambientada, em que cada peça aparece numa cena, e uma lista técnica com número, nome, linha, tipo e dimensões em centímetros, com a foto da peça acompanhando o cursor.
 

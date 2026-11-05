@@ -134,7 +134,7 @@ export interface ProjectItem {
   title: string
   slug: string
   description: string
-  /** The line under the project on the home list. Falls back to the first sentence of `description`. */
+  /** The line beside the project on the home list: what the brand is and how it positions itself, not the project's challenge. Falls back to the first sentence of `description`. */
   summary?: string
   role?: string
   technologies?: string

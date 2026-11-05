@@ -115,7 +115,7 @@ export function ProjectRow({
         </Link>
       </div>
 
-      <p className="-entrance -mask-down -a-1 text-balance text-[14px] leading-[1.5] text-text-secondary lg:sr-only">
+      <p className="-entrance -mask-down -a-1 text-balance text-[12px] leading-[1.5] text-text-secondary lg:sr-only">
         {summary}
       </p>
     </article>
