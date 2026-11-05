@@ -2,15 +2,15 @@ import type { Content } from './types'
 
 /**
  * Cases that are written and kept in the content but not yet on the live
- * site. Organne and Social Docs were held back from the deploy that took the
- * split case template to production (2026-11-03), to be published later;
- * Social Docs went live the same day, Organne is still held.
+ * site. None today: Organne and Social Docs were held back from the deploy
+ * that took the split case template to production (2026-11-03); Social Docs
+ * went live the same day, Organne on 2026-11-05.
  *
  * A production build drops them from the content, so no list, route, lateral
  * navigation, sitemap or llms file names them; `next dev` keeps them in to be
  * worked on. Publishing one is taking its slug out of here and deploying.
  */
-export const DRAFT_SLUGS: readonly string[] = ['organne']
+export const DRAFT_SLUGS: readonly string[] = []
 
 const HIDE_DRAFTS = process.env.NODE_ENV === 'production'
 
