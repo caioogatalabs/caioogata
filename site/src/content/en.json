@@ -1053,6 +1053,16 @@
                 "description": "The menu moves down to the foot of the screen, within reach of the thumb, so the site can be used with one hand. The transitions and effects are the same as on desktop, with no loss of performance or visual quality."
               },
               {
+                "name": "Components",
+                "image": {
+                  "src": "/projects/social-docs/componentes.mp4",
+                  "title": "Components",
+                  "type": "video",
+                  "poster": "/projects/social-docs/componentes.webp"
+                },
+                "description": "The menu and the contact form open out of their own button: the pill widens, the panel drops and lights up in pale yellow, and the page behind blurs. On the buttons, the colour fills in, the shape stretches with a slight bounce and the arrow opens."
+              },
+              {
                 "name": "Credentials",
                 "image": {
                   "src": "/projects/social-docs/credentials.mp4",

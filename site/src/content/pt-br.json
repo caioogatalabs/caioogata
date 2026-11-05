@@ -1053,6 +1053,16 @@
                 "description": "O menu desce para a base da tela, ao alcance do polegar, e o site se navega com uma mão só. As transições e os efeitos são os mesmos do desktop, sem perder desempenho nem qualidade visual."
               },
               {
+                "name": "Componentes",
+                "image": {
+                  "src": "/projects/social-docs/componentes.mp4",
+                  "title": "Components",
+                  "type": "video",
+                  "poster": "/projects/social-docs/componentes.webp"
+                },
+                "description": "O menu e o formulário de contato abrem a partir do próprio botão: o pill alarga, o painel desce e acende no amarelo claro, e o fundo desfoca. Nos botões, a cor preenche, a forma se expande com um leve bounce e a seta se abre."
+              },
+              {
                 "name": "Credenciais",
                 "image": {
                   "src": "/projects/social-docs/credentials.mp4",
