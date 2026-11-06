@@ -562,7 +562,7 @@
         "caseStudyUrl": "/llms/projects/azion-website.txt",
         "links": [
           {
-            "label": "Azion Website",
+            "label": "azion.com",
             "url": "https://www.azion.com"
           },
           {
@@ -981,7 +981,7 @@
         "slug": "organne",
         "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
-        "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and a collection of around 400 pieces.",
+        "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and a collection of 151 pieces.",
         "summary": "A Brazilian house of handmade Vietnamese vases, keeper of a craft passed down through generations.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -1056,6 +1056,24 @@
             ]
           },
           {
+            "type": "statement",
+            "body": "Desire is built slowly. Specifying takes speed."
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "151",
+                "label": "Pieces in 7 lines"
+              },
+              {
+                "value": "349",
+                "label": "AI-generated images"
+              }
+            ],
+            "heading": "Numbers"
+          },
+          {
             "type": "gallery-stick",
             "rows": [
               {
@@ -1111,27 +1129,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "151",
-                "label": "Pieces in seven lines"
-              },
-              {
-                "value": "5",
-                "label": "Filters that combine"
-              },
-              {
-                "value": "2",
-                "label": "Views of the collection, one per audience"
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "Desire is built slowly. Specifying takes speed."
           },
           {
             "type": "info"
@@ -1237,7 +1234,7 @@
         ],
         "links": [
           {
-            "label": "Live product — console.azion.com",
+            "label": "console.azion.com",
             "url": "https://console.azion.com/"
           },
           {
@@ -1248,16 +1245,16 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A full front-end rebuild of the console engineers at Itaú, Magazine Luiza and iFood use every day to deploy, secure and watch their applications."
+            "body": "A full front-end rebuild of the console engineers at Itaú, Magazine Luiza and iFood use every day to deploy, secure and watch their applications.",
+            "image": {
+              "src": "/projects/azion-console-kit/home.webp",
+              "title": "Home"
+            }
           },
           {
             "type": "challenge",
             "challenge": "Every change in the console cost weeks, so the interface kept losing priority and each area of the product drifted into its own patterns. Someone who wanted to try the platform hit enough breaks to give up and wait for a salesperson.",
             "solution": "A rebuild with patterns settled once and reused, so screens are assembled instead of hand-built. The flows people knew stayed where they were, and the effort went into the first hour, so a new user gets an application running without help."
-          },
-          {
-            "type": "statement",
-            "body": "The old console sent you away to build anything: back to the menu, create the missing piece, find the way back. Now the missing piece opens where you are."
           },
           {
             "type": "gallery-stick",
@@ -1267,9 +1264,24 @@
                   12
                 ],
                 "images": [
-                  "/projects/azion-console-kit/home.webp"
+                  {
+                    "type": "video",
+                    "platform": "youtube",
+                    "videoId": "TneAP_BOegU",
+                    "src": "",
+                    "title": "Azion Console Kit — Product Overview"
+                  }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "In the old console you had to go back to the menu, create the missing configuration, find the way back. Now the missing piece opens where you are."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
               {
                 "spans": [
                   12
@@ -1374,7 +1386,7 @@
           },
           {
             "type": "statement",
-            "body": "The product stopped being where interface work waited its turn. What took days now takes hours, and a screen can be proposed, built and tested in the same week."
+            "body": "Improvements that took days now take hours, and a screen can be proposed, built and tested in the same week."
           },
           {
             "type": "gallery-feature-list",
@@ -1723,10 +1735,15 @@
                 "images": [
                   "/projects/azion-brand-system/asset-cybersecurity.webp"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "type": "gallery-staggered",
+            "rows": [
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-101-serveless.webp"
@@ -1734,7 +1751,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-application-acceleration.webp"
@@ -1742,7 +1759,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-zero-trust.webp"
@@ -1750,7 +1767,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-ransomware.webp"
@@ -1872,7 +1889,7 @@
         "caseStudyUrl": "/llms/projects/lukso.txt",
         "links": [
           {
-            "label": "Live site — lukso.com.br",
+            "label": "lukso.com.br",
             "url": "https://lukso.com.br"
           }
         ],
@@ -2115,7 +2132,7 @@
         ],
         "links": [
           {
-            "label": "Documentation — azion.design",
+            "label": "azion.design",
             "url": "https://www.azion.design/6c444676a/p/14c623-azion-design-system"
           }
         ],
@@ -2221,19 +2238,11 @@
             "solution": "Caio led both sides: he ran the interface and motion specialists and stayed with the development team until the work was live. Over the years he led the studio's shift from serving one agency to selling directly to clients."
           },
           {
-            "type": "gallery-staggered",
+            "type": "gallery-stick",
             "rows": [
               {
                 "spans": [
-                  4
-                ],
-                "images": [
-                  "/projects/huia/huia-bird.webp"
-                ]
-              },
-              {
-                "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   {
@@ -2247,7 +2256,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   "/projects/huia/golden-circle.webp"
@@ -2255,7 +2264,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   {
@@ -2269,7 +2278,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   "/projects/huia/team-portraits.webp"
@@ -2289,8 +2298,8 @@
                 "label": "More traffic in O Boticário stores"
               },
               {
-                "value": "2,000+",
-                "label": "Stores synced daily"
+                "value": "20%+",
+                "label": "Profit from design sprints in the project's first stages"
               },
               {
                 "value": "40",
@@ -2306,15 +2315,15 @@
             "type": "gallery-feature-list",
             "features": [
               {
-                "name": "Huia Platforms",
+                "name": "The Huia bird, and the Google experiment",
                 "image": {
                   "src": "",
-                  "title": "HUIA Platforms reel",
+                  "title": "HUIA — Google experiment case",
                   "type": "video",
                   "platform": "youtube",
-                  "videoId": "d8_xTUsyQdo"
+                  "videoId": "T3anPB05Deo"
                 },
-                "description": "Sites, apps and e-commerce for brands. The largest was O Boticário's coupon platform: free-sample coupons across 2,000+ stores, with coupon and product stock synced daily so nobody walked into a store for something that was not there."
+                "description": "The studio's own bird, extinct since the last century, rebuilt for the browser: every element modelled from scratch so code could drive it, rendered in 3D with Three.js and animated with GSAP. At an event it got a camera — PoseNet, a pose model trained by Google, read the audience through a plain webcam, and three reads of the same pose, a Hadouken among them, fired the bird's answer."
               },
               {
                 "name": "Huia Innovation",
@@ -2337,17 +2346,6 @@
                   "videoId": "u-bbxKjiZvk"
                 },
                 "description": "Where the studio began: a specialist nucleus producing motion, video and the volume of digital assets that O Boticário's e-commerce and media ran on."
-              },
-              {
-                "name": "The Huia bird, and the Google experiment",
-                "image": {
-                  "src": "",
-                  "title": "HUIA — Google experiment case",
-                  "type": "video",
-                  "platform": "youtube",
-                  "videoId": "T3anPB05Deo"
-                },
-                "description": "The studio's own bird, extinct since the last century, rebuilt for the browser: every element modelled from scratch so code could drive it, rendered in 3D with Three.js and animated with GSAP. At an event it got a camera — PoseNet, a pose model trained by Google, read the audience through a plain webcam, and three reads of the same pose, a Hadouken among them, fired the bird's answer."
               }
             ]
           },
@@ -2409,12 +2407,6 @@
             "type": "video",
             "platform": "youtube",
             "videoId": "T3anPB05Deo"
-          }
-        ],
-        "links": [
-          {
-            "label": "Case video — the Huia bird and the Google experiment",
-            "url": "https://youtu.be/T3anPB05Deo"
           }
         ]
       }

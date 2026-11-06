@@ -562,7 +562,7 @@
         "caseStudyUrl": "/llms/projects/azion-website.txt",
         "links": [
           {
-            "label": "Site da Azion",
+            "label": "azion.com",
             "url": "https://www.azion.com"
           },
           {
@@ -981,7 +981,7 @@
         "slug": "organne",
         "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
-        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo com cerca de 400 peças.",
+        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo com 151 peças.",
         "summary": "Grife brasileira de vasos vietnamitas feitos à mão, guardiã de um saber passado entre gerações.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
@@ -1056,6 +1056,24 @@
             ]
           },
           {
+            "type": "statement",
+            "body": "Desejo se constrói devagar. Especificar exige velocidade."
+          },
+          {
+            "type": "impact",
+            "stats": [
+              {
+                "value": "151",
+                "label": "Peças em 7 linhas"
+              },
+              {
+                "value": "349",
+                "label": "Imagens geradas com IA"
+              }
+            ],
+            "heading": "Números"
+          },
+          {
             "type": "gallery-stick",
             "rows": [
               {
@@ -1111,27 +1129,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "impact",
-            "stats": [
-              {
-                "value": "151",
-                "label": "Peças em sete linhas"
-              },
-              {
-                "value": "5",
-                "label": "Filtros que se combinam"
-              },
-              {
-                "value": "2",
-                "label": "Vistas do acervo, uma por público"
-              }
-            ]
-          },
-          {
-            "type": "statement",
-            "body": "Desejo se constrói devagar. Especificar exige velocidade."
           },
           {
             "type": "info"
@@ -1237,7 +1234,7 @@
         ],
         "links": [
           {
-            "label": "Produto no ar — console.azion.com",
+            "label": "console.azion.com",
             "url": "https://console.azion.com/"
           },
           {
@@ -1248,16 +1245,16 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A reconstrução completa do front-end do console que engenheiros do Itaú, do Magazine Luiza e do iFood usam todo dia para publicar, proteger e acompanhar suas aplicações."
+            "body": "A reconstrução completa do front-end do console que engenheiros do Itaú, do Magazine Luiza e do iFood usam todo dia para publicar, proteger e acompanhar suas aplicações.",
+            "image": {
+              "src": "/projects/azion-console-kit/home.webp",
+              "title": "Home"
+            }
           },
           {
             "type": "challenge",
             "challenge": "Cada mudança no console custava semanas, então a interface sempre perdia prioridade e cada área do produto criou padrões próprios. Quem queria testar a plataforma encontrava quebras suficientes para desistir e esperar por um vendedor.",
             "solution": "Uma reconstrução com padrões definidos uma vez e reaproveitados, em que as telas são montadas em vez de feitas à mão. Os fluxos conhecidos ficaram onde estavam, e o esforço foi para a primeira hora de uso, para que um usuário novo coloque uma aplicação no ar sozinho."
-          },
-          {
-            "type": "statement",
-            "body": "O console antigo mandava você embora para criar qualquer coisa: voltar ao menu, criar a peça que faltava, achar o caminho de volta. Agora a peça que falta abre onde você está."
           },
           {
             "type": "gallery-stick",
@@ -1267,9 +1264,24 @@
                   12
                 ],
                 "images": [
-                  "/projects/azion-console-kit/home.webp"
+                  {
+                    "type": "video",
+                    "platform": "youtube",
+                    "videoId": "TneAP_BOegU",
+                    "src": "",
+                    "title": "Azion Console Kit — Product Overview"
+                  }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "type": "statement",
+            "body": "No console antigo, era necessário voltar ao menu, criar a configuração que faltava, achar o caminho de volta. Agora a peça que falta abre onde você está."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
               {
                 "spans": [
                   12
@@ -1374,7 +1386,7 @@
           },
           {
             "type": "statement",
-            "body": "O produto deixou de ser o lugar onde o trabalho de interface esperava a vez. O que levava dias agora leva horas, e uma tela pode ser proposta, construída e testada na mesma semana."
+            "body": "Melhorias que levavam dias agora levam horas, e uma tela pode ser proposta, construída e testada na mesma semana."
           },
           {
             "type": "gallery-feature-list",
@@ -1723,10 +1735,15 @@
                 "images": [
                   "/projects/azion-brand-system/asset-cybersecurity.webp"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "type": "gallery-staggered",
+            "rows": [
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-101-serveless.webp"
@@ -1734,7 +1751,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-application-acceleration.webp"
@@ -1742,7 +1759,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-zero-trust.webp"
@@ -1750,7 +1767,7 @@
               },
               {
                 "spans": [
-                  12
+                  6
                 ],
                 "images": [
                   "/projects/azion-brand-system/asset-ransomware.webp"
@@ -1872,7 +1889,7 @@
         "caseStudyUrl": "/llms/projects/lukso.txt",
         "links": [
           {
-            "label": "Live site — lukso.com.br",
+            "label": "lukso.com.br",
             "url": "https://lukso.com.br"
           }
         ],
@@ -2115,7 +2132,7 @@
         ],
         "links": [
           {
-            "label": "Documentação — azion.design",
+            "label": "azion.design",
             "url": "https://www.azion.design/6c444676a/p/14c623-azion-design-system"
           }
         ],
@@ -2221,19 +2238,11 @@
             "solution": "Caio cuidava dos dois lados: liderava os especialistas de interface e motion e ficava com o desenvolvimento até a coisa entrar no ar. Ao longo dos anos, liderou a virada do estúdio, de atender uma agência para vender direto para o cliente."
           },
           {
-            "type": "gallery-staggered",
+            "type": "gallery-stick",
             "rows": [
               {
                 "spans": [
-                  4
-                ],
-                "images": [
-                  "/projects/huia/huia-bird.webp"
-                ]
-              },
-              {
-                "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   {
@@ -2247,7 +2256,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   "/projects/huia/golden-circle.webp"
@@ -2255,7 +2264,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   {
@@ -2269,7 +2278,7 @@
               },
               {
                 "spans": [
-                  4
+                  12
                 ],
                 "images": [
                   "/projects/huia/team-portraits.webp"
@@ -2289,8 +2298,8 @@
                 "label": "De aumento no fluxo das lojas do O Boticário"
               },
               {
-                "value": "2.000+",
-                "label": "Lojas sincronizadas todo dia"
+                "value": "20%+",
+                "label": "De lucro com design sprint nas primeiras etapas do projeto"
               },
               {
                 "value": "40",
@@ -2306,15 +2315,15 @@
             "type": "gallery-feature-list",
             "features": [
               {
-                "name": "Huia Platforms",
+                "name": "A ave Huia e o experimento com o Google",
                 "image": {
                   "src": "",
-                  "title": "HUIA Platforms reel",
+                  "title": "HUIA — case do experimento com o Google",
                   "type": "video",
                   "platform": "youtube",
-                  "videoId": "d8_xTUsyQdo"
+                  "videoId": "T3anPB05Deo"
                 },
-                "description": "Sites, apps e e-commerce para marcas. O maior foi a plataforma de cupons do O Boticário: cupons de amostra grátis em mais de 2.000 lojas, com estoque de cupom e de produto sincronizado todo dia, para ninguém entrar numa loja atrás do que não estava lá."
+                "description": "A ave do próprio estúdio, extinta desde o século passado, reconstruída para o navegador: cada elemento modelado do zero para ser controlado por código, renderizado em 3D com Three.js e animado com GSAP. Num evento ela ganhou uma câmera — a PoseNet, modelo de pose treinado pelo Google, lia o público por uma webcam comum, e três leituras da mesma pose, um Hadouken entre elas, disparavam a resposta da ave."
               },
               {
                 "name": "Huia Innovation",
@@ -2337,17 +2346,6 @@
                   "videoId": "u-bbxKjiZvk"
                 },
                 "description": "Onde o estúdio começou: um núcleo especializado produzindo motion, vídeo e o volume de peças digitais que o e-commerce e a mídia do O Boticário consumiam."
-              },
-              {
-                "name": "A ave Huia e o experimento com o Google",
-                "image": {
-                  "src": "",
-                  "title": "HUIA — case do experimento com o Google",
-                  "type": "video",
-                  "platform": "youtube",
-                  "videoId": "T3anPB05Deo"
-                },
-                "description": "A ave do próprio estúdio, extinta desde o século passado, reconstruída para o navegador: cada elemento modelado do zero para ser controlado por código, renderizado em 3D com Three.js e animado com GSAP. Num evento ela ganhou uma câmera — a PoseNet, modelo de pose treinado pelo Google, lia o público por uma webcam comum, e três leituras da mesma pose, um Hadouken entre elas, disparavam a resposta da ave."
               }
             ]
           },
@@ -2409,12 +2407,6 @@
             "type": "video",
             "platform": "youtube",
             "videoId": "T3anPB05Deo"
-          }
-        ],
-        "links": [
-          {
-            "label": "Vídeo do case — a ave Huia e o experimento com o Google",
-            "url": "https://youtu.be/T3anPB05Deo"
           }
         ]
       }
