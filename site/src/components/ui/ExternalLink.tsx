@@ -11,6 +11,7 @@
  * Sizes:
  * - "md" (default) — 18px / line-height 1.6 — used in dense listings (project info)
  * - "sm" — 16px / line-height 1.5 — used inside compact UI (overlays, footers)
+ * - "xs" — 12px / line-height 1.5 — the case's running copy (project info)
  */
 
 import { forwardRef, type ReactNode } from 'react'
@@ -40,12 +41,13 @@ function ExternalLinkIcon({ className }: { className?: string }) {
 export interface ExternalLinkProps extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
   href: string
   children: ReactNode
-  size?: 'sm' | 'md'
+  size?: 'xs' | 'sm' | 'md'
 }
 
 const SIZE_CLASS: Record<NonNullable<ExternalLinkProps['size']>, string> = {
-  md: 'text-[18px] leading-[1.6]',
-  sm: 'text-base leading-[1.5]',
+  md: 'gap-2 text-[18px] leading-[1.6]',
+  sm: 'gap-2 text-base leading-[1.5]',
+  xs: 'gap-1.5 text-[12px] leading-[1.5]',
 }
 
 export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
@@ -56,13 +58,13 @@ export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className={`inline-flex items-center gap-2 text-text-secondary hover:text-text-primary focus-visible:text-text-primary transition-colors group ${SIZE_CLASS[size]} ${className}`}
+        className={`inline-flex items-center text-text-secondary hover:text-text-primary focus-visible:text-text-primary transition-colors group ${SIZE_CLASS[size]} ${className}`}
         style={{ fontFamily: 'var(--font-sans)' }}
         {...rest}
       >
         <span>{children}</span>
         <span className="opacity-50 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
-          <ExternalLinkIcon />
+          <ExternalLinkIcon className={size === 'xs' ? 'size-2' : undefined} />
         </span>
       </a>
     )

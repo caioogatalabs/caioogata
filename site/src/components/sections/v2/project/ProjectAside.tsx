@@ -23,11 +23,11 @@ interface ProjectAsideProps {
  * trimmed to the cap height, so a row's two first lines start level.
  */
 const COPY = 'text-pretty text-[12px] leading-[1.5] text-text-secondary [text-box:trim-start_cap_alphabetic]'
-const ROW_LABEL = `${LABEL_TYPE} [text-box:trim-start_cap_alphabetic]`
-const ROW_COPY = `col-span-3 md:col-span-5 lg:col-span-3 ${COPY}`
+export const ROW_LABEL = `${LABEL_TYPE} [text-box:trim-start_cap_alphabetic]`
+export const ROW_COPY = `col-span-3 md:col-span-5 lg:col-span-3 ${COPY}`
 
 /** The rows' grid: the lane's own columns, four on a phone, six of a tablet's eight, four from `lg`. */
-const ROWS = 'grid grid-cols-4 gap-x-4 gap-y-6 md:grid-cols-6 md:gap-x-5 lg:grid-cols-4'
+export const ROWS = 'grid grid-cols-4 gap-x-4 gap-y-6 md:grid-cols-6 md:gap-x-5 lg:grid-cols-4'
 
 /**
  * Publishes the aside's own height as `--aside-h`, which its sticky `top`
