@@ -1245,7 +1245,7 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A full front-end rebuild of the console engineers at Itaú, Magazine Luiza and iFood use every day to deploy, secure and watch their applications.",
+            "body": "A full front-end rebuild of the console engineers at Itaú, Magazine Luiza and iFood use every day.",
             "image": {
               "src": "/projects/azion-console-kit/home.webp",
               "title": "Home"

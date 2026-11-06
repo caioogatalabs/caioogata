@@ -1245,7 +1245,7 @@
         "sections": [
           {
             "type": "hero",
-            "body": "A reconstrução completa do front-end do console que engenheiros do Itaú, do Magazine Luiza e do iFood usam todo dia para publicar, proteger e acompanhar suas aplicações.",
+            "body": "A reconstrução completa do front-end do console que engenheiros do Itaú, do Magazine Luiza e do iFood usam todo dia.",
             "image": {
               "src": "/projects/azion-console-kit/home.webp",
               "title": "Home"
