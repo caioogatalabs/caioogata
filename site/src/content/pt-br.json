@@ -554,7 +554,7 @@
         "slug": "azion-website",
         "cover": "/projects/azion-website/hero-loop.mp4",
         "year": "2025",
-        "description": "A Azion mudou a forma de se apresentar: de plataforma de edge computing para plataforma web para workloads modernos. O site precisava levar essa mudança para dezenas de produtos que, até então, pareciam todos iguais.",
+        "description": "A Azion mudou a forma de se apresentar: de plataforma de edge computing para plataforma web para workloads modernos, e o site precisava levar essa mudança a dezenas de produtos.",
         "summary": "A Azion mudou a forma de se apresentar e ficou mais perto dos desenvolvedores que a usam.",
         "role": "Developer Experience Director",
         "technologies": "Astro, Vue.js, Design Tokens, biblioteca de componentes Webkit, Storybook, Sora, tipografia monoespaçada, ilustração técnica",
@@ -609,8 +609,24 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Azion estava deixando de se apresentar como \"plataforma de edge computing\", uma categoria que o mercado ainda não tinha adotado por completo. O site não dava conta da nova história. Os produtos eram difíceis de explicar, a paleta curta deixava toda página parecida com a anterior e as ilustrações falavam dos produtos de um jeito abstrato demais para um desenvolvedor.",
-            "solution": "A marca ganhou repertório em cima do site que já estava no ar. Ilustrações técnicas mostram cada produto como arquitetura e fluxo. Novas cores separam as famílias de produto. A Sora e uma fonte monoespaçada aproximam a tipografia do código. Tokens, uma biblioteca de componentes e documentação deixam os times de produto, documentação e suporte criar e corrigir páginas sem esperar pelo design."
+            "challenge": "O site não dava conta da nova história. Os produtos eram difíceis de explicar, toda página parecia a anterior e as ilustrações falavam de um jeito abstrato demais para um desenvolvedor.",
+            "solution": "A marca ganhou repertório em cima do site que já estava no ar: ilustrações que mostram cada produto como arquitetura e fluxo, novas cores para separar as famílias e uma tipografia mais perto do código. Um sistema compartilhado deixa os times criar e corrigir páginas sem esperar pelo design."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/azion-website/home-pt-hero.webp",
+                    "title": "Hero da home"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "gallery-stick",
@@ -747,22 +763,6 @@
             ]
           },
           {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/azion-website/home-pt-hero.webp",
-                    "title": "Hero da home"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "type": "info"
           }
         ],
@@ -829,7 +829,7 @@
         "slug": "social-docs",
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
-        "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social. Ela faz documentários para marcas e organizações como Visa, Amazon e UNICEF e é Empresa B Certificada desde 2017.",
+        "description": "O novo site da Social Docs, a primeira produtora do Brasil especializada em histórias de impacto social, com documentários para marcas e organizações como Visa, Amazon e UNICEF.",
         "summary": "A primeira produtora do Brasil especializada em histórias de impacto social, com documentários para Visa, Amazon e UNICEF.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
@@ -848,8 +848,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Social Docs precisava se reposicionar, e o site antigo não ajudava. Era genérico e não tinha a qualidade nem a emoção dos filmes da produtora. O novo posicionamento responde a um problema recente das grandes empresas. Num mundo polarizado, falar de impacto social e ambiental virou risco, e muitas companhias com projetos reais pararam de divulgá-los para não serem questionadas.",
-            "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria a esse silêncio: falar de um jeito que resista. A página corre como uma cena só, e as transições dão tempo de leitura a cada chamada que aparece. Os serviços sobem por cima do manifesto, e a mensagem acompanha o visitante até os trabalhos: seis cases que abrem no lugar, com a evidência, a narrativa e o que resiste."
+            "challenge": "A Social Docs precisava se reposicionar, e o site antigo não tinha a qualidade nem a emoção dos seus filmes. O novo posicionamento responde a um problema recente: num mundo polarizado, falar de impacto virou risco, e muitas empresas com projetos reais pararam de divulgá-los.",
+            "solution": "Um site que vende o posicionamento antes dos serviços. A Social Docs tem uma resposta própria a esse silêncio: falar de um jeito que resista. A página corre como uma cena só, usa as próprias imagens dos seus cases como composição e leva essa mensagem até os trabalhos."
           },
           {
             "type": "gallery-feature-list",
@@ -981,12 +981,26 @@
         "slug": "organne",
         "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
-        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo: 151 peças em sete linhas, cada uma com fotos e ficha técnica.",
+        "description": "O site da Organne, grife brasileira de vasos vietnamitas feitos à mão. A marca se posiciona como guardiã de um saber artesanal passado entre gerações no Vietnã, e o site apresenta essa origem e o acervo com cerca de 400 peças.",
         "summary": "Grife brasileira de vasos vietnamitas feitos à mão, guardiã de um saber passado entre gerações.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
         "impact": "Um acervo de 151 peças em sete linhas, com cinco filtros que se combinam e duas vistas: a grade ambientada para o cliente e uma lista técnica com dimensões para o especificador. Toda seleção fica na URL e pode ser enviada como link. Cada peça abre numa ficha técnica fixa ao lado das fotos. Caio desenhou e construiu tudo pela COLABS, do primeiro layout ao código.",
         "caseStudyUrl": "/llms/projects/organne.txt",
+        "credits": [
+          {
+            "name": "PNDR",
+            "url": "https://www.pndr.co"
+          },
+          {
+            "name": "KORÁ",
+            "url": "https://www.kora.art.br"
+          },
+          {
+            "name": "Carlos Pimenta",
+            "url": "https://www.linkedin.com/in/carlos-pimenta-235b62b7"
+          }
+        ],
         "sections": [
           {
             "type": "hero",
@@ -994,8 +1008,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações, e nunca sai igual a outra. Para o cliente final, o site precisa mostrar de onde vem esse valor. Do outro lado estão os arquitetos e decoradores, que muitas vezes decidem qual peça entra no projeto. Eles precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos. O site antigo, um catálogo comum, não atendia nenhum dos dois.",
-            "solution": "O site se divide pelo que cada um veio fazer, em vez de buscar um meio-termo. A Home e as páginas da marca são a zona emocional, feita para o cliente: contam a origem e o processo devagar, uma ideia por rolagem, com a tipografia na frente. O acervo e a página de profissionais são a zona funcional, feita para o especificador, e ali o movimento sai da frente. Cinco filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos. Toda seleção fica na URL e pode ser enviada como link."
+            "challenge": "Um vaso Organne tem alto valor e, muitas vezes, valor sentimental: há clientes que o tratam como parte do patrimônio da família. Cada peça é feita à mão no Vietnã por famílias de artesãos, numa técnica passada entre gerações. Para o cliente final, o site precisa mostrar de onde vem esse valor. Já os arquitetos e decoradores precisam de um site rápido, que ajude a escolher e a comparar medidas e acabamentos.",
+            "solution": "O site se organiza pelo que cada um veio fazer. A Home e as páginas da marca são a zona emocional, feita para o cliente: contam a origem e o processo, uma ideia por rolagem. O acervo e a página de profissionais são a zona funcional, feita para o especificador. Filtros se combinam, uma lista técnica mostra as dimensões e cada peça abre com a ficha fixa ao lado das fotos."
           },
           {
             "type": "gallery-stick",
@@ -1149,7 +1163,7 @@
         "slug": "azion-console-kit",
         "cover": "/projects/azion-console-kit/cover.mp4",
         "year": "2023-25",
-        "description": "A tela que engenheiros usam para publicar e acompanhar suas aplicações, reconstruída do zero. Vue 3, uma biblioteca de componentes compartilhada e uma arquitetura que separa a aparência de uma tela daquilo que ela faz.",
+        "description": "A tela que engenheiros usam para publicar e acompanhar suas aplicações, reconstruída do zero sobre uma arquitetura que separa a aparência de uma tela daquilo que ela faz.",
         "summary": "O sistema que engenheiros usam para publicar e acompanhar suas aplicações, reconstruído do zero.",
         "role": "Developer Experience Director",
         "technologies": "Vue 3, Vite, PrimeVue, TypeScript, Design Tokens, arquitetura de componentes, padrão Headless UI, open source",
@@ -1238,8 +1252,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Cada mudança no console custava semanas, então o trabalho de interface sempre perdia prioridade para o back-end e cada área do produto foi criando padrões próprios. Isso aparecia mais no começo, onde quem queria testar a plataforma encontrava quebras suficientes na jornada para desistir e esperar por um vendedor.",
-            "solution": "Uma reconstrução em Vue 3 sobre o PrimeVue, uma biblioteca de componentes open source, com tema e blocos próprios da Azion por cima. Os padrões foram definidos uma vez e reaproveitados, e as telas passaram a ser montadas em vez de feitas à mão. Os fluxos que as pessoas já conheciam ficaram onde estavam, e o esforço foi para a primeira hora de uso: templates, pré-configurações, importação do GitHub e orientação dentro do produto, para que um usuário novo coloque uma aplicação no ar sozinho."
+            "challenge": "Cada mudança no console custava semanas, então a interface sempre perdia prioridade e cada área do produto criou padrões próprios. Quem queria testar a plataforma encontrava quebras suficientes para desistir e esperar por um vendedor.",
+            "solution": "Uma reconstrução com padrões definidos uma vez e reaproveitados, em que as telas são montadas em vez de feitas à mão. Os fluxos conhecidos ficaram onde estavam, e o esforço foi para a primeira hora de uso, para que um usuário novo coloque uma aplicação no ar sozinho."
           },
           {
             "type": "statement",
@@ -1496,7 +1510,7 @@
         "slug": "azion-brand-system",
         "cover": "/projects/azion-brand-system/cover.mp4",
         "year": "2021-22",
-        "description": "Um sistema de ilustração que deixou uma empresa muito técnica mais fácil de entender. Ele criou um padrão visual para redes sociais, apresentações comerciais, materiais de marca e, principalmente, treinamento interno.",
+        "description": "Um sistema de ilustração que deixou uma empresa muito técnica mais fácil de entender. Criou um padrão visual para redes sociais, vendas, marca e, principalmente, treinamento interno.",
         "role": "Design Director",
         "technologies": "Figma, estratégia de marca, bibliotecas de componentes, identidade visual, voz e tom, sistema de ilustração, iconografia",
         "impact": "Um só jeito de explicar a Azion, usado em redes sociais, materiais de marca, apresentações comerciais e treinamento interno. Virou a base para levar a marca a clientes maiores e se sustentou ao longo das rodadas de investimento da Monashees e da Qualcomm Ventures.",
@@ -1546,8 +1560,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Azion vende algo difícil de imaginar: servidores espalhados pelo mundo que rodam as aplicações de outras empresas. A comunicação era carregada de termos técnicos, e cada time desenhava e explicava o produto do seu jeito.",
-            "solution": "Caio liderou um sistema de ilustração com regras comuns para personagens, luz e forma. Marketing, vendas e times internos passaram a explicar a mesma ideia do mesmo jeito, num tom mais humano."
+            "challenge": "A Azion vende algo difícil de imaginar: servidores espalhados pelo mundo que rodam as aplicações de outras empresas. A comunicação era carregada de termos técnicos, e cada time explicava o produto do seu jeito.",
+            "solution": "Caio liderou um sistema de ilustração com regras comuns. Marketing, vendas e times internos passaram a explicar a mesma ideia do mesmo jeito, num tom mais humano."
           },
           {
             "type": "gallery-staggered",
@@ -1850,7 +1864,7 @@
         "slug": "lukso",
         "cover": "/projects/lukso/cover.mp4",
         "year": "2026",
-        "description": "O site de uma agência story-first que atende Disney, PepsiCo e Ambev. O trabalho da Lukso era ousado, colorido e cheio de movimento, e o site antigo não mostrava isso. O novo causa essa impressão logo na primeira rolagem.",
+        "description": "O site de uma agência story-first que atende Disney, PepsiCo e Ambev. O trabalho da Lukso é ousado, colorido e cheio de movimento, e o site novo causa essa impressão logo na primeira rolagem.",
         "summary": "Agência que coloca a história em primeiro lugar, com um trabalho ousado e colorido para Disney, PepsiCo e Ambev.",
         "role": "Design e desenvolvimento, pela COLABS",
         "technologies": "Next.js, React, Three.js, React Three Fiber, GSAP, Lenis, Tailwind CSS, Vercel",
@@ -1875,8 +1889,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Lukso tem cases fortes, clientes grandes e um posicionamento claro: story first. O trabalho dela é ousado, animado e cheio de cor. O site não era, e o visitante precisava procurar para ver do que a agência é capaz.",
-            "solution": "Uma página que apresenta a agência em ordem. Abre com \"What's your story?\" e a promessa story-first. O reel vem logo em seguida, saltando para o meio da tela sobre um fundo em movimento. Depois, os quatro pilares e o trabalho dentro de cada um, seguidos de clientes, cases, time e um chamado para novos clientes."
+            "challenge": "A Lukso tem cases fortes, clientes grandes e um posicionamento claro: story first. O site não estava à altura, e o visitante precisava procurar para ver do que a agência é capaz.",
+            "solution": "Uma página única que apresenta a agência em ordem: a promessa story-first, o reel, os quatro pilares e o trabalho dentro de cada um, até clientes, cases, time e um chamado para novos clientes."
           },
           {
             "type": "gallery-stick",
@@ -2057,7 +2071,7 @@
         "slug": "azion-design-system",
         "cover": "/projects/azion-design-system/cover.mp4",
         "year": "2021-22",
-        "description": "O produto não tinha um conjunto de peças em comum. Cada time desenhava a mesma tela do seu jeito, e as regras viviam na cabeça de poucas pessoas. O sistema entrou uma tela por vez, para ninguém acordar com um produto de cara diferente.",
+        "description": "O produto não tinha um conjunto de peças em comum, e cada time desenhava a mesma tela do seu jeito. O sistema entrou uma tela por vez, para ninguém acordar com um produto de cara diferente.",
         "summary": "Um design system para um produto que já estava em produção, implantado sem interromper o que funcionava.",
         "role": "Design Director",
         "technologies": "Figma, Design Tokens, Zeroheight, arquitetura de componentes, tipografia Roboto, sistema de cores semântico, iconografia, plugins de Figma",
@@ -2112,8 +2126,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Não havia documentação para consultar. Um time copiava uma tela existente e adivinhava o resto, então o mesmo fluxo saía diferente em cada produto. As regras viviam com poucas pessoas: os designers passavam o tempo revisando e corrigindo fluxos em vez de desenhar, e um engenheiro de front-end não conseguia colocar uma interface em produção sem um deles ao lado.",
-            "solution": "Tokens, componentes, padrões e a documentação que diz como aplicar cada coisa, publicada no azion.design. A maior parte das telas era legada, dentro do monolito, então o sistema entrou junto com o roadmap: sempre que uma área de produto era aberta por causa de um cliente, aquelas telas eram refeitas sobre o sistema e puxadas para uma arquitetura modular. Um time próprio de design e front-end cuidava do sistema e do handoff para todos os times de produto."
+            "challenge": "Não havia documentação para consultar, então o mesmo fluxo saía diferente em cada produto. As regras viviam com poucas pessoas: os designers passavam o tempo corrigindo fluxos em vez de desenhar, e um engenheiro não colocava uma interface em produção sem um deles ao lado.",
+            "solution": "Componentes, padrões e a documentação que diz como aplicar cada coisa, publicada no azion.design. A maior parte das telas era legada, então o sistema entrou junto com o roadmap: sempre que uma área do produto era aberta para um cliente, aquelas telas eram refeitas sobre ele."
           },
           {
             "type": "impact",
@@ -2190,7 +2204,7 @@
         "title": "Huia, Criatividade & Inovação",
         "slug": "huia",
         "year": "2013-21",
-        "description": "Oito anos em um estúdio de creative technology em Porto Alegre: dois à frente de squads de produção, seis como sócio. O trabalho do estúdio era testar o que ainda não tinha ido ao ar em campanha — 3D no navegador, uma webcam que lê uma pose — e fazer aquilo funcionar para marcas como O Boticário, Petrobras e Tramontina.",
+        "description": "Oito anos em um estúdio de creative technology em Porto Alegre, dois à frente de squads de produção e seis como sócio, testando o que ainda não tinha ido ao ar em campanha para marcas como O Boticário, Petrobras e Tramontina.",
         "summary": "Oito anos liderando um estúdio de creative technology, levando inovação para marcas.",
         "role": "Sócio, Head of Creative Technology",
         "technologies": "WebGL, Three.js, GSAP, PoseNet, machine learning, motion design, Cinema 4D, After Effects, plataformas de e-commerce",
@@ -2203,8 +2217,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "A Huia nasceu como núcleo de motion, vídeo e tecnologia, saído da agência W3haus, com a missão de testar o que ninguém tinha colocado no ar em campanha. O risco desse trabalho mora entre a ideia e a execução: a ideia sai da agência, passa por interface, 3D e código, e costuma perder no caminho aquilo que a tornava boa.",
-            "solution": "Caio cuidava dos dois lados. Liderava os especialistas de interface e motion e ficava com o time de desenvolvimento até a coisa entrar no ar, para que o que chegasse à tela ainda fosse a ideia que saiu da agência. Ao longo dos anos, liderou a virada do estúdio: de atender uma agência para vender aplicações, ferramentas, sites e marcas direto para o cliente, que virou a especialidade da casa."
+            "challenge": "A Huia nasceu como núcleo de motion, vídeo e tecnologia, saído da agência W3haus. O risco desse trabalho mora entre a ideia e a execução: a ideia passa por interface, 3D e código e costuma perder no caminho o que a tornava boa.",
+            "solution": "Caio cuidava dos dois lados: liderava os especialistas de interface e motion e ficava com o desenvolvimento até a coisa entrar no ar. Ao longo dos anos, liderou a virada do estúdio, de atender uma agência para vender direto para o cliente."
           },
           {
             "type": "gallery-staggered",

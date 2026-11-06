@@ -554,7 +554,7 @@
         "slug": "azion-website",
         "cover": "/projects/azion-website/hero-loop.mp4",
         "year": "2025",
-        "description": "Azion changed how it describes itself: from an edge computing platform to a web platform for modern workloads. The website had to carry that change across dozens of products that, until then, all looked alike.",
+        "description": "Azion changed how it describes itself: from an edge computing platform to a web platform for modern workloads, and the website had to carry that change across dozens of products.",
         "summary": "Azion changed how it presents itself and moved closer to the developers who use it.",
         "role": "Developer Experience Director",
         "technologies": "Astro, Vue.js, Design Tokens, Webkit Component Library, Storybook, Sora, Monospace Type, Technical Illustration",
@@ -609,8 +609,24 @@
           },
           {
             "type": "challenge",
-            "challenge": "Azion was moving away from \"edge computing platform\", a category the market had not fully adopted. The website could not carry the new story. Dozens of products were hard to explain, a short palette made every page look like the last, and the illustrations described the products in terms too abstract for a developer.",
-            "solution": "The brand gained range on top of the site already running. Technical illustrations show each product as architecture and flow. New colours tell product families apart. Sora and a monospace face bring the type closer to code. Tokens, a component library and documentation let product, documentation and support teams build and fix pages without waiting on design."
+            "challenge": "The website could not carry the new story. The products were hard to explain, every page looked like the last, and the illustrations were too abstract for a developer.",
+            "solution": "The brand gained range on top of the site already running: illustrations that show each product as architecture and flow, new colours to tell families apart and type closer to code. A shared system lets teams build and fix pages without waiting on design."
+          },
+          {
+            "type": "gallery-stick",
+            "rows": [
+              {
+                "spans": [
+                  12
+                ],
+                "images": [
+                  {
+                    "src": "/projects/azion-website/home-pt-hero.webp",
+                    "title": "Home hero"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "gallery-stick",
@@ -747,22 +763,6 @@
             ]
           },
           {
-            "type": "gallery-stick",
-            "rows": [
-              {
-                "spans": [
-                  12
-                ],
-                "images": [
-                  {
-                    "src": "/projects/azion-website/home-pt-hero.webp",
-                    "title": "Home hero"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "type": "info"
           }
         ],
@@ -829,7 +829,7 @@
         "slug": "social-docs",
         "cover": "/projects/social-docs/cover.mp4",
         "year": "2026",
-        "description": "The new website of Social Docs, Brazil's first studio specializing in social impact stories. It makes documentaries for brands and organizations such as Visa, Amazon and UNICEF, and has been a Certified B Corporation since 2017.",
+        "description": "The new website of Social Docs, Brazil's first studio specializing in social impact stories, with documentaries for brands and organizations such as Visa, Amazon and UNICEF.",
         "summary": "Brazil's first studio specializing in social impact stories, with documentaries for Visa, Amazon and UNICEF.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, next-intl, Tailwind CSS, Design tokens, Vercel",
@@ -848,8 +848,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Social Docs needed to reposition itself, and its old site was no help. It was generic, with none of the quality or the emotion of the studio's films. The new positioning answers a recent problem for large companies. In a polarized world, talking about social and environmental impact has become a risk, and many companies with real projects stopped publicizing them so as not to be questioned.",
-            "solution": "A site that sells the positioning before the services. Social Docs has its own answer to that silence: speaking in a way that holds up. The page runs as a single scene, and its transitions give each line time to be read as it appears. The services rise over the manifesto, and the message stays with the visitor through to the work: six cases that open in place, with the evidence, the narrative and what resisted."
+            "challenge": "Social Docs needed to reposition itself, and its old site had none of the quality or the emotion of its films. The new positioning answers a recent problem: in a polarized world, talking about impact has become a risk, and many companies with real projects stopped publicizing them.",
+            "solution": "A site that sells the positioning before the services. Social Docs has its own answer to that silence: speaking in a way that holds up. The page runs as a single scene, uses images from its own cases in the composition and carries that message through to the work."
           },
           {
             "type": "gallery-feature-list",
@@ -981,12 +981,26 @@
         "slug": "organne",
         "cover": "/projects/organne/intro-hero.mp4",
         "year": "2026",
-        "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and the collection: 151 pieces in seven lines, each with photographs and a technical sheet.",
+        "description": "The website of Organne, a Brazilian house of handmade Vietnamese vases. The brand presents itself as the keeper of a craft passed down through generations in Vietnam, and the site shows that origin and a collection of around 400 pieces.",
         "summary": "A Brazilian house of handmade Vietnamese vases, keeper of a craft passed down through generations.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, TypeScript, GSAP, Lenis, Tailwind CSS, Design tokens, Vercel",
         "impact": "A collection of 151 pieces in seven lines, with five filters that combine and two views: the ambient grid for the client and a technical list with dimensions for the specifier. Every selection lives in the URL, so it can be sent as a link. Each piece opens on a fixed technical sheet beside its photographs. Caio designed and built it through COLABS, from the first layout to the code.",
         "caseStudyUrl": "/llms/projects/organne.txt",
+        "credits": [
+          {
+            "name": "PNDR",
+            "url": "https://www.pndr.co"
+          },
+          {
+            "name": "KORÁ",
+            "url": "https://www.kora.art.br"
+          },
+          {
+            "name": "Carlos Pimenta",
+            "url": "https://www.linkedin.com/in/carlos-pimenta-235b62b7"
+          }
+        ],
         "sections": [
           {
             "type": "hero",
@@ -994,8 +1008,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "An Organne vase has a high value and often a sentimental one: some clients treat theirs as part of the family's heritage. Each piece is made by hand in Vietnam by families of craftsmen, in a technique passed down through generations, and no two come out the same. For the client, the site has to show where that value comes from. On the other side are the architects and interior designers, who often decide which piece goes into a project. They need a fast site that helps them choose and compare sizes and finishes. The old site, an ordinary catalogue, served neither.",
-            "solution": "The site is split by what each visitor came to do, instead of meeting in the middle. The Home and the brand pages are the emotional zone, made for the client: they tell the origin and the process slowly, one idea per scroll, with type in the lead. The collection and the professionals' page are the functional zone, made for the specifier, and there the motion gets out of the way. Five filters combine, a technical list shows the dimensions and each piece opens with its technical sheet fixed beside the photographs. Every selection lives in the URL and can be sent as a link."
+            "challenge": "An Organne vase has a high value and often a sentimental one: some clients treat theirs as part of the family's heritage. Each piece is made by hand in Vietnam by families of craftsmen, in a technique passed down through generations. For the client, the site has to show where that value comes from. Architects and interior designers, meanwhile, need a fast site that helps them choose and compare sizes and finishes.",
+            "solution": "The site is organized by what each visitor came to do. The Home and the brand pages are the emotional zone, made for the client: they tell the origin and the process, one idea per scroll. The collection and the professionals' page are the functional zone, made for the specifier. Filters combine, a technical list shows the dimensions and each piece opens with its technical sheet fixed beside the photographs."
           },
           {
             "type": "gallery-stick",
@@ -1149,7 +1163,7 @@
         "slug": "azion-console-kit",
         "cover": "/projects/azion-console-kit/cover.mp4",
         "year": "2023-25",
-        "description": "The screen engineers use to deploy and watch their applications, rebuilt from scratch. Vue 3, a shared component library, and an architecture that separates how a screen looks from what it does.",
+        "description": "The screen engineers use to deploy and watch their applications, rebuilt from scratch on an architecture that separates how a screen looks from what it does.",
         "summary": "The system engineers use to deploy and watch their applications, rebuilt from scratch.",
         "role": "Developer Experience Director",
         "technologies": "Vue 3, Vite, PrimeVue, TypeScript, Design Tokens, Component Architecture, Headless UI Pattern, Open Source",
@@ -1238,8 +1252,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Every change in the console cost weeks, so interface work kept losing priority to the backend and each area of the product drifted into its own patterns. It showed most at the beginning, where someone who wanted to try the platform hit enough breaks in the journey to give up and wait for a salesperson.",
-            "solution": "A rebuild on Vue 3 over PrimeVue, an open component library, with Azion's own theme and blocks on top. Patterns were settled once and reused, so screens are assembled instead of hand-built. The flows people already knew stayed where they were, and the effort went into the first hour: templates, presets, import from GitHub and guidance inside the product, so a new user gets an application running without help."
+            "challenge": "Every change in the console cost weeks, so the interface kept losing priority and each area of the product drifted into its own patterns. Someone who wanted to try the platform hit enough breaks to give up and wait for a salesperson.",
+            "solution": "A rebuild with patterns settled once and reused, so screens are assembled instead of hand-built. The flows people knew stayed where they were, and the effort went into the first hour, so a new user gets an application running without help."
           },
           {
             "type": "statement",
@@ -1496,7 +1510,7 @@
         "slug": "azion-brand-system",
         "cover": "/projects/azion-brand-system/cover.mp4",
         "year": "2021-22",
-        "description": "An illustration system that made a very technical company easier to understand. It set one visual standard for social media, sales presentations, brand materials and, above all, internal training.",
+        "description": "An illustration system that made a very technical company easier to understand. It set one visual standard for social media, sales, brand and, above all, internal training.",
         "role": "Design Director",
         "technologies": "Figma, Brand Strategy, Component Libraries, Visual Identity, Voice & Tone Design, Illustration System, Iconography",
         "impact": "One way of explaining Azion, used across social media, brand materials, sales presentations and internal training. It became the base for taking the brand to larger customers, and it held through investment rounds from Monashees and Qualcomm Ventures.",
@@ -1546,8 +1560,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Azion sells something hard to picture: servers spread around the world that run other companies' applications. The way it talked was heavy with technical terms, and each team drew and explained the product its own way.",
-            "solution": "Caio led an illustration system with shared rules for characters, light and shape. Marketing, sales and internal teams could now explain the same idea the same way, in a tone that felt human."
+            "challenge": "Azion sells something hard to picture: servers spread around the world that run other companies' applications. Its communication was heavy with technical terms, and each team explained the product its own way.",
+            "solution": "Caio led an illustration system with shared rules. Marketing, sales and internal teams could now explain the same idea the same way, in a tone that felt human."
           },
           {
             "type": "gallery-staggered",
@@ -1850,7 +1864,7 @@
         "slug": "lukso",
         "cover": "/projects/lukso/cover.mp4",
         "year": "2026",
-        "description": "The website of a story-first agency that works for Disney, PepsiCo and Ambev. Lukso's work was bold, colourful and full of movement, and its old site did not show it. The new one makes that impression on the first scroll.",
+        "description": "The website of a story-first agency that works for Disney, PepsiCo and Ambev. Lukso's work is bold, colourful and full of movement, and the new site makes that impression on the first scroll.",
         "summary": "An agency that puts the story first, with bold, colourful work for Disney, PepsiCo and Ambev.",
         "role": "Design and development, through COLABS",
         "technologies": "Next.js, React, Three.js, React Three Fiber, GSAP, Lenis, Tailwind CSS, Vercel",
@@ -1875,8 +1889,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Lukso has strong cases, big clients and a clear position: story first. Its work is bold, animated and full of colour. Its website was not, and a visitor had to dig before seeing what the agency can deliver.",
-            "solution": "One page that walks through the agency in order. It opens on \"What's your story?\" and the story-first promise. The reel comes right after, jumping to the middle of the screen over a moving background. Then the four pillars and the work inside each one, followed by clients, cases, the team and a call for new clients."
+            "challenge": "Lukso has strong cases, big clients and a clear position: story first. Its website did not live up to that, and a visitor had to dig before seeing what the agency can deliver.",
+            "solution": "One page that walks through the agency in order: the story-first promise, the reel, the four pillars and the work inside each one, then clients, cases, the team and a call for new clients."
           },
           {
             "type": "gallery-stick",
@@ -2057,7 +2071,7 @@
         "slug": "azion-design-system",
         "cover": "/projects/azion-design-system/cover.mp4",
         "year": "2021-22",
-        "description": "The product had no shared kit of parts. Every team drew the same screen its own way, and the rules lived in a few people's heads. The system went in one screen at a time, so nobody woke up to a different-looking product.",
+        "description": "The product had no shared kit of parts, and every team drew the same screen its own way. The system went in one screen at a time, so nobody woke up to a different-looking product.",
         "summary": "A design system for a product that was already in production, brought in without stopping it.",
         "role": "Design Director",
         "technologies": "Figma, Design Tokens, Zeroheight, Component Architecture, Roboto Typography, Semantic Color System, Iconography, Figma Plugins",
@@ -2112,8 +2126,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "There was no documentation to build from. A team copied an existing screen and guessed the rest, so the same flow came out differently in each product. The rules lived with a handful of people: designers spent their time reviewing and correcting flows instead of designing, and a front-end engineer could not put an interface into production without one of them alongside.",
-            "solution": "Tokens, components, patterns and the documentation that says how to apply them, published at azion.design. Most screens were legacy, inside the monolith, so the system went in with the roadmap: whenever a product area was opened for a customer, its screens were rebuilt on the system and pulled into a modular architecture. A dedicated design and front-end team owned the system and the handoff to every product team."
+            "challenge": "There was no documentation to build from, so the same flow came out differently in each product. The rules lived with a handful of people: designers spent their time correcting flows instead of designing, and an engineer could not ship an interface without one of them alongside.",
+            "solution": "Components, patterns and the documentation that says how to apply them, published at azion.design. Most screens were legacy, so the system went in with the roadmap: whenever a product area was opened for a customer, its screens were rebuilt on the system."
           },
           {
             "type": "impact",
@@ -2190,7 +2204,7 @@
         "title": "Huia, Creativity & Innovation",
         "slug": "huia",
         "year": "2013-21",
-        "description": "Eight years at a creative technology studio in Porto Alegre: two running production squads, six as partner. The studio's job was to try what had never shipped in a campaign yet — 3D in the browser, a webcam that reads a pose — and make it work for brands like O Boticário, Petrobras and Tramontina.",
+        "description": "Eight years at a creative technology studio in Porto Alegre, two running production squads and six as partner, trying what had never shipped in a campaign yet for brands like O Boticário, Petrobras and Tramontina.",
         "summary": "Eight years leading a creative technology studio, bringing innovation to brands.",
         "role": "Partner, Head of Creative Technology",
         "technologies": "WebGL, Three.js, GSAP, PoseNet, Machine learning, Motion design, Cinema 4D, After Effects, E-commerce platforms",
@@ -2203,8 +2217,8 @@
           },
           {
             "type": "challenge",
-            "challenge": "Huia was born as a motion, video and technology nucleus spun out of the agency W3haus, and its brief was to try things nobody had shipped in a campaign yet. The risk in that work sits between the idea and the execution: an idea leaves the agency, passes through interface, 3D and code, and usually loses whatever made it good on the way.",
-            "solution": "Caio led both sides of it. He ran the interface and motion specialists and stayed with the development team until the work was live, so what reached the screen was still the idea that left the agency. Over the years he led the studio's shift from serving one agency to selling applications, tools, sites and brands directly to clients, which became its specialty."
+            "challenge": "Huia was born as a motion, video and technology nucleus spun out of the agency W3haus. The risk in that work sits between the idea and the execution: an idea passes through interface, 3D and code, and usually loses whatever made it good on the way.",
+            "solution": "Caio led both sides: he ran the interface and motion specialists and stayed with the development team until the work was live. Over the years he led the studio's shift from serving one agency to selling directly to clients."
           },
           {
             "type": "gallery-staggered",
