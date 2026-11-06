@@ -45,10 +45,14 @@ export interface ExternalLinkProps extends React.AnchorHTMLAttributes<HTMLAnchor
 }
 
 const SIZE_CLASS: Record<NonNullable<ExternalLinkProps['size']>, string> = {
-  md: 'gap-2 text-[18px] leading-[1.6]',
-  sm: 'gap-2 text-base leading-[1.5]',
-  xs: 'gap-1.5 text-[12px] leading-[1.5]',
+  md: 'inline-flex items-center gap-2 text-[18px] leading-[1.6]',
+  sm: 'inline-flex items-center gap-2 text-base leading-[1.5]',
+  // Inline, so a label that wraps keeps the arrow after its last word.
+  xs: 'text-[12px] leading-[1.5]',
 }
+
+const head = (label: string) => label.slice(0, label.lastIndexOf(' ') + 1)
+const tail = (label: string) => label.slice(label.lastIndexOf(' ') + 1)
 
 export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
   function ExternalLink({ href, children, size = 'md', className = '', ...rest }, ref) {
@@ -58,14 +62,30 @@ export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className={`inline-flex items-center text-text-secondary hover:text-text-primary focus-visible:text-text-primary transition-colors group ${SIZE_CLASS[size]} ${className}`}
+        className={`text-text-secondary hover:text-text-primary focus-visible:text-text-primary transition-colors group ${SIZE_CLASS[size]} ${className}`}
         style={{ fontFamily: 'var(--font-sans)' }}
         {...rest}
       >
-        <span>{children}</span>
-        <span className="opacity-50 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
-          <ExternalLinkIcon className={size === 'xs' ? 'size-2' : undefined} />
-        </span>
+        {size === 'xs' && typeof children === 'string' ? (
+          <>
+            {head(children)}
+            {/* The last word and the arrow stay on one line, so the arrow never
+                drops to a line of its own. */}
+            <span className="whitespace-nowrap">
+              {tail(children)}
+              <span className="ml-1.5 inline-block opacity-50 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
+                <ExternalLinkIcon className="size-2" />
+              </span>
+            </span>
+          </>
+        ) : (
+          <>
+            <span>{children}</span>
+            <span className="opacity-50 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">
+              <ExternalLinkIcon />
+            </span>
+          </>
+        )}
       </a>
     )
   }

@@ -76,7 +76,7 @@ export function ProjectImpact({ section, column = false }: ProjectImpactProps) {
     return (
       <section ref={sectionRef as React.RefObject<HTMLElement>} className="flex flex-col gap-3">
         <span className={`block ${LABEL_TYPE} -entrance -fade -a-0`}>
-          <span className="opacity-50">{t.results}</span>
+          <span className="opacity-50">{section.heading || t.results}</span>
         </span>
         <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-5">{groups}</div>
       </section>
@@ -94,7 +94,7 @@ export function ProjectImpact({ section, column = false }: ProjectImpactProps) {
             line above it. The offset matches the stat's own top padding. */}
         <GridItem span={4} tabletSpan={8} mobileSpan={4} className="pt-4 md:pt-6">
           <span className={`block ${LABEL_TYPE} -entrance -fade -a-0`}>
-            <span className="opacity-50">{t.results}</span>
+            <span className="opacity-50">{section.heading || t.results}</span>
           </span>
         </GridItem>
 

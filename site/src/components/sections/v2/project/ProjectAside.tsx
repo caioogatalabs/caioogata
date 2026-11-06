@@ -22,7 +22,7 @@ interface ProjectAsideProps {
  * navigation strip's), in the secondary tone. Both it and the label are
  * trimmed to the cap height, so a row's two first lines start level.
  */
-const COPY = 'text-pretty text-[12px] leading-[1.5] text-text-secondary [text-box:trim-start_cap_alphabetic]'
+export const COPY = 'text-pretty text-[12px] leading-[1.5] text-text-secondary [text-box:trim-start_cap_alphabetic]'
 export const ROW_LABEL = `${LABEL_TYPE} [text-box:trim-start_cap_alphabetic]`
 export const ROW_COPY = `col-span-3 md:col-span-5 lg:col-span-3 ${COPY}`
 
