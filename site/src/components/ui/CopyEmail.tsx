@@ -9,10 +9,9 @@ const HINT_OFFSET = { x: 14, y: 18 }
 const COPIED_MS = 2000
 
 /**
- * The public address. The header availability and the footer contact both copy
- * it. Gmail for now, until contato@caioogata.com is set up.
+ * The public address. The header availability and the footer contact both copy it.
  */
-export const CONTACT_EMAIL = 'caioogata.labs@gmail.com'
+export const CONTACT_EMAIL = 'caio@caioogata.com'
 
 /** Clipboard fallback for browsers without the async Clipboard API. */
 function copyWithSelection(text: string) {
